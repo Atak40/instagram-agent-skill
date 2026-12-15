@@ -11,7 +11,7 @@ scenes before real viewers see them. It cannot replace real viewers.
   python3 panel.py score ratings.json       aggregate and decide pass or fail
 
 A persona SUCCEEDS when its four scores average at least 4.0 and none is 2 or
-below. The script PASSES when at least 80 of 100 personas succeed. Anything
+below. The script PASSES when at least 70 of 100 personas succeed. Anything
 lower goes back to the screenwriter with the failure reasons grouped by segment.
 """
 import json
@@ -20,7 +20,7 @@ import sys
 from collections import Counter, defaultdict
 
 SEED = 1996
-PASS_AT = 80
+PASS_AT = 70  # kullanıcı isteğiyle 80 -> 70 (v14 sonrası)
 CRITERIA = ["devam", "inandirici", "duygu", "anlasilir"]   # 1-5 each
 
 CITIES = ["İstanbul (Perpa/Kağıthane sanayi)", "Ankara (İvedik)", "İzmir (Kemalpaşa)",

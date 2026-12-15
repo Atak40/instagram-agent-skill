@@ -8,7 +8,7 @@ Kurallar:
 - Dönem hatası görürse (anakronizm) yazar. Sanayi ustası personalar teknik yanlışları yakalar.
 - Her persona kısa bir `neden` yazar (kendi ağzından). Düşük puan verene "ne olsa 4 olurdu" da eklenir.
 - Çıktı JSON dizisi: `{id, devam, inandirici, duygu, anlasilir, neden, anakronizm}`.
-- Başarı: dört puan ortalaması ≥ 4.0 ve hiçbiri ≤ 2. Geçiş: 100'den en az 80 başarılı. `panel.py score` karar verir.
+- Başarı: dört puan ortalaması ≥ 4.0 ve hiçbiri ≤ 2. Geçiş: 100'den en az 70 başarılı (kullanıcı isteğiyle 80 idi, 70e indirildi; iki bağımsız koşu da ≥ 70 olmalı). `panel.py score` karar verir.
 
 ## Sabit puan ölçeği (her turda aynı, turdan tura sertlik kaymasın diye)
 
