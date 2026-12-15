@@ -1,0 +1,902 @@
+[
+ {
+  "id": 1,
+  "devam": 2,
+  "inandirici": 2,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Çiftçiyim, 'altı araba' ilk satırı beni tutmadı, rakam yığını yorucu; ilk 10 saniye canlı olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 2,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "İlk satır kuru, 3 saniyede kaydırırdım; açılışta bir kaza ya da kavga olsa 4 verirdim.",
+  "anakronizm": null
+ },
+ {
+  "id": 3,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Adana'da biz o yıllarda SSK'lı çıraklık yaptık, hava doğru ama hikâye sevmem; bu kadar rakam azalsa 4 olurdu.",
+  "anakronizm": "Üç çalışan için 164 milyon TL maaş, o yılın asgari ücretine göre kat kat fazla"
+ },
+ {
+  "id": 4,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Usta olarak baba-oğul tabure sahnesi vurdu ama 'bip diyen cihaz' 96'da ne arar; onu çıkarsalar 4 olurdu.",
+  "anakronizm": "1996 dükkânında ekranlı/bip'li arıza tespit cihazı ve 'bobin diyor' tarzı teşhis erken"
+ },
+ {
+  "id": 5,
+  "devam": 3,
+  "inandirici": 2,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Çocukken sanayide büyüdüm, 96'da elektronik cihazla arıza bulunmazdı, kulakla bulunurdu; bu hata düzelse 4 olurdu.",
+  "anakronizm": "1996 dükkânında ekranlı/bip'li arıza tespit cihazı ve 'bobin diyor' tarzı teşhis erken"
+ },
+ {
+  "id": 6,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "WhatsApp'tan başka bir şey izlemem, ilk 10 saniyede bağlanamadım; daha duygulu başlasa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 7,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Dokuz dakikalık anlatı dinlenir ama her bölüm aynı soruyla bitiyor; kalıp kırılsa 4 verirdim.",
+  "anakronizm": null
+ },
+ {
+  "id": 8,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Üretici gözüyle kanca zayıf, ilk kare düz anlatım; ilk 3 saniyede çarpıcı rakam olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 9,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 4,
+  "neden": "Mühendisim, rakamlar anlaşılır ama ilk 3 saniye sönük; 'cebine ne kalır' başta gelse 4 olurdu.",
+  "anakronizm": "Rakamlar tutarsız: araç başı 3 milyon işçilikle 1.120 araçtan 11,2 milyar ciro"
+ },
+ {
+  "id": 10,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "İşsizim, baba-oğul kısmı bana dokundu ama rakamlar havada; biraz gerçekçi olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 11,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Banka çalışanıyım, 3 saniyede kaydırırım; ses efekti köşeli parantezleri çok, sade olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 12,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Parçacıyım, A.TR ve 96 Gümrük Birliği doğru ama E işareti sorgusu o yıl bu kadar sert değildi; düzelse 4 olurdu.",
+  "anakronizm": "1996'da balatada 'E işareti' kontrolü bu kadar sert uygulanırdı mı şüpheli"
+ },
+ {
+  "id": 13,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Haber izlerim, hikâyeyi uzun buldum; ilk satır özetlese 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 14,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Öğrenciyim, sessiz izledim; metin akışı sıkıcı, ekranda görsel vurgu olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 15,
+  "devam": 3,
+  "inandirici": 2,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Ustayım, dinlemekle teşhis doğru ama cihaz bip diyor, 96'da öyle şey yoktu; onu çıkarsalar 4 olurdu.",
+  "anakronizm": "1996 dükkânında ekranlı/bip'li arıza tespit cihazı ve 'bobin diyor' tarzı teşhis erken"
+ },
+ {
+  "id": 16,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Çocukken Murat 131 görürdüm, 'Murat motoru' demek tuhaf; küçük hatalar bitse 4 olurdu.",
+  "anakronizm": "'Murat motoru' ifadesi tuhaf (Murat 124 motoru denir)"
+ },
+ {
+  "id": 17,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Öğretmenim, akış anlaşılır ama bölüm sonu soruları hep aynı kalıp; çeşitlense 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 18,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Çiftçiyim, dizi gibi bir şey bekledim, rakam çok; üç saniyede kaçtım, kanca olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 19,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Parçacıyım, toptancı marjı ve gümrük sahnesi tanıdık; rakamlar tutarlı olsa 4 olurdu.",
+  "anakronizm": "Rakamlar tutarsız: araç başı 3 milyon işçilikle 1.120 araçtan 11,2 milyar ciro"
+ },
+ {
+  "id": 20,
+  "devam": 4,
+  "inandirici": 2,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Kalfalık yaptım, 96'da maaşlar böyle değildi, 164 milyon çılgınca; rakam düzelse 4 olurdu.",
+  "anakronizm": "Üç çalışan için 164 milyon TL maaş, o yılın asgari ücretine göre kat kat fazla"
+ },
+ {
+  "id": 21,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Haberci biriyim, hikâye sevmem, 3 saniyede kapattım; ilk satır net bilgi olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 22,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 4,
+  "neden": "WhatsApp'çıyım, ilk satır beni çekmedi; daha az nesir, daha çok olay olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 23,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Parçacıyım ama gençim, 90'ları bilmem, kısa video isterdim; ilk 5 saniyeye konu gelse 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 24,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Mühendis olarak rakamlar tutmuyor, 3 milyon işçilikle 11 milyar ciro mantıksız; hesap düzelse 4 olurdu.",
+  "anakronizm": "Rakamlar tutarsız: araç başı 3 milyon işçilikle 1.120 araçtan 11,2 milyar ciro"
+ },
+ {
+  "id": 25,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Öğretmenim, uzun video izlerim, akış temiz; duygusal doruk bir tık güçlü olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 26,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Ev hanımıyım, tabure ve baba sahnesi içimi ısıttı ama bazı rakamlar karıştı.",
+  "anakronizm": null
+ },
+ {
+  "id": 27,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Mühendisim, ilk karede kanca yok; rakamlar da birbirini tutmuyor, düzelse 4 olurdu.",
+  "anakronizm": "Rakamlar tutarsız: araç başı 3 milyon işçilikle 1.120 araçtan 11,2 milyar ciro"
+ },
+ {
+  "id": 28,
+  "devam": 3,
+  "inandirici": 2,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Servis danışmanıyım, çocukken sanayide büyüdüm; 'bip' diyen cihaz 96'da imkânsız, onu silseler 4 olurdu.",
+  "anakronizm": "1996 dükkânında ekranlı/bip'li arıza tespit cihazı ve 'bobin diyor' tarzı teşhis erken"
+ },
+ {
+  "id": 29,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Öğrenciyim, Reels alışkanlığım var; ilk kare durağan, patlayan bir giriş olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 30,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Emekliyim, 96'yı yaşadım; telefon zili, çay ocağı doğru ama paralar şişirilmiş, düzelse 4 olurdu.",
+  "anakronizm": "Üç çalışan için 164 milyon TL maaş, o yılın asgari ücretine göre kat kat fazla"
+ },
+ {
+  "id": 31,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Emekliyim, sessiz izliyorum, yazı olmadan anlamadım; altyazı bol olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 32,
+  "devam": 4,
+  "inandirici": 2,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Altmış beşlik ustayım; 7 yıl meslek lisesi olmaz, belgeyi belediyeden almazlar; bunlar düzelse 4 olurdu.",
+  "anakronizm": "Meslek lisesinde 'yedi yıl' okunmaz, 1996'da 3-4 yıl"
+ },
+ {
+  "id": 33,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Emekliyim, 3 saniyede kapatırım; açılış sönük, olay olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 34,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Kalfayım, sanayi havası iyi ama sessiz izledim, ses notları boşa gitti; yazı destekli olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 35,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Taksiciyim, emekli taksici sahnesi hoştu ama 'Murat motoru' ne; düzelse 4 olurdu.",
+  "anakronizm": "'Murat motoru' ifadesi tuhaf (Murat 124 motoru denir)"
+ },
+ {
+  "id": 36,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "İşsizim, uzun video izlerim, anlaşılır ama rakamlar hayal gibi; gerçekçi olsa 4 olurdu.",
+  "anakronizm": "Rakamlar tutarsız: araç başı 3 milyon işçilikle 1.120 araçtan 11,2 milyar ciro"
+ },
+ {
+  "id": 37,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Öğrenciyim, sabırlıyım ama anlatım kuru, bölümler birbirine benziyor; ritim değişse 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 38,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "İçerik üreticisiyim, kanca zayıf, her bölüm aynı soruyla bitiyor; 'cebine ne kalır' ilk satır olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 39,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Ev hanımıyım, baba ve oğul duygusu güzel, rakamlar uçuyor; sadeleşse 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 40,
+  "devam": 2,
+  "inandirici": 2,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Kalfayım, 3 saniyede kapattım; cihazla teşhis 96'da ne arıyor, ve 164 milyon maaş fantezi; düzelse 4 olurdu.",
+  "anakronizm": "Üç çalışan için 164 milyon TL maaş, o yılın asgari ücretine göre kat kat fazla"
+ },
+ {
+  "id": 41,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "İşsizim, dizi gibi izledim, tabure sahnesi sevdim ama sonlar hep soru; değişse 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 42,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Çırağım, sessiz izledim, usta sahneleri iyi ama ses efektleri benim için yok; yazı olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 43,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Öğrenciyim, dizi izlerim ama bu kuru geldi; duygusal giriş olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 44,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Emekliyim, Reels'te 3 saniyede kaydırırım; 'altı araba' beni durdurmadı, daha sert giriş olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 45,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Sağlıkçıyım, kısa video alışkanlığım var, ilk kareler sönük; ritim hızlansa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 46,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Bankacıyım, 3 saniyede bıraktım; rakamlarla başlasa 4 olurdu.",
+  "anakronizm": "Rakamlar tutarsız: araç başı 3 milyon işçilikle 1.120 araçtan 11,2 milyar ciro"
+ },
+ {
+  "id": 47,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Altmış üçüm, içerik üretiyorum; tonu sevdim, ama bölüm sonu kalıbı bıktırıcı, çeşitlense 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 48,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Genç parçacıyım, podcast gibi dinledim, balata gümrüğü ilgimi çekti; duygu kısmı zayıf, 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 49,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Ev hanımıyım, 3 saniyede kapattım, 90'lar bende yok, ilk satır sade; sıcak bir giriş olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 50,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "İşsizim, ilk saniyede karar verdim, bölümler kısa soruyla bitince yoruyor; 4 için kanca lazım.",
+  "anakronizm": null
+ },
+ {
+  "id": 51,
+  "devam": 2,
+  "inandirici": 2,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Muhasebeciyim, 164 milyon aylık gider ile 11,2 milyar ciro, vergi sonrası 1,7 milyar; hesap tutmuyor, düzelse 4 olurdu.",
+  "anakronizm": "Rakamlar tutarsız: araç başı 3 milyon işçilikle 1.120 araçtan 11,2 milyar ciro"
+ },
+ {
+  "id": 52,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Genç kalfayım, uzun video izlerim, ama dönem bana yabancı; teknik doğru ama duygu zayıf, düzelse 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 53,
+  "devam": 3,
+  "inandirici": 2,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Ustayım, kulakla teşhis harika ama dijital cihaz 96'da dükkânda olmaz; çıkarsa 4 olurdu.",
+  "anakronizm": "1996 dükkânında ekranlı/bip'li arıza tespit cihazı ve 'bobin diyor' tarzı teşhis erken"
+ },
+ {
+  "id": 54,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Öğrenciyim, 10 saniye veririm, sonra sıkıldım; anlatıda tekrar fazla, 4 için kısaltılmalı.",
+  "anakronizm": null
+ },
+ {
+  "id": 55,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Bakkalım, 3 saniyede kapattım; hikâye ağır, 4 için giriş hızlı olmalı.",
+  "anakronizm": null
+ },
+ {
+  "id": 56,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Genç öğrenciyim, haber izlerim, rakamlı kısımlar ilgimi çekti ama duygu klişe, 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 57,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Çiftçiyim, 3 saniye karar veririm, giriş beni çekmedi; 4 için 'cebine ne kalır' başa gelmeli.",
+  "anakronizm": null
+ },
+ {
+  "id": 58,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Ev hanımıyım, 96'yı yaşadım, mutfak, telefon zili doğru; rakamlar kafa karıştırıyor, sadeleşse 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 59,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Taksiciyim, emekli taksici sahnesi komik ama Murat motoru hatası var; düzelse 4 olurdu.",
+  "anakronizm": "'Murat motoru' ifadesi tuhaf (Murat 124 motoru denir)"
+ },
+ {
+  "id": 60,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Taksiciyim, anlaşılır buldum, sahneler benziyor, ritim değişse 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 61,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "İçerikçiyim, haber tadında; hikâye kuru, kanca zayıf, 4 için ilk satır sertleşmeli.",
+  "anakronizm": null
+ },
+ {
+  "id": 62,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Çiftçiyim, WhatsApp'çıyım, anladım ama sıkıldım; kısalsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 63,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Öğretmenim, dönemi hatırlıyorum, tabure sahnesi güzel; bölüm sonu soruları tekrar, çeşitlense 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 64,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Emekliyim, merak edip sonuna kadar izledim; ses notları fazla ve rakamlar şişkin, düzelse 4 olurdu.",
+  "anakronizm": "Üç çalışan için 164 milyon TL maaş, o yılın asgari ücretine göre kat kat fazla"
+ },
+ {
+  "id": 65,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Serbest meslek, uzun video severim, akış temiz; bölümler aynı kalıpta, değişse 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 66,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Ev hanımıyım, Reels'te izledim, baba-oğul güzel ama bir de çok rakam; sadeleşse 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 67,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Esnafım, fiyat söylemek, veresiye, kahvehane sözü; tam bizim hikâye, sadece son soru tekrarı yorucu.",
+  "anakronizm": null
+ },
+ {
+  "id": 68,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Çırağım, haber izlerim, 3 saniyede kapattım; duygu veren giriş olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 69,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Bakkalım, veresiye sahnesi gerçek, TikTok'ta sessiz izledim; yazı olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 70,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Yetmişlik taksiciyim, podcast gibi dinledim; ses güzel ama rakamlar o yıla göre uçuk, düzelse 4 olurdu.",
+  "anakronizm": "Üç çalışan için 164 milyon TL maaş, o yılın asgari ücretine göre kat kat fazla"
+ },
+ {
+  "id": 71,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Emekliyim, Reels'te 3 saniyede kaydırırım; ilk satır beni çekmedi, 4 için daha sert başlamalı.",
+  "anakronizm": null
+ },
+ {
+  "id": 72,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Serbest meslek, ilk satırı idare ettim, ama sonra sürekli soru sorması yoruyor; 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 73,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Muhasebeciyim, rakamlar tutmuyor, 3 saniyede kapattım; 4 için hesaplar düzelmeli.",
+  "anakronizm": "Rakamlar tutarsız: araç başı 3 milyon işçilikle 1.120 araçtan 11,2 milyar ciro"
+ },
+ {
+  "id": 74,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Bankacıyım, sessiz izledim, ses efektlerini duymadım; yazılı olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 75,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Öğrenciyim, dizi alışkanlığım var ama kuru geldi; 4 için ritim ve görsel lazım.",
+  "anakronizm": null
+ },
+ {
+  "id": 76,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Muhasebeciyim, 3 saniyede karar verir, sonra rakamlara takıldım, vergi sonrası kâr şişkin; düzelse 4 olurdu.",
+  "anakronizm": "Rakamlar tutarsız: araç başı 3 milyon işçilikle 1.120 araçtan 11,2 milyar ciro"
+ },
+ {
+  "id": 77,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Sağlıkçıyım, kısa video geçerim; ilk kare sönük, 4 için kanca lazım.",
+  "anakronizm": null
+ },
+ {
+  "id": 78,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Öğrenciyim, sabırla izledim, güzel ama tekrar çok; kısalsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 79,
+  "devam": 2,
+  "inandirici": 2,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Genç ustayım, 3 saniyede kapattım, cihaz 96'da yoktu; düzelse 4 olurdu.",
+  "anakronizm": "1996 dükkânında ekranlı/bip'li arıza tespit cihazı ve 'bobin diyor' tarzı teşhis erken"
+ },
+ {
+  "id": 80,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Öğrenciyim, haberci biriyim, 3 saniyede kapattım; 4 için net bir kanca lazım.",
+  "anakronizm": null
+ },
+ {
+  "id": 81,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Genç esnafım, uzun video severim, hikâye iyi ama rakamlarda tutarsızlık var, düzelse 4 olurdu.",
+  "anakronizm": "Rakamlar tutarsız: araç başı 3 milyon işçilikle 1.120 araçtan 11,2 milyar ciro"
+ },
+ {
+  "id": 82,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Öğrenciyim, Reels'ten geldim, sıkıldım; 4 için kısaltma ve görsel şart.",
+  "anakronizm": null
+ },
+ {
+  "id": 83,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Öğretmenim, sessiz izledim, ses efektleri kayıp; yazılı öğeler olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 84,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Emekliyim, 96'yı yaşadım, telefon, ezan, çay ocağı çok gerçek; sadece son sorular tekrar.",
+  "anakronizm": null
+ },
+ {
+  "id": 85,
+  "devam": 2,
+  "inandirici": 2,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Servis danışmanıyım, 65 yaşındayım, cihazla teşhis 96'da yoktu, 3 saniyede kapattım; düzelse 4 olurdu.",
+  "anakronizm": "1996 dükkânında ekranlı/bip'li arıza tespit cihazı ve 'bobin diyor' tarzı teşhis erken"
+ },
+ {
+  "id": 86,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Serbest meslek, dizi izlerim, giriş sönük, 3 saniye geçti; 4 için olay lazım.",
+  "anakronizm": null
+ },
+ {
+  "id": 87,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Genç ustayım, Reels'te 2 saat; ilk satır kanca değil, içerik tamam; 4 için sertleşmeli.",
+  "anakronizm": null
+ },
+ {
+  "id": 88,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Emekliyim, dizi izlerim, 3 saniyede çekmedi; 4 için daha sıcak giriş lazım.",
+  "anakronizm": null
+ },
+ {
+  "id": 89,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Genç parçacıyım, Reels'te izledim, ilgimi çeken gümrük kısmı oldu; kısalsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 90,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Emekliyim, uzun video seviyorum, 96'yı yaşadım; tonu sevdim, sadece sayılar biraz şişkin.",
+  "anakronizm": "Üç çalışan için 164 milyon TL maaş, o yılın asgari ücretine göre kat kat fazla"
+ },
+ {
+  "id": 91,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Sağlıkçıyım, WhatsApp'tan başka şey izlemem; ilk kare duygusuz, 4 için sıcak giriş olsun.",
+  "anakronizm": null
+ },
+ {
+  "id": 92,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Serbest meslek, 68 yaşımda 96'yı iyi hatırlıyorum, rakamlar uçuyor; düzelse 4 olurdu.",
+  "anakronizm": "Üç çalışan için 164 milyon TL maaş, o yılın asgari ücretine göre kat kat fazla"
+ },
+ {
+  "id": 93,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Bakkalım, dizi izlerim, giriş sönük, 3 saniye geçti; 4 için kanca lazım.",
+  "anakronizm": null
+ },
+ {
+  "id": 94,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Taksiciyim, WhatsApp'çıyım, anladım ama ses notları benim için yok; 4 için kısalsa.",
+  "anakronizm": null
+ },
+ {
+  "id": 95,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Öğrenciyim, haber izlerim ama sabırlıyım, anlatım kuru; 4 için olay çeşitliliği lazım.",
+  "anakronizm": null
+ },
+ {
+  "id": 96,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Elli dokuz yaşındayım, 3 saniyede kaydırırım, hikâye dizi gibi değil; 4 için duygu şart.",
+  "anakronizm": null
+ },
+ {
+  "id": 97,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Servis danışmanıyım, podcast gibi dinledim, sahneler tanıdık; sayılar tutarsız, düzelse 4 olurdu.",
+  "anakronizm": "Rakamlar tutarsız: araç başı 3 milyon işçilikle 1.120 araçtan 11,2 milyar ciro"
+ },
+ {
+  "id": 98,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Öğrenciyim, 3 saniyede karar veririm, ilk satır kanca değil; 4 için sertleşmeli.",
+  "anakronizm": null
+ },
+ {
+  "id": 99,
+  "devam": 2,
+  "inandirici": 2,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Çırağım, cihaz 96'da yoktu, ses efektini duymadım; düzelse 4 olurdu.",
+  "anakronizm": "1996 dükkânında ekranlı/bip'li arıza tespit cihazı ve 'bobin diyor' tarzı teşhis erken"
+ },
+ {
+  "id": 100,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Öğretmenim, 68 yaşında 3 saniyede karar veririm; bölümler tekrarlı, kısalsa 4 olurdu.",
+  "anakronizm": null
+ }
+]
