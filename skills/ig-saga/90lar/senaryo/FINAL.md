@@ -25,7 +25,7 @@ Baba bu sefer yalnızca başını sallıyor: Doğru.
 
 ## 3. bölüm: Ustalık belgesi ve motor test cihazı
 
-Önce belediyeye gidip usta belgesini ve esnaf odası kaydını alıyorsun.
+Önce esnaf odasına kayıt oluyorsun ve meslek eğitimi yoluyla usta belgeni alıyorsun.
 Sonra vitrindeki ithal motor test cihazına bakıyorsun.
 İbreli, ekranlı, pahalı ve dükkânın en büyük harcaması: yetmiş milyon lira.
 İlk parça partisi yirmi milyon, belgeler ve müşavir yedi milyona yakın.
