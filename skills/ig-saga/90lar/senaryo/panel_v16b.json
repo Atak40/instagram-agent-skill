@@ -1,0 +1,902 @@
+[
+ {
+  "id": 100,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 5,
+  "neden": "Öğretmen gözüyle düz anlatım, her sahne bir cümleyle kapanıyor; 'Doğru' diyen baba sahnesinde gülümsedim, 12. bölümde rakamlar hızlı geçince bir yerde geri sarasım geldi.",
+  "anakronizm": ""
+ },
+ {
+  "id": 99,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Çırağım, 'Baba: Yanlış' sahnesi bana çok tanıdık geldi; ama 7-8. bölümde gümrük lafı başlayınca ilk yarım dakikadan sonra biraz kaydım, yine de izledim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 98,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "WhatsApp'tan gelen bir klip gibi bakıyorum, ilk korna sahnesi iyi ama toptancı, A.TR, gümrük derken konuyu kaybettim ve kapattım; kısa olsa 4 olurdu.",
+  "anakronizm": ""
+ },
+ {
+  "id": 97,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 5,
+  "neden": "Ekspertizciyim, 'cihaz bir şey demiyor, kulak var' sahnesi bizim işin özü; hortumu parmakla kapatma gerçek, sadece cihazın fiyatı o yıl için bana az geldi.",
+  "anakronizm": "cihaz+parti 'yüz milyona yakın' 96 kuruyla düşük görünüyor"
+ },
+ {
+  "id": 96,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Reklam çağı insanıyım, 96'yı iyi hatırlarım; Murat 124 ve veresiye listesi doğru, ama 8-9. bölüm arası koli sahnesi atlıyor, ortası havada kaldı.",
+  "anakronizm": ""
+ },
+ {
+  "id": 95,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Haber izlerken hikâye sevmem ama 'Silme, ben yazmıştım' repliği beni yakaladı; 3 milyon kasa ile 1.121 milyon arasındaki sıçrama biraz abartı geldi.",
+  "anakronizm": ""
+ },
+ {
+  "id": 94,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Taksiciyim, emekli taksicinin Murat'ı frenleri inliyor sahnesi gülümsetti; ama ortada gümrük işine girince ilgim dağıldı, yarısında bırakabilirdim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 93,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 2,
+  "neden": "Bakkalım, dizi izleyen biri olarak 3 saniyede korna, altı araba var diye başladı güzel; sonra A.TR, TSE, antrepo diye yabancı lafla doldu, anlamadım, ilk yarıda kapattım.",
+  "anakronizm": ""
+ },
+ {
+  "id": 92,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Serbest meslek, 68 yaşındayım; babanın çayını içip hiçbir şey demediği sahne beni babama götürdü, gözüm doldu; veresiye sahnesi de tam o günler.",
+  "anakronizm": ""
+ },
+ {
+  "id": 91,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Sağlıkçıyım, nöbet arasında izledim; baba-oğul sahnesi sıcak, rakamlar bana fazla havada geldi, yine de sonunda 'silme' repliği kalır.",
+  "anakronizm": ""
+ },
+ {
+  "id": 90,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Emekliyim, o taburede oturan baba hepimizin babası; fiyatı söyleme sahnesi ve 'fiyat yerinde' çok doğru, bir iki rakam yadırgadım ama güveni bozmadı.",
+  "anakronizm": ""
+ },
+ {
+  "id": 89,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Yedek parçacıyım, toptancıdan yüzde 22 kalması bizim dertle birebir; fakat 8. bölümde A.TR belgesi birden geçip gidiyor, orada takıldım.",
+  "anakronizm": ""
+ },
+ {
+  "id": 88,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Emekliyim, korna ve altı araba tanıdık, TV dizisi gibi izledim; ortadaki gümrük kısmı uzadı gibi geldi, yarıda bırakabilirdim, sonunu merak ettim yine de.",
+  "anakronizm": ""
+ },
+ {
+  "id": 87,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 5,
+  "neden": "Tamirciyim; 'Baba: Yanlış' ile yıldız şeklinde somun sıkma sahnesi aynen böyle öğrenilir, lokma tezgâha çarpınca güldüm, hortum sahnesi tam isabet.",
+  "anakronizm": ""
+ },
+ {
+  "id": 86,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Serbest çalışıyorum, çocukken dükkâna giderdim, veresiye listesi ve elektrikçinin geri dönüşü gerçek; kısa tutulursa daha da iyi olurdu ama izledim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 85,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Servis danışmanıyım, 65 yaşında bu işin içindeyim; Murat 124 ve ön balata işçiliği yerinde, ama cihaz fiyatı o yıl için düşük, usta olarak içim takıldı.",
+  "anakronizm": "cihaz için 'yüz milyona yakın' 1996 kuruyla az"
+ },
+ {
+  "id": 84,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Emekliyim, sadece WhatsApp kullanırım; koli ve damga kısmında kim kime ne diyor karıştı, baba sahneleri çok iyi, sonunu görmek istedim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 83,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Öğretmenim, 90'ları görmedim; anlaşılır ve düzenli anlatılmış, ama duygusu bana yetmedi, rakamlar da somut hissettirmedi, ortada bırakabilirdim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 82,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Reels'e alışığım, ilk sahnede korna iyi ama gümrük ve belge kısmında saniyeler uzadı, kaydırırdım; daha kısa olsa 4 olurdu.",
+  "anakronizm": ""
+ },
+ {
+  "id": 81,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Esnafım, veresiye yoktur listesi benim de duvarda asılıydı, elektrikçi geri gelince gülümsedim, sadece toptancı kısmı biraz hızlı geçti.",
+  "anakronizm": ""
+ },
+ {
+  "id": 80,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Haber izlerim, hikâye sevmem; korna ve baba sahnesi fena değil ama beni içine çekmedi, rakamlar soğuk geldi, yarısında kapattım.",
+  "anakronizm": ""
+ },
+ {
+  "id": 79,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Tamirciyim ama gençim, kurşun kalemli soru işareti güzel; sonra rakam ve belge lafı çoğaldı, ortada takıldım, 3 saniyede karar veririm, zor tuttu.",
+  "anakronizm": ""
+ },
+ {
+  "id": 78,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Lisede uzun sabırla izledim; Baba 'Doğru' deyince içim ısındı, ama 7. ve 8. bölümde konu atlıyor, önemli yerde takıldım.",
+  "anakronizm": ""
+ },
+ {
+  "id": 77,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Hemşireyim, vardiya arası bakarken ilk yarı iyiydi, sonra gümrük ve belge girince ilgim düştü, kısa tutarsa 4 olurdu.",
+  "anakronizm": ""
+ },
+ {
+  "id": 76,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 5,
+  "neden": "Mali müşavirim; dokuz aylık bilanço sahnesi mantıklı, 1.121 milyon girip 212 kalması gerçekçi, SSK'lı usta kalfa çırak ayrımı doğru, sadece cihaz bedeli düşük.",
+  "anakronizm": "cihaz bedeli kasa ile oranlanınca düşük"
+ },
+ {
+  "id": 75,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Öğrenciyim, dizi gibi izledim, ama rakamlar bana havada geldi, 90'ları bilmiyorum, anlatıcının ses tonu güzel, yarıda bırakabilirdim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 74,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Bankacıyım, 49 yaşındayım; 96'nın enflasyonunu hatırlarım, fiyatı her ay deftere yazma sahnesi tam o günler, sonuna kadar izledim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 73,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Muhasebeciyim, sessizde izledim, yazılar anlaşılır; ama kasadaki 3 milyonla 20 milyon gider arasında nasıl yürüdüğü açıklanmıyor, güven biraz zedelendi.",
+  "anakronizm": ""
+ },
+ {
+  "id": 72,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Serbest meslek, 53; koli sahnesinde damga mesele, bizim dönemde de öyleydi; ama araya girişler çabuk, bir yerde anlamak için geri döndüm.",
+  "anakronizm": ""
+ },
+ {
+  "id": 71,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Emekliyim, Reels'ten izledim; baba sahnesi iyi ama sonlara doğru sayılar çoğalınca duygu kayboldu, yarıda bırakmayı düşündüm, bıraktırmadı.",
+  "anakronizm": ""
+ },
+ {
+  "id": 70,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Taksiciyim, 70 yaşındayım; benim gibi bir müşteriye 'babama sorayım' dedirten sahne çok doğru, babanın çay ocağında hüküm vermesi gözümü doldurdu.",
+  "anakronizm": ""
+ },
+ {
+  "id": 69,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Bakkalım, 58; veresiye listesine bozulan elektrikçi bizim mahalledeki herkese benziyor, gümrük kısmı bana yabancı ama kaybetmedim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 68,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Çırağım, 21, 3 saniyede karar veririm; kornayı beğendim ama 3. bölümde cihaz fiyatı ve belgeyle tıkandım, ilk yarıda kapatırdım, kısa olsa 4.",
+  "anakronizm": ""
+ },
+ {
+  "id": 67,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Bakkalım, uzun videoyu severim; 'Fiyat yerinde' repliği ve veresiye sahnesi çok iyi, 8. bölüm biraz kuru ama izlemeye devam ettim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 66,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Ev hanımıyım, çocukluğumda babam dükkân sahibiydi; baba sessizliği ve soru işareti beni vurdu, rakamlar bana havadan geldi ama olsun.",
+  "anakronizm": ""
+ },
+ {
+  "id": 65,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 5,
+  "neden": "Serbest meslek, uzun video severim; yapı net, her bölüm bir şey öğretiyor, koli sahnesi parlak, cihaz bedeli bana ucuz geldi ama güvenimi bozmadı.",
+  "anakronizm": "cihaz bedeli düşük"
+ },
+ {
+  "id": 64,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Emekliyim, WhatsApp'a gelince açtım; baba tabureye oturmuş çay içiyor, bizim dükkândaki baba, gözüm doldu, gümrük kısmı biraz ağırdı.",
+  "anakronizm": ""
+ },
+ {
+  "id": 63,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Öğretmenim; öğretici bir akış, baba 'Yanlış' dedikten sonra 'Doğru' diyene kadar izlettiriyor, kapanışta soru işareti güçlü.",
+  "anakronizm": ""
+ },
+ {
+  "id": 62,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Çiftçiyim, 29; ilk yarıda ilgi çekti, sonra hesap kitap bana uzak geldi, ama anlaşıldı, yarıda bırakabilirdim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 61,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "İçerik üreticisiyim, 10 saniye veririm; açılışta hook var 'Cebine ne kalır?' ama 7-9. bölümde ritim düşüyor, bölüm 8 kuru, kesip geçerdim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 60,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Taksiciyim, 27; Murat 124 sahnesi bana babamın arabasını anımsattı ama gümrük bölümü bana uzak, sadece WhatsApp'tan göz gezdirdim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 59,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Taksiciyim, 22; dizi izlerim, ama kasa ve gümrük başlayınca başka dünyaya geçtim, ilk yarıda bırakırdım, bölüm sayısı az olsa 4.",
+  "anakronizm": ""
+ },
+ {
+  "id": 58,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Ev hanımıyım, haber izlerim; elektrikçi kapıyı çarpıp gidince merak ettim ve geri gelince rahatladım, bölüm bölüm net, sonuna kadar izledim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 57,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Çiftçiyim, 42; 3 saniyede karar veririm, korna ve baba beni tuttu, ama belgelerle ilgili kısım yabancı, bir yerde takıldım.",
+  "anakronizm": ""
+ },
+ {
+  "id": 56,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Lise bitirdim; hikâye sevmem diyorum ama baba sahnesi yakaladı; rakamlar ve belge kısmı bana çok yabancı, yarıda bırakabilirdim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 55,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Bakkalım, 44; 3 saniyede kararı ben verdim, kornadan sonra baba sahnesi güzeldi ama kısa videoyu geçerim, 7. bölümde kayıp yaşadım.",
+  "anakronizm": ""
+ },
+ {
+  "id": 54,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Öğrenciyim, uzun videoyu izlerim; hikâye düzenli, baba-oğul sahnesi güzel, 1.121 milyon gibi sayılar bana büyük geldi, yine de sonuna kadar izledim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 53,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Tamirciyim, 41; çocukluğumda gördüm bu dükkânları, somun yıldız sahnesi doğru, ama cihaz maliyeti o yıl için eksik geldi, kasadaki 3 milyon da sorgulattı.",
+  "anakronizm": "cihaz bedeli ve kasa oranı 96 için şüpheli"
+ },
+ {
+  "id": 52,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Kalfayım, YouTube'da uzun videoyu izlerim; hortum parmakla kapama sahnesini bizde ustalar yapar, 'Ses yok, kulak var' sloganı çok iyi.",
+  "anakronizm": ""
+ },
+ {
+  "id": 51,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Muhasebeciyim; sayı çok ve hızlı, 12. bölümde 1.121 milyon ile 212 arasındaki giderleri takip etmek için ikinci kez bakmam gerekti.",
+  "anakronizm": ""
+ },
+ {
+  "id": 50,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "İşsizim, 47; dizi gibi izledim, baba çayını içiyor ve hiçbir şey demiyor, kendi babamı düşündüm; ortada biraz sabır istedi.",
+  "anakronizm": ""
+ },
+ {
+  "id": 49,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Ev hanımıyım, haber izlerim ama bu kısaydı; veresiye listesi ve elektrikçinin geri dönüşü hoşuma gitti, rahat anlaşıldı.",
+  "anakronizm": ""
+ },
+ {
+  "id": 48,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Yedek parçacı çırağıyım, 20; toptancı yüzde 22 bana yakın, ama gümrük kısmı sıkıcı geldi, podcast gibi dinledim, ekrana az baktım.",
+  "anakronizm": ""
+ },
+ {
+  "id": 47,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "İçerik üreticisiyim, 63 yaşındayım, Reels sevmem de izlerim; hook güzel, kurgu sakin, duygu bölümünde biraz daha boşluk bırakılsa 4 olurdu.",
+  "anakronizm": ""
+ },
+ {
+  "id": 46,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Bankacıyım, 3 saniyede karar veririm; ilk korna iyi, ama 3. bölümde cihaz ve belge lafı uzayınca ilgim dağıldı, yarıda bırakırdım.",
+  "anakronizm": ""
+ },
+ {
+  "id": 45,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Sağlıkçıyım, 57; kısa videoyu geçerim, uzun bu olmuş; baba-oğul sahnesi güzel, ama ortada konu teknik, yarıda bırakabilirdim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 44,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Emekliyim, Reels izlerim; tabureye oturan baba beni tuttu ama ilerleyince gümrük işi anlaşılmaz oldu, takıldım.",
+  "anakronizm": ""
+ },
+ {
+  "id": 43,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Öğrenci, 18; dizi izlerim, baba 'Doğru' deyince ilişki kuruldu, ama 3 milyonla 1.121 milyon farkı bana gerçek dışı geldi.",
+  "anakronizm": ""
+ },
+ {
+  "id": 42,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Çırağım, 23; TikTok'u sessizde izlerim, yazılar işini görüyor, 'Baba: Yanlış' bizde de olur, ortada gümrük kısmı ağır geldi.",
+  "anakronizm": ""
+ },
+ {
+  "id": 41,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "İşsizim, 49; dizi sever gibi izledim, 'Silme, ben yazmıştım' kapanışı güzel, sabırla izledim, ufak karışıklık olsa da güveni bozmadı.",
+  "anakronizm": ""
+ },
+ {
+  "id": 40,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Kalfayım, 39; 3 saniyede korna beni çekti, ama ortada belge ve antrepo kısmı karıştı, WhatsApp'tan izledim, yarıda bırakmayı düşündüm.",
+  "anakronizm": ""
+ },
+ {
+  "id": 39,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Emekliyim, 66; baba çayını içip hiçbir şey demeyince babam geldi aklıma, gözüm doldu, Instagram'dan izlerim ama sonuna kadar kaldım.",
+  "anakronizm": ""
+ },
+ {
+  "id": 38,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "İçerik üreticisiyim, 31; hook güçlü, bölümler net, yazılar ekranda yeterli, 8. bölüm biraz kuru ama kurgu toparlıyor.",
+  "anakronizm": ""
+ },
+ {
+  "id": 37,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Öğrenciyim, 22; hikâyeyi merak ettim, baba soru işaretini çizince bağlandım, rakamlar bana abartı geldi, ama sorun yapmadım.",
+  "anakronizm": ""
+ },
+ {
+  "id": 36,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "İş arıyorum, 24; uzun video izlerim, güzel, ama hesap kitap kısmı beni çok içine çekmedi, ortada bırakabilirdim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 35,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Taksiciyim, 23; dizi gibi izledim, Murat 124 beni güldürdü, ama gümrük kısmında ilgim kaydı, yarıda bırakabilirdim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 34,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Kalfayım, 41; baba 'Yanlış' deyince içimi sıktı, 'Doğru' deyince rahatladım; tamirci sahneleri doğru, ortası biraz hızlı ama izledim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 33,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Emekliyim, 62; TikTok'u sessizde izledim, yazılar işe yarıyor ama 3 saniyede kararı bende veririm, ortada teknik kısım yoruyor, yarıda bırakabilirdim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 32,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Tamirciyim, 65; 40 yıllık dükkân, kulakla arıza bulmak bizim ustalığın ta kendisi, hortumu parmakla kapatma sahnesi gerçek, gözüm doldu, cihaz parası bana düşük göründü ama olsun.",
+  "anakronizm": "cihaz bedeli 96 için düşük"
+ },
+ {
+  "id": 31,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Emekliyim, 65; TikTok'u sessizde izlerim, yazılar iyi, baba sahnesi güzel, ama ortası bende karıştı ve yarıda bırakabilirdim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 30,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Emekliyim, 70; WhatsApp'tan geldi, açtım, baba tabure ve çay beni yakaladı, 'Silme, ben yazmıştım' repliğiyle gözüm doldu.",
+  "anakronizm": ""
+ },
+ {
+  "id": 29,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Öğrenciyim, 23; 10 saniye bekledim, hook iyi, ortada belgeler ve yüzdeler kafamı karıştırdı, yarıda bırakabilirdim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 28,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Servis danışmanıyım, 47; hortum sahnesi doğru, ama cihazın ibreli ekranlı olması ve fiyatı biraz uyumsuz geldi, ayrıca rakamlar benim için belirsiz.",
+  "anakronizm": "cihaz fiyatı 1996 için düşük"
+ },
+ {
+  "id": 27,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Mühendisim, 29; 3 saniyede kararı veririm, hook iyi, ama gider-gelir kalemleri açıklanmadan sayılar veriliyor, bu bana inandırıcı gelmedi.",
+  "anakronizm": ""
+ },
+ {
+  "id": 26,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Ev hanımıyım, 69; babam da dükkân sahibiydi, baba çayını içerken oğluna bakıyor, gözüm yaşardı; elektrikçi sahnesini çok sevdim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 25,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Öğretmenim, 33; uzun videoyu severim, bölümlere ayrılmış, her sahnede bir ders var, 'Cihaz bir şey demiyor' repliği akılda kalıyor.",
+  "anakronizm": ""
+ },
+ {
+  "id": 24,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Mühendisim, 57; hortum çatlağı ve vakum sahnesi mühendis gözüyle doğru, hikâye düzenli, ama duygu tarafı benim için sadece iyi, çok değil.",
+  "anakronizm": ""
+ },
+ {
+  "id": 23,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Yedek parçacıyım, 34; yüzde 22 bana tanıdık ama Çin malı vergi 'çok ağır' demek yeterli değil, sayı yok, güven biraz zedelendi.",
+  "anakronizm": ""
+ },
+ {
+  "id": 22,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "İçerik üreticisiyim, 21; sessiz izledim, hook var ama ilk 10 saniyeden sonra hızlı bıraktım, ortada çok bilgi, 4 olurdu kısa olsa.",
+  "anakronizm": ""
+ },
+ {
+  "id": 21,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Serbest meslek, 61; baba-oğul ilişkisi doğru, veresiye listesi gerçekten o günlerdeki gibi, sonunda soru işareti güzeldi.",
+  "anakronizm": ""
+ },
+ {
+  "id": 20,
+  "devam": 5,
+  "inandirici": 5,
+  "duygu": 5,
+  "anlasilir": 5,
+  "neden": "Kalfayım, 69; baba tabureye oturup çay içerken bakmıyor, ben böyle yetiştim, 'Doğru' kelimesi ne kadar ağır, hiçbir hata göremedim, ustalara gösteririm.",
+  "anakronizm": ""
+ },
+ {
+  "id": 19,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Yedek parçacıyım, 52; toptancı yüzde 22 ve TSE damgası sahnesi tanıdık, ama gümrük kısmı bir cümleyle geçiştirilmiş, anlamaya çalışırken zorlandım ve cihaz fiyatı yanlış geldi.",
+  "anakronizm": "cihaz+parti için düşük tutar"
+ },
+ {
+  "id": 18,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Çiftçiyim, 47; baba çay içerken oğluna bakmıyor, biz de böyleydik, ama belge-gümrük anlatımı bana uzak, bir yerde takıldım.",
+  "anakronizm": ""
+ },
+ {
+  "id": 17,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Öğretmenim, 39; WhatsApp'tan gelen videoyu sonuna kadar izledim, 'Veresiye yoktur' ve elektrikçinin geri dönmesi güzel ders, anlaşıldı.",
+  "anakronizm": ""
+ },
+ {
+  "id": 16,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Mühendisim, 39; teknik doğrular doğru, bilanço mantıklı, ama duygu bölümü bende sadece orta, daha çok iyi bir hikâye gibi izledim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 15,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 5,
+  "neden": "Tamirciyim, 25; podcast gibi dinleyip bakmaya başladım, somun sıkma ve hortum sahnesi bizim dükkândaki gibi, bir iki rakamı yadırgadım ama güvenim bozulmadı.",
+  "anakronizm": ""
+ },
+ {
+  "id": 14,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Öğrenciyim, 23; TikTok'u sessizde izliyorum, yazılar ekranda kalınca anladım, ama ortada belge kısmı beni kopardı.",
+  "anakronizm": ""
+ },
+ {
+  "id": 13,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Mühendisim, 30; haber izlerim, hikâye sevmem, ama sayıları net verince beni tuttu, tutarlılık eksik, 3 milyondan 1.121 milyona geçiş açıklanmıyor.",
+  "anakronizm": ""
+ },
+ {
+  "id": 12,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Parça satıcısıyım, 61; Reels'te geziniyordum, sonuna kadar izledim; toptancı ve koli sahnesi bizim işin içinden, çok iyi.",
+  "anakronizm": ""
+ },
+ {
+  "id": 11,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Bankacıyım, 22; 3 saniyede karar veririm, kornayı beğendim, ama sonra belge ve gümrük kısmı uzadı, yarıda bırakabilirdim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 10,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "İş arıyorum, 30; dizi gibi izledim, baba tabure sahnesi güzel, ama ortası bende dağıldı, ilgimi toparlayamadım.",
+  "anakronizm": ""
+ },
+ {
+  "id": 9,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Mühendisim, 25; kısa videoyu geçerim, bu uzundu, hook iyi, ortada belge ve yüzde çok, yarıda bıraktım.",
+  "anakronizm": ""
+ },
+ {
+  "id": 8,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "İçerik üreticisiyim, 21; kısa videoyu geçerim, hook ve yazı kullanımı iyi, ama ortası ritim düşürüyor, tekrar izlemem.",
+  "anakronizm": ""
+ },
+ {
+  "id": 7,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Bankacıyım, 30; podcast dinler gibi baktım, ilk yarıda ilgim kayboldu, gümrük kısmı bana yabancı, ilk yarıda bırakırdım.",
+  "anakronizm": ""
+ },
+ {
+  "id": 6,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Sağlıkçıyım, 31; WhatsApp'tan geldi, açtım, baba sahnesi güzel ama sayılar ve belge bana ağır geldi, yarıda bırakabilirdim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 5,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 5,
+  "neden": "Tamirciyim, 45; çocukken babamın dükkânında vakum hortumunu parmakla kapatmayı öğrendim, 'Ses yok, kulak var' çok doğru, gözüm doldu, cihaz parası bana düşük geldi.",
+  "anakronizm": "cihaz fiyatı düşük"
+ },
+ {
+  "id": 4,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Tamirciyim, 51; baba 'Yanlış' deyince içim sızladı, lokma tezgâha çarpınca gülümsedim, yıldız sıkma doğru, ufak rakam pürüzü güvenimi bozmadı.",
+  "anakronizm": ""
+ },
+ {
+  "id": 3,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Emekliyim, 60; haberleri izlerim, hikâye sevmem; korna güzel, baba çayını içiyor, ama yarıdan sonra sayılar sıktı, bırakabilirdim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 2,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Tamirciyim, 22; 3 saniyede karar veririm, ilk sahne iyi, somun sıkma sahnesi doğru, ama gümrük kısmını geçerim, yarıda bırakabilirdim.",
+  "anakronizm": ""
+ },
+ {
+  "id": 1,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Çiftçiyim, 34; dizi izlerim, sahneler güzel anlatılmış, ama ortada gümrük bana uzak, hikâye ilgimi çekti ama etkilenmedim.",
+  "anakronizm": ""
+ }
+]
