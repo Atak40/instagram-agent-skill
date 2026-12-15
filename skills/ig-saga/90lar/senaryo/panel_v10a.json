@@ -1,0 +1,902 @@
+[
+ {
+  "id": 1,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Baba-oğul sahnesi dizi gibi hoşuma gitti ama sedan takasında ne olduğunu tam çözemedim; orası net olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 2,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Korna ve dökülen çay ilk saniyede tuttu, vakum hortumu işi doğru, kulakla arıza bulmak bizim işimiz; duygusu bana orta geldi.",
+  "anakronizm": null
+ },
+ {
+  "id": 3,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Çağrı cihazı, Murat 124, çay ocağı o günleri hatırlattı ama sedanın o parayla alınamayacağını biliyorum, güvenim sarsıldı.",
+  "anakronizm": "1996'da sedan milyarlıktı, 212 milyonla 'bir sedan kadar fark' orantısız"
+ },
+ {
+  "id": 4,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Dükkân sahnesi yerinde, vakum hortumu doğru; ama sedan hesabı ve TSE damgasıyla A.TR'nin karışması gözüme battı.",
+  "anakronizm": "1996'da sedan milyarlıktı, 212 milyonla 'bir sedan kadar fark' orantısız"
+ },
+ {
+  "id": 5,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "İlk saniyede tuttu, vakum sesi gerçek; ama hikâye ağır akıyor, benim sabrım kısa.",
+  "anakronizm": null
+ },
+ {
+  "id": 6,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Gümrük ve koli kısmında ne olup bittiğini anlamadım, yarıda bırakırdım; orası sadeleşse 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 7,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Gider, kasa, elde kalan var ama ciro yok; rakamlar bağlanmıyor, ilgiyle izledim, etkilenmedim.",
+  "anakronizm": null
+ },
+ {
+  "id": 8,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Kanca fena değil ama ortası yavaş, yazılar işini yapıyor; etkileyici bir an yakalayamadım.",
+  "anakronizm": null
+ },
+ {
+  "id": 9,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Üç saniyede tutmadı, rakamlar birbirine bağlanmadan geçti, ne iyi ne kötü.",
+  "anakronizm": null
+ },
+ {
+  "id": 10,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Baba-oğul sahnesi dokundu ama gümrük kısmında rakamlar hızlı geçti, takıldım.",
+  "anakronizm": null
+ },
+ {
+  "id": 11,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Korna açılışı iyi ama sonrası bana göre değil; anlaşılır, etkilemedi.",
+  "anakronizm": null
+ },
+ {
+  "id": 12,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Toptancı ve koli işini biliyorum; TSE damgasıyla A.TR belgesi karıştırılmış, gümrük sahnesinde takıldım.",
+  "anakronizm": null
+ },
+ {
+  "id": 13,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Hikâyeyi sevmem, soğuk kaldım; rakamlar bağlansa belki 3 verirdim.",
+  "anakronizm": null
+ },
+ {
+  "id": 14,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Sessizde yazılar yeterli oldu, ama duygu ekrandan geçmedi, ilgiyle izledim.",
+  "anakronizm": null
+ },
+ {
+  "id": 15,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Anlaşılır, vakum hortumu doğru; ama gümrük sahnesi bana uydurma geldi, kapıldığım yer yok.",
+  "anakronizm": null
+ },
+ {
+  "id": 16,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Çocukluğumdaki dükkânlar, çay bardağı, çağrı cihazı; sonuna kadar izledim.",
+  "anakronizm": null
+ },
+ {
+  "id": 17,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Baba taburesini bırakışı ve 'soru işaretini silme' gözümü doldurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 18,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Baba çay sahnesi içime işledi ama sedan kısmında akış koptu.",
+  "anakronizm": null
+ },
+ {
+  "id": 19,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "TSE damgası ile A.TR farklı şey, parça işinde bunu karıştırmazlar; yoksa güzel.",
+  "anakronizm": null
+ },
+ {
+  "id": 20,
+  "devam": 4,
+  "inandirici": 5,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Vakum hortumu ve kulakla dinleme tam usta işi, bir hata bulamadım.",
+  "anakronizm": null
+ },
+ {
+  "id": 21,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Hikâye sevmem, üç saniyede beni tutacak bir şey yok, yarıda kapattım.",
+  "anakronizm": null
+ },
+ {
+  "id": 22,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Kanca sessizde de çalışıyor ama bölüm 7 kopuk, etkilenmedim.",
+  "anakronizm": null
+ },
+ {
+  "id": 23,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Koli geri dönme sahnesi parça işinden gelen birine yarım hikâye gibi, ne iyi ne kötü.",
+  "anakronizm": null
+ },
+ {
+  "id": 24,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Çay ve tabure hoş, ama 212 milyonla sedan farkı kapanmaz, güvenim zedelendi.",
+  "anakronizm": "1996'da sedan milyarlıktı, 212 milyonla 'bir sedan kadar fark' orantısız"
+ },
+ {
+  "id": 25,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Uzun hikâyeyi severim, kapanıştaki soru işareti geri dönüşü bu yüzden hoşuma gitti.",
+  "anakronizm": null
+ },
+ {
+  "id": 26,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 3,
+  "neden": "Baba, çay, tabure beni 90'lara götürdü, rakamlar karıştı ama duygu kaldı.",
+  "anakronizm": null
+ },
+ {
+  "id": 27,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Mühendis gözüyle rakamlar bağlı değil, duygusu soğuk geldi.",
+  "anakronizm": null
+ },
+ {
+  "id": 28,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Anlaşılır, ama sedan ve gümrük kısmı kâğıt üstünde kalıyor, ilgiyle izledim.",
+  "anakronizm": "1996'da sedan milyarlıktı, 212 milyonla 'bir sedan kadar fark' orantısız"
+ },
+ {
+  "id": 29,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Reels'te tutar, tempo iyi; duygu için biraz daha kişisel an olsa 4 verirdim.",
+  "anakronizm": null
+ },
+ {
+  "id": 30,
+  "devam": 5,
+  "inandirici": 3,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Murat 124 ve çay ocağı tam bizim zaman; sadece o parayla sedan alınmazdı.",
+  "anakronizm": "1996'da sedan milyarlıktı, 212 milyonla 'bir sedan kadar fark' orantısız"
+ },
+ {
+  "id": 31,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Sessizde yazılar duygu verdi ama bölümler arası geçiş kopuk.",
+  "anakronizm": null
+ },
+ {
+  "id": 32,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Vakum hortumu ve kulak doğru, ama sedan hesabı ve damga kısmı eksik, güven zedelendi.",
+  "anakronizm": "1996'da sedan milyarlıktı, 212 milyonla 'bir sedan kadar fark' orantısız"
+ },
+ {
+  "id": 33,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Baba sahnesi güzel, sessizde gümrük kısmını anlamadım.",
+  "anakronizm": null
+ },
+ {
+  "id": 34,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Sessizde izlerken sesli anlar kayboldu, bölüm 6-7 bulanık.",
+  "anakronizm": null
+ },
+ {
+  "id": 35,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Emekli taksici ve Murat 124 bana tanıdık geldi, duygusu orta.",
+  "anakronizm": null
+ },
+ {
+  "id": 36,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Uzun hikâyeye alışığım, tutarlı ve sıcak.",
+  "anakronizm": null
+ },
+ {
+  "id": 37,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Dizi tadında, ama duyguya geçemedi.",
+  "anakronizm": null
+ },
+ {
+  "id": 38,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Kanca ve soru işareti geri çağrısı iyi çalışıyor, paylaşılır.",
+  "anakronizm": null
+ },
+ {
+  "id": 39,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Baba ile çay, çırağın tabure koyuşu beni ağlattı.",
+  "anakronizm": null
+ },
+ {
+  "id": 40,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Anladım ama sesli kısımlar yazıyla gelmeyince eksik kaldı.",
+  "anakronizm": null
+ },
+ {
+  "id": 41,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Veresiye listesi ve çek, nakit zamanı gerçekçi, gümrük kısmında kayboldum.",
+  "anakronizm": null
+ },
+ {
+  "id": 42,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Çırağın tabureyi koyduğu an hoşuma gitti, bizim iş.",
+  "anakronizm": null
+ },
+ {
+  "id": 43,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Uzak bir dünya, duygu geçmedi, sonuna kadar izledim ama etkilenmedim.",
+  "anakronizm": null
+ },
+ {
+  "id": 44,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Eski günlerimiz canlandı, sedan hesabı biraz abartılı ama duygu güçlü.",
+  "anakronizm": "1996'da sedan milyarlıktı, 212 milyonla 'bir sedan kadar fark' orantısız"
+ },
+ {
+  "id": 45,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Üç saniyede bırakmam, ilgi çekiciydi ama etkilenmedim.",
+  "anakronizm": null
+ },
+ {
+  "id": 46,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Baba sahnesi iyi, rakamlar bağlanmıyor, sessiz izledim.",
+  "anakronizm": null
+ },
+ {
+  "id": 47,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Kanca iyi, ama o dönem için rakamlar şüpheli.",
+  "anakronizm": null
+ },
+ {
+  "id": 48,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Ekran az bakarım, ilk yarıdan sonra kapattım.",
+  "anakronizm": null
+ },
+ {
+  "id": 49,
+  "devam": 2,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Hikâyeyi sevmem, üç saniyede bırakırdım.",
+  "anakronizm": null
+ },
+ {
+  "id": 50,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Güzel ama uzun, yarısında bırakabilirdim.",
+  "anakronizm": null
+ },
+ {
+  "id": 51,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Müşavir olarak 212 milyon ile sedan farkı bana bağlanmadı, ciro belirtilmemiş.",
+  "anakronizm": "1996'da sedan milyarlıktı, 212 milyonla 'bir sedan kadar fark' orantısız"
+ },
+ {
+  "id": 52,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Uzun videoyu severim, usta işi tutarlı, duygu normal.",
+  "anakronizm": null
+ },
+ {
+  "id": 53,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Tutmadı üç saniyede, ama anlaşılır, vakum hortumu doğru.",
+  "anakronizm": null
+ },
+ {
+  "id": 54,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Ortada koptum, kancası iyi.",
+  "anakronizm": null
+ },
+ {
+  "id": 55,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Kancası tuttu, ama bir şey bırakmadı.",
+  "anakronizm": null
+ },
+ {
+  "id": 56,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Hikâyeler bana göre değil, soğuk kaldım.",
+  "anakronizm": null
+ },
+ {
+  "id": 57,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Üç saniyede ilgimi çekmedi, kapattım.",
+  "anakronizm": null
+ },
+ {
+  "id": 58,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Baba sahneleri güzel, gümrük kısmında takıldım.",
+  "anakronizm": null
+ },
+ {
+  "id": 59,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Taksici sahnesi tanıdık, ama sedan kısmı karışık.",
+  "anakronizm": null
+ },
+ {
+  "id": 60,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Hikâye iyi ama beni duygulandırmadı.",
+  "anakronizm": null
+ },
+ {
+  "id": 61,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Anlaşılır, temiz anlatım, etkilenmedim.",
+  "anakronizm": null
+ },
+ {
+  "id": 62,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Gümrük ve koli kısmını anlamadım, orta.",
+  "anakronizm": null
+ },
+ {
+  "id": 63,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Çocukluk hatıralarımdaki dükkâna benziyor, sonuna kadar izledim.",
+  "anakronizm": null
+ },
+ {
+  "id": 64,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Çay ocağı, tabure, baba; gözüm doldu.",
+  "anakronizm": null
+ },
+ {
+  "id": 65,
+  "devam": 5,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Uzun izlerim, hikâye sürükleyici; sedan hesabı biraz uçuk.",
+  "anakronizm": null
+ },
+ {
+  "id": 66,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Güzel ama bölüm 6-7 karışık.",
+  "anakronizm": null
+ },
+ {
+  "id": 67,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Veresiye yoktur listesi ve camı indiren müşteri tam bizim esnaf dili.",
+  "anakronizm": null
+ },
+ {
+  "id": 68,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Üç saniyede tutmadı, sonra ilgimi çekti, yine de dağınık.",
+  "anakronizm": null
+ },
+ {
+  "id": 69,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 3,
+  "neden": "Veresiye listesi ve soru işareti bizim işimiz; rakamlar biraz karışık.",
+  "anakronizm": null
+ },
+ {
+  "id": 70,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Murat 124'lü taksiyi hatırladım, sedan fiyatı yanlış.",
+  "anakronizm": "1996'da sedan milyarlıktı, 212 milyonla 'bir sedan kadar fark' orantısız"
+ },
+ {
+  "id": 71,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Sessizde de anlaşıldı, orta.",
+  "anakronizm": null
+ },
+ {
+  "id": 72,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Üç saniyede tuttu, duygu için yeterli değil.",
+  "anakronizm": null
+ },
+ {
+  "id": 73,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Muhasebeci olarak ciro yok, rakamlar havada, soğuk kaldım.",
+  "anakronizm": null
+ },
+ {
+  "id": 74,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Baba sahnesi iyi, rakamlar zayıf.",
+  "anakronizm": null
+ },
+ {
+  "id": 75,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Bir iki yerde takıldım, ilgi orta.",
+  "anakronizm": null
+ },
+ {
+  "id": 76,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Müşavirin kâğıdında ciro olurdu, burada yalnızca elde kalan var; sedan fiyatı da tutmuyor.",
+  "anakronizm": "1996'da sedan milyarlıktı, 212 milyonla 'bir sedan kadar fark' orantısız"
+ },
+ {
+  "id": 77,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Kısa videoyu geçerim, ilk yarıda kapattım.",
+  "anakronizm": null
+ },
+ {
+  "id": 78,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "İlgimi çekti, duygu geçmedi.",
+  "anakronizm": null
+ },
+ {
+  "id": 79,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Genç usta olarak vakum hortumu ve kulak sahnesi çok iyi.",
+  "anakronizm": null
+ },
+ {
+  "id": 80,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Hikâye sevmem, üç saniyede bıraktım.",
+  "anakronizm": null
+ },
+ {
+  "id": 81,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Uzun videoyu severim, bakkalcı olarak veresiye yoktur listesi güzel.",
+  "anakronizm": null
+ },
+ {
+  "id": 82,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Reels'te tutar, duygusu orta.",
+  "anakronizm": null
+ },
+ {
+  "id": 83,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Sessizde duygulandım ama akış kopuk.",
+  "anakronizm": null
+ },
+ {
+  "id": 84,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Eski günler, tabure ve çay buharı; tam bir film.",
+  "anakronizm": null
+ },
+ {
+  "id": 85,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Ekspertiz olarak sedan hesabı yanlış, güven zedelendi.",
+  "anakronizm": "1996'da sedan milyarlıktı, 212 milyonla 'bir sedan kadar fark' orantısız"
+ },
+ {
+  "id": 86,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Güzel ama yarıda bırakabilirdim.",
+  "anakronizm": null
+ },
+ {
+  "id": 87,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Genç usta olarak kulakla arıza bulma sahnesi çok iyi.",
+  "anakronizm": null
+ },
+ {
+  "id": 88,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Baba sahneleri iyi, üç saniyede yakalamadı.",
+  "anakronizm": null
+ },
+ {
+  "id": 89,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Parça satıcısı olarak TSE ve A.TR karıştırılmış.",
+  "anakronizm": null
+ },
+ {
+  "id": 90,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Sonuna kadar izledim, başkasına da gösterdim.",
+  "anakronizm": null
+ },
+ {
+  "id": 91,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Üç saniyede ilgimi çekmedi, yarıda bıraktım.",
+  "anakronizm": null
+ },
+ {
+  "id": 92,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Güzel ama sedan hesabı tutmuyor ve gümrük kısmı karışık.",
+  "anakronizm": null
+ },
+ {
+  "id": 93,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Anladım, etkilenmedim.",
+  "anakronizm": null
+ },
+ {
+  "id": 94,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Güzel, ama beni tutmadı.",
+  "anakronizm": null
+ },
+ {
+  "id": 95,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Hikâyeyi sevmem, ama bölüm sayısı az, sonuna kadar izledim.",
+  "anakronizm": null
+ },
+ {
+  "id": 96,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Üç saniyede kararsızdım, sonra güzeldi.",
+  "anakronizm": null
+ },
+ {
+  "id": 97,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Ekspertiz olarak A.TR ve TSE kısmı eksik.",
+  "anakronizm": null
+ },
+ {
+  "id": 98,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Üç saniyede ilgi çekmedi, bıraktım.",
+  "anakronizm": null
+ },
+ {
+  "id": 99,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Çırak olarak tabure sahnesi hoş, genelde orta.",
+  "anakronizm": null
+ },
+ {
+  "id": 100,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Öğretmen olarak hikâye düzeni ve duygu çok iyi.",
+  "anakronizm": null
+ }
+]
