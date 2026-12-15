@@ -23,7 +23,8 @@ def srt(lines):
 
 def cover(path, text, color, bg=None, tag="30s PSYCHOLOGY", tr=False):
     W, H = 1080, 1920
-    if bg and os.path.exists(bg):
+    has_bg = bool(bg and os.path.exists(bg))
+    if has_bg:
         img = Image.open(bg).convert("RGB")
         s = max(W / img.width, H / img.height)
         img = img.resize((int(img.width * s) + 1, int(img.height * s) + 1))
@@ -35,28 +36,26 @@ def cover(path, text, color, bg=None, tag="30s PSYCHOLOGY", tr=False):
             k = y / H
             d.line([(0, y), (W, y)], fill=tuple(int(c * (1 - k) + 8 * k) for c in color))
         img = img.filter(ImageFilter.GaussianBlur(2))
-    # alttan karartma, yazı okunur olsun
-    shade = Image.new("L", (W, H))
-    ImageDraw.Draw(shade).rectangle([0, 0, W, H], fill=0)
-    for y in range(H // 3, H):
-        ImageDraw.Draw(shade).line([(0, y), (W, y)], fill=int(190 * (y - H // 3) / (H * 2 / 3)))
-    img = Image.composite(Image.new("RGB", (W, H)), img, shade)
     d = ImageDraw.Draw(img)
     up = text.replace("i", "İ").upper() if tr else text.upper()
     wrapped = textwrap.wrap(up, 14)
     size = 110
-    while True:  # en uzun satır 940 px'e sığana kadar küçült
+    while True:  # en uzun satır 900 px'e sığana kadar küçült
         f = ImageFont.truetype(FONT, size)
-        if max(d.textlength(l, font=f) for l in wrapped) <= 940: break
+        if max(d.textlength(l, font=f) for l in wrapped) <= 900: break
         size -= 4
-    y = 1050 - len(wrapped) * 65
-    for line in wrapped:  # Reels/Shorts ızgarasında ortadaki güvenli alan
+    lh = size + 25
+    top = 1330 if has_bg else 1050 - len(wrapped) * lh // 2
+    box_h = len(wrapped) * lh + 110
+    d.rounded_rectangle([50, top - 30, W - 50, top + box_h], 40, fill=(25, 25, 30))
+    y = top
+    for line in wrapped:
         w = d.textlength(line, font=f)
-        d.text(((W - w) / 2, y), line, font=f, fill="white", stroke_width=6, stroke_fill="black")
-        y += 135
+        d.text(((W - w) / 2, y), line, font=f, fill="white")
+        y += lh
     ft = ImageFont.truetype(FONT, 44)
     w = d.textlength(tag, font=ft)
-    d.text(((W - w) / 2, y + 30), tag, font=ft, fill=(255, 210, 120))
+    d.text(((W - w) / 2, y + 15), tag, font=ft, fill=(255, 210, 120))
     img.save(path)
 
 
