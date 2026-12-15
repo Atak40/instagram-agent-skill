@@ -9,3 +9,21 @@ Kurallar:
 - Her persona kısa bir `neden` yazar (kendi ağzından). Düşük puan verene "ne olsa 4 olurdu" da eklenir.
 - Çıktı JSON dizisi: `{id, devam, inandirici, duygu, anlasilir, neden, anakronizm}`.
 - Başarı: dört puan ortalaması ≥ 4.0 ve hiçbiri ≤ 2. Geçiş: 100'den en az 80 başarılı. `panel.py score` karar verir.
+
+## Sabit puan ölçeği (her turda aynı, turdan tura sertlik kaymasın diye)
+
+Puanlar duyguya değil davranışa bağlanır. Her persona kendi kriterleri için şunu uygular:
+
+| puan | devam | inandirici | duygu | anlasilir |
+| --- | --- | --- | --- | --- |
+| 5 | sonuna kadar izler, başkasına gösterir | bir hata bulamaz, ustası bile itiraz etmez | gözü dolar ya da gülümser, hatırlar | tek seferde, tekrar etmeden anlar |
+| 4 | sonuna kadar izler | küçük bir pürüz görür ama güvenini bozmaz | etkilenir, hikâyeyle kalır | anlar, en fazla bir yeri bulanık |
+| 3 | yarıda bırakabilir | bir iki hata güveni zedeler | ilgiyle izler ama etkilenmez | önemli bir yerde takılır |
+| 2 | ilk yarıda kapatır | belirgin hata, ciddiye almaz | soğuk kalır | akışı kaybeder |
+| 1 | ilk saniyelerde kapatır | uydurma görür | rahatsız olur | anlamaz |
+
+"4 olurdu" diyen persona, o eksikliğin giderilmesi gerekmediği halde 4 vermiyorsa kendi ölçeğine sadık değildir: küçük pürüz 4'ü engellemez.
+
+## Negatif kontrol
+
+Her yeni sürümle aynı turda, eski ve bilinen zayıf sürüm (v1) aynı rubrikle puanlanır. v1 geçerse panel bozuktur ve hiçbir geçiş sayılmaz.

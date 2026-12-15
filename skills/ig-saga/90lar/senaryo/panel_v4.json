@@ -1,0 +1,902 @@
+[
+ {
+  "id": 1,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Baba-oğul hikâyesi dizi gibi hoşuma gitti ama ekrandaki rakam yığını yordu; kalemler sadeleşse 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 2,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Korna ve çayın dökülmesi 3 saniyede tuttu, vakum hortumu işi gerçek usta işi; rakamlar ekranda hızlı geçiyor, sade olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 3,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Bip, tüplü televizyon bana tanıdık ama hikâye anlatımı yavaş geldi ve beni sarmadı; düz haber gibi net anlatsa duygu 4 olurdu.",
+  "anakronizm": "Enflasyon yıllık yüzde 80 civarıyken aylık gider ve işçilik fiyatı 9 ay boyunca sabit kalıyor."
+ },
+ {
+  "id": 4,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Dükkân sesi, tabure, baba bardağı ustalarımı hatırlattı; ama egzoz patlatan Murat 124 için balata işçiliği fiyatı söyleniyor, tutarsa inandırıcı 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 5,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Dükkân kalabalığı kendi çıraklığımı hatırlattı; gümrük-toptancı kısmında tempo düşüyor, kısalsa duygu 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 6,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 2,
+  "neden": "Baba-oğul kısmı güzel; SSK, A.TR gibi yabancı terimler ve rakamlar çok, sadeleşse anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 7,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "9 aylık net 226,5 milyonu 24 aya vurunca 604 milyon çıkıyor, ekranda 650 yazıyor; 'net kâr hızıyla' tutsa inandırıcı 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 8,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Büyük ekran yazısı ve korna açılışı iyi kanca; toptancı-gümrük ortasında tempo düşüyor, kısalsa duygu 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 9,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 4,
+  "neden": "Toplamlar tutuyor ama cihaz ile ilk parti eşit 40 milyonken 'en büyük kalem' deniyor ve anlatım bana mesafeli; duygu sahneleri rakamdan önce gelse 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 10,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Babadan dükkân kalması benim için hayal, taburenin bırakılması dokundu; sıfırdan başlayanı hiç göstermiyor, onu eklese inandırıcı 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 11,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Korna ve çay dökülmesi tuttu, 'bip yani çağrı cihazı' açıklaması işime yaradı; sondaki rakam bloğu uzun, kısalsa duygu 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 12,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Toptancıda yüzde yirmi iki, ithalde kırk, A.TR ve Çin vergisi o yılın gerçeği; antrepoda memurun balatayı ışığa tutması biraz sahne gibi ama kabul.",
+  "anakronizm": "Balatada 'E işareti' kontrolü 1996 antrepolarında bu kesinlikte değildi; TSE belgesi öne çıkardı."
+ },
+ {
+  "id": 13,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 2,
+  "anlasilir": 4,
+  "neden": "Ciro=işçilik+parça ve marj toplamları doğru çıktı; ama sahnelerdeki duygu bana fazla, bilgi daha yalın olsa duygu 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 14,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Sessizde izliyorum, anahtar sesi, tıkırtı, korna kayboluyor ve yazı yetmiyor; sesler yazıyla da verilse duygu 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 15,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Pompa, bobin sonra vakum hortumu çıkması gerçekten olur, doğru teşhis; dönemi bilmiyorum, ilk sahnede tıkırtı çözülse duygu 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 16,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Baba taburesi ve bardağı bizim dükkândaki hâli hatırlattı; sondaki hesap hızlı geçiyor, yavaşlasa anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 17,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Çocukken babamın dükkânına giderdim, kapanıştaki 'gözünü kapat' dokundu; ortadaki gümrük kısmı bana kuru geldi, kısalsa devam 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 18,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Korna ve çay dökmeyle başlaması dizi gibi sıcak, bip ve Murat 124'ü hatırlıyorum; duygu için baba biraz konuşsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 19,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Almanya'daki kuzen, A.TR, iade koli hep yaşadığımız şeyler, kuru yer yok; 'E işareti' vurgusu o yıl bu kadar net değildi, düzelse inandırıcı 4 olurdu.",
+  "anakronizm": "1996'da balatada 'E işareti' vurgusu abartılı; TSE belgesi esas olurdu."
+ },
+ {
+  "id": 20,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Baba hiç fiyat söylemezdi kısmı bizim usta gibi; anlatım dolambaçlı, düz konuşsa devam 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 21,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "İlk 3 saniyede haber gibi net bir şey bekledim, korna ve dökülen çay dizi gibi geldi; ilk cümlede sonuç rakamı olsa devam 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 22,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Altı korna ve başlık güçlü kanca; çok bölüm ve sık 'sen' hitabı yoruyor, bölümler birleşse anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 23,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Toptancı yüzde yirmi iki, ithalde kırk mantıklı anlatılmış; hikâye tarafı tanıdık kalıp, bir sürpriz olsa duygu 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 24,
+  "devam": 3,
+  "inandirici": 2,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "1996 kuruyla 40 milyon TL yaklaşık 600-700 dolar, ithal osiloskoplu motor test cihazı için çok ucuz ve 850 milyonluk dükkânla orantısız; fiyat tutsa inandırıcı 4 olurdu.",
+  "anakronizm": "1996'da kur 55-110 bin TL/dolar; 40 milyon TL ithal motor test cihazı için çok düşük, kuruluş kalemleri dolar karşılığıyla tutmuyor."
+ },
+ {
+  "id": 25,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Uzun izlerim; kapanışın açılışla halkalanması çok hoşuma gitti, rakam kısmı ağır, hafiflese inandırıcı 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 26,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 2,
+  "neden": "Veresiye ve paranın her ay değer kaybı bizim zamanın hâli; ekrandaki rakamları okuyup anlayamadım, büyük ve az yazılsa anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 27,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Akış basit, her bölüm tek fikir; bana hitap eden özel bir şey yok, benden bir yön gösterse devam 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 28,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Fiyat söylemenin zorluğu iş gereği tanıdık; ama egzozlu araca balata fiyatı söylenmesi bağlantısız, düzelse inandırıcı 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 29,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Baba-oğul bağı bizim dükkâna benziyor; 'bip' dönemini bilmiyorum, 1996 dokusu biraz daha verilse inandırıcı 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 30,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 2,
+  "neden": "Eski zamanları hatırladım ama rakamlar çok ve hızlı, anlayamadım; sadeleşse anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 31,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Sessiz izliyorum, ilk karelerde korna duyulmuyor ve yazı yok; ilk saniyede 'ALTI ARABA' diye yazı çıksa devam 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 32,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Tabure, çay bardağı, 'gözünü kapat dinle' tam bizim işin ruhu; başta duyduğu tıkırtının sonunda çözülmemesi havada kaldı, çözülse inandırıcı 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 33,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Bip, tüplü televizyon, veresiye dönemi doğru; duyguya geçiş hızlı, bir sahne daha dinlense duygu 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 34,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Zarf sahnesi kalfa olarak içime işledi ama çırak neden gözünü kaçırıyor söylenmiyor; açıklansa inandırıcı 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 35,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Emekli taksici sahnesi hoşuma gitti, fiyatı söylemeyi ilk kez görüyorum; bölümler kısa, biraz uzasa inandırıcı 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 36,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Uzun video izlerim, akış temiz; rakam sahnelerinde kuru kalıyor, bir müşteri hikâyesi daha olsa duygu 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 37,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Baba-oğul ilişkisi dizi gibi, bardak sahnesi güzel; gümrük kısmı uzak geldi, kısalsa devam 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 38,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Başlık ve kısa bölümler akıcı; 'Peki' ve 'sen' kalıbı tekrar ediyor ve ekran yazısı çok, azalsa anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 39,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Mahallede veresiye defteri hatırladım, bardağı boş bırakması dokundu; gümrük konusu karışık, sadeleşse anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 40,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Müşteri parayı geri istiyor sahnesi bizim dükkânda hep olur; tıkırtı başta açıldı, sonunda bağlanmasa devam 3'ten çıkmaz.",
+  "anakronizm": null
+ },
+ {
+  "id": 41,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Tüplü TV, bip, kahvehane dumanı tam o yıllar; A.TR ve antrepo kısmı kafamı karıştırdı, bir cümleyle açıklansa anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 42,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Sessizde yazılar yetti, çırak çay getirince gülümsedim; çırak hep zarf alan biri, bir cümlesi olsa duygu 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 43,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "1996 yazısı ve 'bip' benim hayatımda yok, ilk kare beni çekmedi; ilk saniyede bir yüz ya da hareket olsa devam 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 44,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Radyo haberinin kesilmesi ve korna açılışı tanıdık; rakamlar bana çok geldi, azalsa anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 45,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Baba-oğul sahnesi dokundu; sağlıkçı olarak sanayi terimlerine uzağım, 'antrepo' açıklansa anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 46,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Sessizde izliyorum, duygu sesle geliyor ve ben duyamadım; ses sahneleri ekrana yazılsa duygu 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 47,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Dönem detayları ve akış fena değil; sonda bilanço bölümü ekranda sıkışık, ayrılsa anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 48,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Yüzde yirmi iki ve kırk anlaşılır; çok bilgi, az heyecan, bir kriz sahnesi daha olsa devam 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 49,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Hikâye sevmem, ilk saniyede bana bir şey vermedi; hemen sonuç rakamı verse devam 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 50,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Dönem hâli tutuyor; A.TR ve E işareti kısmı bana yabancı, sadeleşse anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 51,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Hesap tutuyor ama gelir vergisi düz yüzde 30 verilmiş ve KDV, Bağ-Kur yok, 'MÜŞAVİR+TIR' belirsiz; bunlar düzelse inandırıcı 4 olurdu.",
+  "anakronizm": "1996 gelir vergisi kademeli tarifeydi, düz yüzde 30 vergi; KDV ve işveren Bağ-Kur primi hiç yok."
+ },
+ {
+  "id": 52,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Pompa, bobin sonra vakum hortumu çıkması sanayide hep olan şey, baba taburesi çok dokunaklı; kuru yer görmedim.",
+  "anakronizm": null
+ },
+ {
+  "id": 53,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Tıkırtı ilk sahnede açılıp çözümsüz kalıyor, usta olarak rahatsız etti; çözülse inandırıcı 4 olurdu, taburesi güzel.",
+  "anakronizm": null
+ },
+ {
+  "id": 54,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Akış açık ve anlaşılır; yeni bir şey öğrenmedim, farklı bir bakış olsa devam 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 55,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "'Veresiye yoktur' listesi bakkal olarak çok tanıdık; listeden sonra müşterinin neden döndüğü açık değil, açıklansa anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 56,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Akış anlaşılır, rakam toplamları tutuyor; bana yakın bir şey yok, bir genç karakter olsa duygu 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 57,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Haber isterim, hikâye başı beni tutmadı; ilk cümlede ne öğreneceğimi söylese devam 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 58,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Dönem hâlini hatırladım ama hikâye sevmem, duygu kısımları bana yavaş geldi; kısalsa duygu 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 59,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Emekli taksici sahnesi güzel; ayrıntılar yoğun, biraz daha sade olsa anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 60,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Başlangıç iyi ve anlatım temiz; 3 bölüm sonra aynı kalıp tekrar ediyor, değişse duygu 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 61,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Haberci gibi net bilgi veriyor; hikâye kısmı uzun, kısalsa devam 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 62,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Sadece WhatsApp'ta gelen video olsa ilk saniyede geçerdim; ilk karede insan yüzü olsa devam 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 63,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Dizi gibi izledim, baba-oğul bardak sahnesi çok iyi; gümrük A.TR kısmı anlaşılmadı, sadeleşse 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 64,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "O yılların dumanlı kahvehanesi ve veresiye derdi doğru; ekrandaki rakamlar çok, okuyamadım, azalsa anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 65,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Esnaf olarak 'paranın değeri her ay düşüyor, fiyat defterde gün gün' cümlesi o yıl tam böyleydi; hesap da dengeli.",
+  "anakronizm": null
+ },
+ {
+  "id": 66,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Baba-oğul hikâyesi bana dokundu ve sürükledi; ev kadını olarak A.TR kısmı kuru, kısalsa inandırıcı 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 67,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Veresiye yoktur, kahvehane, çay bardağı hepsi bizim dükkânın hâli; sondaki sessiz bardak sahnesi çok iyi.",
+  "anakronizm": null
+ },
+ {
+  "id": 68,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Çırak olarak ilk karelerde çırağın hiç sesi yok, geçtim; ilk saniyede çırak bir cümle söylese devam 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 69,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Sessizde 'tık tık' yazısı hoşuma gitti, veresiye dönemi doğru; anahtar sesi yazıyla verilse duygu 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 70,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Emekli taksici Murat 124 sahnesi tam doğru, fiyat söyleyememe hâli güzel; egzozdan balatanın fiyatına geçiş bağlantısız, düzelse anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 71,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Radyo ve korna açılışı tutuyor; fiyatlar 9 ay boyunca aynı kalıyor, enflasyon yıllık yüzde 80'ken, düzelse inandırıcı 4 olurdu.",
+  "anakronizm": "Enflasyon yıllık yüzde 80 civarıyken aylık gider ve işçilik fiyatı 9 ay boyunca değişmiyor."
+ },
+ {
+  "id": 72,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "İlk saniye korna beni tuttu, ortadaki gümrük bölümü sıkıcı; kısalsa duygu 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 73,
+  "devam": 3,
+  "inandirici": 2,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Spiker 'bir milyar yüz milyon' diyor, ekranda 1.121.000.000 yazıyor; muhasebeci gözüm takıldı, aynı olsa inandırıcı 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 74,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Sessizde izledim, bölümler kısa ve akıcı; bankacı olarak toplamları doğru buldum, duygu ses olmadan zayıf kaldı, yazıyla desteklense 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 75,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 2,
+  "neden": "A.TR, antrepo, SSK kelimelerini bilmiyorum, anlayamadım; ekranda açıklama olsa anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 76,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Aritmetik doğru, toplayınca 86,8 milyon ve 226,5 milyon tutuyor; 'MÜŞAVİR+TIR' kalemi 1996'da ne, belirsiz, açıklansa inandırıcı 4 olurdu.",
+  "anakronizm": "'TIR' kalemi belirsiz (kamyon mu, ticaret odası mı?)."
+ },
+ {
+  "id": 77,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Baba-oğul bağı dokundu; sanayi terimleri uzak, kısa açıklama olsa anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 78,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Ailemde de usta var, taburesi ve çay lekesi tanıdık; rakam kısmı yoğun, azalsa anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 79,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Cihaz yanıldı kulak yanılmadı kısmı gerçek, genç usta olarak sevdim; 'tık tık' çözümsüz, çözülse duygu 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 80,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 2,
+  "anlasilir": 3,
+  "neden": "Haberleri seven biri olarak ilk karede bana bir şey vaat edilmedi; ilk saniyede soru çıksa devam 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 81,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Uzun izlerim, akış temiz; ortada tekrar eden kalıp var, değişse duygu 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 82,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Başlangıç hoş; ortada bilgi yükü ağır, yarıya insse anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 83,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Sessizde yazılı bilgiler yeterli ve anlaşılır; duygu için ses lazım, ses yazıyla verilse duygu 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 84,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Anlatım sıcak, dönem hâli tutuyor; rakamlar fazla, azalsa anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 85,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "İthal parça ve yedek parça fiyatı mantıklı; ekspertiz gözüyle 175.000 işçilik fiyatını diğer fiyatlarla kıyaslayamadım, kıyas olsa inandırıcı 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 86,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Başlangıç ve dönem dokusu hoşuma gitti; yoğun rakam yüklenmesi yordu, azalsa duygu 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 87,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Ailede usta var, taburesi, çay bardağı, 'gözünü kapat dinle' resmen bizim ev; 90'ları bilmiyorum, dönem dokusu bir kez daha verilse inandırıcı 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 88,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Dönem yaşantısı doğru; hikâye anlatışı bana yavaş, kısalsa devam 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 89,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "İthalde yüzde 40, toptancıda 22 anlaşılır ve mantıklı; duygu sahneleri ayrı kalıyor, bağlansa duygu 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 90,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Uzun sevenim, baba bardağını boş bırakması içime işledi, sonda dükkân kendi sesini çıkarıyor güzeldi.",
+  "anakronizm": null
+ },
+ {
+  "id": 91,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Baba-oğul sahnesi güzel; gümrük kısmı sağlık işimden çok uzak, kısalsa anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 92,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Dönem dokusu doğru ama bana çok rakam geldi, azalsa anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 93,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Ailemdeki usta gibi, tabure hoşuma gitti; dönem bilgisi yüzeysel, biraz daha detay olsa inandırıcı 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 94,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Anlaşılır ve temiz; taksici olarak araç tarafı kısa geçiyor, uzasa devam 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 95,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Rakamları kontrol ettim, ciro ve vergi tutuyor, ama 3 saniyede çekmedi ve duygu sahnesi az, ilk saniye güçlense devam 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 96,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Tüplü TV ve bip hatırlattı, bardak sahnesi güzel; rakamlar sıkışık, azalsa anlaşılır 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 97,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Ekspertiz gözüyle cihaz yanılgısı doğru ve iade zararı mantıklı; duygu kısmı kısa, bir sahne daha olsa duygu 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 98,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "İlk 3 saniye beni tutmadı, 1996 uzak; ilk kare daha canlı olsa devam 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 99,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Çırak olarak çırağın çay getirmesi içime dokundu; dönemi bilmiyorum, açıklama olsa inandırıcı 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 100,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Emekli öğretmen olarak anlatım sıcak; ekran yazıları hızlı geçiyor, yavaşlasa anlaşılır 4 olurdu.",
+  "anakronizm": null
+ }
+]
