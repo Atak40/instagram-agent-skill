@@ -1,0 +1,902 @@
+[
+ {
+  "id": 1,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Çiftçiyim, gider derdini bilirim; altı korna beni tuttu, kalemleri kafamda topladım.",
+  "anakronizm": null
+ },
+ {
+  "id": 2,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "İlk üç saniyede korna ve bip beni tuttu, tık tık sahnesi tam usta işi.",
+  "anakronizm": null
+ },
+ {
+  "id": 3,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Hikâye sevmem ama bip ve Murat gençliğimi getirdi, sonlara doğru rakamlar yordu; ekran yazıları azalsa 4 olurdu.",
+  "anakronizm": "'tüplü televizyon' o devirde sadece 'televizyon' denirdi"
+ },
+ {
+  "id": 4,
+  "devam": 5,
+  "inandirici": 3,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Tabure altındaki çay lekesi bendim, ama çırağı SSK'lı yazmışlar ve minibüs diye Şahin saymışlar, ustalık zedelendi.",
+  "anakronizm": "1996'da çırak çoğu yerde SSK'sız çalışırdı; Şahin/Doğan binek araçtır, minibüs değil; 'minibüslerin hepsi' ifadesi karışık"
+ },
+ {
+  "id": 5,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Tık tık ve vakum hortumu hakikat, babanın bardağı da içime işledi.",
+  "anakronizm": null
+ },
+ {
+  "id": 6,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Videoya pek bakmam ama kısa bölümler akıp gitti, boş bardak bana dokundu.",
+  "anakronizm": null
+ },
+ {
+  "id": 7,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Rakamları topladım, 226 milyon 9 aya bölünüp 24 ayla çarpılınca 604 çıkıyor, 650 değil; bu düzelse 4 olurdu.",
+  "anakronizm": "9 ay netinden 24 ay birikim 604 milyon çıkar, ekranda 650 yazıyor"
+ },
+ {
+  "id": 8,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Kanca güçlü, EKRAN yazıları hikâyeyi sessizde de taşıyor.",
+  "anakronizm": null
+ },
+ {
+  "id": 9,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Birikim 650 değil 604 çıkıyor, mühendis olarak güvenim sarsıldı; duygu bölümleri benim için kısa kaldı.",
+  "anakronizm": "9 ay netinden 24 ay birikim 604 milyon çıkar, ekranda 650 yazıyor"
+ },
+ {
+  "id": 10,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Devralma fikri kafama yattı, kasada 3 milyon kalması gerçekçi geldi.",
+  "anakronizm": null
+ },
+ {
+  "id": 11,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Kornalar iyi, hikâye düzgün ama beni duygulandırmadı, rakam akışı bankacı gibi geldi.",
+  "anakronizm": null
+ },
+ {
+  "id": 12,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Toptancıda %22 doğru, ama 1996'da antrepoda memur E işaretini sormazdı, Şahin de minibüs olmaz; kalanı çok tanıdık.",
+  "anakronizm": "Şahin/Doğan binek araçtır, minibüs değil; 'minibüslerin hepsi' ifadesi karışık; 1996'da 'E işareti' kontrolü bu kadar sıkı değildi"
+ },
+ {
+  "id": 13,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Hikâye sevmem, rakam ekranları dolu, 6 dakika bana uzun; kalemler bölünse 4 olurdu.",
+  "anakronizm": "9 ay netinden 24 ay birikim 604 milyon çıkar, ekranda 650 yazıyor"
+ },
+ {
+  "id": 14,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Sessizde izledim, EKRAN yazıları yetti, son bölüm biraz uzun ama akıp gitti.",
+  "anakronizm": null
+ },
+ {
+  "id": 15,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Podcast gibi dinleyince ekrandaki kalemleri kaçırıyorum, sesli anlatım rakamı da söylese 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 16,
+  "devam": 5,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Dizi gibi izledim, ama birikim hesabı tutmuyor, mühendis gözüm takıldı.",
+  "anakronizm": "9 ay netinden 24 ay birikim 604 milyon çıkar, ekranda 650 yazıyor"
+ },
+ {
+  "id": 17,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Sadece WhatsApp'ım ama bu video sonuna kadar kaldırdı, öğretmen olarak anlatım temiz.",
+  "anakronizm": null
+ },
+ {
+  "id": 18,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Baba boş bardağı bıraktığında içim sızladı, kanca üç saniyede tuttu.",
+  "anakronizm": null
+ },
+ {
+  "id": 19,
+  "devam": 5,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Parçacıyım, %22 doğru; ama Şahin'i minibüs yapmışlar, takılmadan izlenmez.",
+  "anakronizm": "Şahin/Doğan binek araçtır, minibüs değil; 'minibüslerin hepsi' ifadesi karışık"
+ },
+ {
+  "id": 20,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 5,
+  "anlasilir": 3,
+  "neden": "Hikâye sevmem ama baba ve usta kalfa halini bilirim; televizyona 'tüplü' demezdik, çırak da SSK'sızdı.",
+  "anakronizm": "'tüplü televizyon' o devirde sadece 'televizyon' denirdi; 1996'da çırak çoğu yerde SSK'sız çalışırdı"
+ },
+ {
+  "id": 21,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Haberleri izlerim, bu bana uzun geldi; yarıdan sonra rakam yığıldı, kısalsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 22,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Kendi içeriğimde böyle akış isterdim, bölümler kısa ve kanca iyi.",
+  "anakronizm": null
+ },
+ {
+  "id": 23,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Parçacıyım, %22 toptan marjı bizim defterde de böyle, hikâye de güzel akıyor.",
+  "anakronizm": null
+ },
+ {
+  "id": 24,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Mühendis olarak hesaba baktım, birikim tutmuyor; vergi düz %30 olmazdı, gerisi iyi.",
+  "anakronizm": "9 ay netinden 24 ay birikim 604 milyon çıkar, ekranda 650 yazıyor; gelir vergisi 1996'da kademeliydi, düz %30 değil"
+ },
+ {
+  "id": 25,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Uzun video severim, bölümler temiz, bilanço sahnesi anlaşılır.",
+  "anakronizm": null
+ },
+ {
+  "id": 26,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Babanın çayı ve tabure güzeldi ama rakamlar çok, bilanço anlamadım; sadeleşse 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 27,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "3 saniyede korna iyi ama sonra hesaplar sıkıcı, birikim de tutmuyor.",
+  "anakronizm": "9 ay netinden 24 ay birikim 604 milyon çıkar, ekranda 650 yazıyor"
+ },
+ {
+  "id": 28,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Ekspertizciyim, cihaz 40 milyon bana az geldi ve E işareti o yıllarda bu kadar konuşulmazdı; hikâye yine de iyi.",
+  "anakronizm": "40 milyonluk ithal motor test cihazı 1996 için fazla ucuz (yaklaşık 500 dolar)"
+ },
+ {
+  "id": 29,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Bip nedir diye merak ettim, açıklama güzel, hikâye iyi izlendi.",
+  "anakronizm": null
+ },
+ {
+  "id": 30,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Bip, Murat, tabure, hepsi benim gençliğim, gözüm doldu.",
+  "anakronizm": null
+ },
+ {
+  "id": 31,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Sessizde izledim, yazılar yetiyor ama bilanço bölümü çok yoğun.",
+  "anakronizm": null
+ },
+ {
+  "id": 32,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Ustayım, 1996'yı yaşadım; çırak SSK'sız, Şahin minibüs değil, ama tık tık sahnesi yürek yaktı.",
+  "anakronizm": "1996'da çırak çoğu yerde SSK'sız çalışırdı; Şahin/Doğan binek araçtır, minibüs değil; 'minibüslerin hepsi' ifadesi karışık; 'tüplü televizyon' o devirde sadece 'televizyon' denirdi"
+ },
+ {
+  "id": 33,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Sessizde izledim, hikâye anlaşılıyor ama 650 milyon yazısını okuyup geçtim.",
+  "anakronizm": null
+ },
+ {
+  "id": 34,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Kalfayım, hortum sahnesi doğru; sessizde bile hikâye anlaşıldı.",
+  "anakronizm": null
+ },
+ {
+  "id": 35,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Emekli taksici sahnesi bizden biri, baba bardağı da vurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 36,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "İş arayan olarak devralma fikri umut verdi, anlatım temiz.",
+  "anakronizm": null
+ },
+ {
+  "id": 37,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Dizi gibi akıyor, bip yeniydi bana, açıklama iyi geldi.",
+  "anakronizm": null
+ },
+ {
+  "id": 38,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "İçerik gözüyle kanca güçlü, ama duygu üç sahneyle sınırlı kalıyor; biraz daha olsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 39,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Baba oğul sahnesi çok sıcak, ailemizdeki dükkânı hatırlattı.",
+  "anakronizm": null
+ },
+ {
+  "id": 40,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Kalfayım, hortum sahnesi gerçek, ama ekran yazılarında MÜŞAVİR+TIR neydi anlamadım.",
+  "anakronizm": null
+ },
+ {
+  "id": 41,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Elli yaşıma geldim, veresiye listesi ve mayıs boşluğu tanıdık.",
+  "anakronizm": null
+ },
+ {
+  "id": 42,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Çırağım, çırağın gözü kaçırması bana tanıdık, sessizde de takip ettim.",
+  "anakronizm": null
+ },
+ {
+  "id": 43,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Bip ve çağrı cihazını bilmiyordum, açıklandı ama 1996 fiyatları bana yabancı geldi.",
+  "anakronizm": null
+ },
+ {
+  "id": 44,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Bu video bizim gençliği anlatıyor, kornalar ve radyo çok doğru.",
+  "anakronizm": null
+ },
+ {
+  "id": 45,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Kısa videoya alışığım ama bu yarıda bırakılmadı, bölümler akıcı.",
+  "anakronizm": null
+ },
+ {
+  "id": 46,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Bankacı olarak düz %30 vergi ve 650 milyon tutmadı; sade hesap olsa 4 olurdu.",
+  "anakronizm": "9 ay netinden 24 ay birikim 604 milyon çıkar, ekranda 650 yazıyor; gelir vergisi 1996'da kademeliydi, düz %30 değil"
+ },
+ {
+  "id": 47,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Dijitalde işim, bu kurgu ve dönem dokusu bana ilham verdi, boş bardak bitti beni.",
+  "anakronizm": null
+ },
+ {
+  "id": 48,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Podcast dinleyiciyim, ekran yazısı olmadan kalemleri alamıyorum; sesli özet eklense 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 49,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Hikâye sevmem ama baba sahneleri güzeldi, rakamlar kafamı karıştırdı.",
+  "anakronizm": null
+ },
+ {
+  "id": 50,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Dizi gibi seyrettim, boş işsiz günleri anlatan kısım bana tanıdık.",
+  "anakronizm": null
+ },
+ {
+  "id": 51,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Muhasebeciyim, vergi düz %30 olmaz ve birikim 604 çıkıyor, 650 değil; bunlar düzelirse 4 olurdu.",
+  "anakronizm": "gelir vergisi 1996'da kademeliydi, düz %30 değil; 9 ay netinden 24 ay birikim 604 milyon çıkar, ekranda 650 yazıyor"
+ },
+ {
+  "id": 52,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Kalfayım, hortum bulunan sahne doğruydu, bölümler aktı.",
+  "anakronizm": null
+ },
+ {
+  "id": 53,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Ustayım, tıkırtı dinleyip hortumu bulmak gerçek, ama 40 milyonluk cihaz o devirde fazla ucuz.",
+  "anakronizm": "40 milyonluk ithal motor test cihazı 1996 için fazla ucuz (yaklaşık 500 dolar)"
+ },
+ {
+  "id": 54,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Öğrenci olarak ilginç buldum ama beni çok etkilemedi.",
+  "anakronizm": null
+ },
+ {
+  "id": 55,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Bakkalım, veresiye yok listesi tanıdık geldi, dükkân derdi hep aynı.",
+  "anakronizm": null
+ },
+ {
+  "id": 56,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Haber izlerim ama bu bölümlere ayrılmış iyi bir hikâye, yine de kalbime işlemedi.",
+  "anakronizm": null
+ },
+ {
+  "id": 57,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Çiftçiyim, 3 saniyede kornalar tuttu ama sonlara doğru rakamlar hızlı geçti.",
+  "anakronizm": null
+ },
+ {
+  "id": 58,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Ev hanımıyım, baba boş bardak bırakınca ağladım.",
+  "anakronizm": null
+ },
+ {
+  "id": 59,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Taksiciyim, Murat 124 ve egzoz sahnesi güldürdü, hikâye iyi.",
+  "anakronizm": null
+ },
+ {
+  "id": 60,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Taksici arkadaşım gibi, emekli taksici fiyat sahnesi çok doğru.",
+  "anakronizm": null
+ },
+ {
+  "id": 61,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "İçerik üreticisiyim, haber gibi izledim, duygu sahneleri kısa kaldı, 6 dakika bana uzun.",
+  "anakronizm": null
+ },
+ {
+  "id": 62,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Çiftçiyim, hikâye güzel ama bilanço bölümünde kaybolup geçtim.",
+  "anakronizm": null
+ },
+ {
+  "id": 63,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Öğretmenim, dizi gibi izledim, öğrencilere gösterilir.",
+  "anakronizm": null
+ },
+ {
+  "id": 64,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Emekliyim, çay ocağı ve kahvehane sahneleri 1996'yı tam anlatıyor.",
+  "anakronizm": null
+ },
+ {
+  "id": 65,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Uzun videoyu severim, rakamlar temiz, kapanış güzel.",
+  "anakronizm": null
+ },
+ {
+  "id": 66,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Ev hanımıyım, aile dükkânı hikâyesi hoşuma gitti.",
+  "anakronizm": null
+ },
+ {
+  "id": 67,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Bakkalım, veresiye yok listesi bizim dükkânın hikâyesi, çok doğru.",
+  "anakronizm": null
+ },
+ {
+  "id": 68,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Çırağım, haber gibi izledim, çırağın rolü bana iyi geldi ama hikâye beni sarmadı.",
+  "anakronizm": null
+ },
+ {
+  "id": 69,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Bakkalım, tabure ve çay bardağı bana babamı hatırlattı.",
+  "anakronizm": null
+ },
+ {
+  "id": 70,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 3,
+  "neden": "Emekli taksiciyim, Murat 124 sahnesi bizim yıllar; podcast gibi dinleyince rakamlar kayboldu.",
+  "anakronizm": null
+ },
+ {
+  "id": 71,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Emekliyim, 3 saniyede korna beni tuttu, hikâye güzel.",
+  "anakronizm": null
+ },
+ {
+  "id": 72,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Serbest çalışıyorum, gider hesabı bana tanıdık, akış temiz.",
+  "anakronizm": null
+ },
+ {
+  "id": 73,
+  "devam": 3,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Muhasebeciyim, düz vergi ve 650 milyon bana yanlış geldi; hikâye bunlardan öte değil.",
+  "anakronizm": "gelir vergisi 1996'da kademeliydi, düz %30 değil; 9 ay netinden 24 ay birikim 604 milyon çıkar, ekranda 650 yazıyor"
+ },
+ {
+  "id": 74,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Bankacıyım, birikim hesabını kontrol edince tutmadı, gerisi iyi.",
+  "anakronizm": "9 ay netinden 24 ay birikim 604 milyon çıkar, ekranda 650 yazıyor"
+ },
+ {
+  "id": 75,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Bip komikti, 1996 benim için hayal gibi, duygu bana az geldi.",
+  "anakronizm": null
+ },
+ {
+  "id": 76,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Muhasebeciyim, vergi düz %30 değildi o yıllarda; gerisi iyi izlendi.",
+  "anakronizm": "gelir vergisi 1996'da kademeliydi, düz %30 değil"
+ },
+ {
+  "id": 77,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Sağlıkçıyım, kısa bölümler iyi ama duygu bana uzak kaldı.",
+  "anakronizm": null
+ },
+ {
+  "id": 78,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Öğrenciyim, dizi gibi izledim, bip ve çağrı cihazı ilgimi çekti.",
+  "anakronizm": null
+ },
+ {
+  "id": 79,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Genç ustayım, vakum hortumu sahnesi doğru, kanca da iyi.",
+  "anakronizm": null
+ },
+ {
+  "id": 80,
+  "devam": 2,
+  "inandirici": 3,
+  "duygu": 3,
+  "anlasilir": 3,
+  "neden": "Haber izlerim, 6 dakika uzun geldi, yarısında kapattım; kısalsa 4 olurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 81,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "YouTube'da uzun izlerim, bu bilanço hikâyesi iyi bölümlenmiş.",
+  "anakronizm": null
+ },
+ {
+  "id": 82,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Reels gibi akıyor, bölümler kısa, rakamlar ekrana yazılı.",
+  "anakronizm": null
+ },
+ {
+  "id": 83,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Sessizde izledim, hikâye anlaşılıyor ama MÜŞAVİR+TIR ne demek anlamadım.",
+  "anakronizm": null
+ },
+ {
+  "id": 84,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Emekliyim, radyo ve çay bardağı, gençliğim canlandı.",
+  "anakronizm": null
+ },
+ {
+  "id": 85,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Ekspertizciyim, tabure ve cihaz hikâyesi güzel, ama 40 milyon cihaz ucuz ve Şahin minibüs olmaz.",
+  "anakronizm": "40 milyonluk ithal motor test cihazı 1996 için fazla ucuz (yaklaşık 500 dolar); Şahin/Doğan binek araçtır, minibüs değil; 'minibüslerin hepsi' ifadesi karışık"
+ },
+ {
+  "id": 86,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Serbest meslekteyim, gider derdi bana tanıdık, akış temiz.",
+  "anakronizm": null
+ },
+ {
+  "id": 87,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Ustayım, hortum sahnesi güzel, tıkırtı dinleme doğru.",
+  "anakronizm": null
+ },
+ {
+  "id": 88,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Emekliyim, 3 saniyede korna beni tuttu, dönem sesi yerinde.",
+  "anakronizm": null
+ },
+ {
+  "id": 89,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Parçacıyım, toptan marj hesabı doğru, iyi anlatılmış.",
+  "anakronizm": null
+ },
+ {
+  "id": 90,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Emekliyim, uzun videoyu izlerim, baba ve oğul sahnesi gözümü doldurdu.",
+  "anakronizm": null
+ },
+ {
+  "id": 91,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Sağlıkçıyım, kısa bölümler akıyor, duygu bana yetmedi.",
+  "anakronizm": null
+ },
+ {
+  "id": 92,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Emekliyim sayılırım, hikâye güzel ama rakamlar çok, bilançoyu anlayamadım.",
+  "anakronizm": null
+ },
+ {
+  "id": 93,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Bakkalım, dizi gibi izledim, veresiye listesi güzeldi.",
+  "anakronizm": null
+ },
+ {
+  "id": 94,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Taksiciyim, 10 saniyede tuttu, bölümler kısa.",
+  "anakronizm": null
+ },
+ {
+  "id": 95,
+  "devam": 3,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Haber izlerim, ilgimi çekerse izlerim, buradaki hikâye yarı yarıya çekti.",
+  "anakronizm": null
+ },
+ {
+  "id": 96,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "İçerik üreticiyim ama 1996'yı yaşadım, dönem dokusu tam.",
+  "anakronizm": null
+ },
+ {
+  "id": 97,
+  "devam": 4,
+  "inandirici": 3,
+  "duygu": 4,
+  "anlasilir": 3,
+  "neden": "Ekspertizciyim, cihaz fiyatı az, podcast gibi dinleyince rakamları kaçırdım.",
+  "anakronizm": "40 milyonluk ithal motor test cihazı 1996 için fazla ucuz (yaklaşık 500 dolar)"
+ },
+ {
+  "id": 98,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 3,
+  "anlasilir": 4,
+  "neden": "Öğrenciyim, kısa bölümler iyi ama duygu bana az geldi.",
+  "anakronizm": null
+ },
+ {
+  "id": 99,
+  "devam": 4,
+  "inandirici": 4,
+  "duygu": 4,
+  "anlasilir": 4,
+  "neden": "Çırağım, sessizce izledim, çırak çay getirince gülümsedim.",
+  "anakronizm": null
+ },
+ {
+  "id": 100,
+  "devam": 5,
+  "inandirici": 4,
+  "duygu": 5,
+  "anlasilir": 4,
+  "neden": "Öğretmenim, uzun video severim, kapanıştaki tabure sahnesi beni etkiledi.",
+  "anakronizm": null
+ }
+]
