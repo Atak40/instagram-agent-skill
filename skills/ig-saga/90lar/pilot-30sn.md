@@ -12,12 +12,12 @@ HİKÂYE KURGU · 1996 · RAKAMLAR HAYALİ
 ## Ortak stil (her resme ve klibe ekle)
 
 **TR:** 1996 Türkiye, sanayi sitesinde küçük bir oto tamirhane.
-- Sıcak, hafif solgun renkler, 35 mm film grenli, sabah ışığı.
-- Gerçekçi resimli roman havası.
+- Sade, düz renkli çizgi film; referans: referans/stil.jpg.
+- Kalın siyah kontur, yuvarlak beyaz yüzler, nokta gözler, toprak tonları, krem kâğıt dokusu.
 - Yağ lekeleri, sac kepenk, el boyaması tabela.
 
 **EN (yapay zekâ aracına yapıştır):**
-`1996 Turkey, small auto repair shop in an industrial estate, warm faded film colors, 35mm film grain, soft morning light, realistic graphic-novel illustration style, oil stains, metal roller shutter, hand-painted signboard, vertical 9:16`
+`1996 Turkey, small auto repair shop in an industrial estate, simple flat cartoon illustration in the style of the reference image, children's picture-book look, thick black ink outlines, round plain white faces, small black dot eyes, muted earthy colors, light hatching, cream paper background, oil stains, metal roller shutter, vertical 9:16`
 
 **Olmasın:** cep telefonu, modern araba, LED, plastik tabela, düz ekran, bugünkü kıyafetler.
 `no smartphones, no modern cars, no LED lights, no plastic signs, no flat screens`

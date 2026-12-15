@@ -1,79 +1,86 @@
 # Karakter kartları · Babanın Dükkânı · 1996
 
-Kullanım:
-1. Önce her karakterin "karakter sayfası" komutunu çalıştır: önden, yandan ve 3/4 açıdan, düz arka planda.
-2. Beğendiğin sayfayı sonraki tüm resimlerde "referans resim" olarak yükle. Aracın destekliyorsa seed sabit kalsın.
-3. Sahne komutlarına karakterin "kısa kimlik" satırını aynen kopyala.
+**Stil referansı:** `referans/stil.jpg` (kullanıcının seçtiği çizim). Her üretimde bu resmi stil referansı olarak yükle.
+
+Stilin kuralları:
+- Sade, düz renkli çizgi film, çocuk kitabı havası.
+- Kalın siyah mürekkep kontur.
+- Yuvarlak, düz beyaz yüzler, küçük siyah nokta gözler, ince çizgi ağız. Yüzde gölge yok.
+- Toprak tonları: kahverengi, bordo, lacivert, haki, siyah.
+- Kumaşta hafif tarama ve yama dokusu. Krem kâğıt zemin.
+- Karakterler düz, önden, kollar yanda.
+
+Bu stilde ince detaylar (yara izi, kirli sakal, saat) görünmez. Karakteri ayırt eden şeyler: saç, bıyık, şapka, kıyafet rengi ve elindeki eşya.
 
 Hepsi kurgu karakterdir, gerçek kişi değildir.
+
+**Ortak stil satırı (her komutun sonuna ekle):**
+```
+simple flat cartoon illustration in the style of the reference image, children's picture-book look, thick black ink outlines, round plain white faces, small black dot eyes, tiny line mouth, no facial shading, muted earthy colors, light hatching on clothes, cream paper background
+```
 
 ---
 
 ## SEN (oğul, 25 yaş)
+Referanstaki çocuğun büyümüş hâli.
+- Dağınık kahverengi saç, alnına düşen perçem, şapka yok.
+- İnce kahverengi bıyık. Babanınkinden çok daha küçük.
+- Lacivert iş tulumu, dizinde kahverengi bir yama. Üstünde gri önlük, cebinden bir tornavida sapı görünüyor.
+- Siyah lastik iş botları.
+- Elinde bir bez ya da bir somun anahtarı.
+- İfade: hafif gergin, ağız düz çizgi.
 
-- **Yüz:** ince ve uzunca. Elmacık kemikleri belirgin, koyu kahve gözleri hafif çökük (uykusuz). Kalın siyah kaşlar. İnce, 90'lar tarzı siyah bıyık, sakal yok ama bir günlük kirli sakal gölgesi var. Burun hafif kemerli. Sağ kaşın üstünde küçük eski bir yara izi.
-- **Saç:** siyah, kısa, yanlardan kısa kesilmiş, üstte hafif dalgalı, alnına bir tutam düşüyor.
-- **Ten:** buğday, kolları güneşten bir ton koyu.
-- **Vücut:** 1,78 boy, ince ama kaslı kollar, omuzlar hafif öne düşük.
-- **Kıyafet:** lacivert, yıpranmış iş tulumu. Kolları dirseğe kadar kıvrılmış, dizleri solmuş. Üstünde gri kanvas önlük, ceplerinde tornavida ve bez parçası. İçinde beyaz atlet, yakadan görünüyor. Ayakta siyah, burnu aşınmış iş botları.
-- **Eller:** tırnak diplerinde siyah yağ, sağ elde bandaj bantlı küçük bir kesik. Sol bilekte eski bir kol saati, deri kayışlı.
-- **Duruş ve ifade:** gergin, babasının onayını arıyor. Çenesini sıkıyor, sık sık ellerini önlüğe siliyor. Gülümsemesi yarım.
-
-**Kısa kimlik (her komuta ekle):**
 ```
-young Turkish mechanic, 25, slim, short black hair with a lock falling on forehead, thin 90s black mustache, light stubble, small scar above right eyebrow, navy worn work overalls sleeves rolled to elbows, grey canvas apron, white undershirt, oily fingernails, leather-strap wristwatch
+young Turkish mechanic, age 25, tall and slim, messy brown hair with a fringe, no hat, small thin brown mustache, navy work overalls with one brown patch on the knee, grey apron with a screwdriver handle in the pocket, black rubber work boots, holding a rag, slightly tense straight-line mouth, front view standing, original fictional character
 ```
 
-**Karakter sayfası komutu:**
-```
-character reference sheet, original fictional character, young Turkish auto mechanic in 1996, age 25, slim build 178 cm, long narrow face, prominent cheekbones, tired dark brown eyes, thick black eyebrows, thin 90s black mustache, light stubble, slightly hooked nose, small scar above right eyebrow, short black hair cut short on the sides with a wavy lock falling on the forehead, olive skin with sun-tanned forearms, navy worn work overalls with sleeves rolled to the elbows and faded knees, grey canvas apron with a screwdriver and a rag in the pockets, white undershirt visible at the collar, black worn work boots, black oil under fingernails, small bandage on right hand, old leather-strap wristwatch on left wrist, tense posture, shoulders slightly forward, half smile, front view, side view and three-quarter view, neutral light grey background, realistic graphic-novel illustration, warm faded film colors, 35mm film grain
-```
+## BABA (65 yaş, usta)
+Referanstaki sağdaki yaşlı adamın yüzü, soldaki adamın kıyafeti.
+- Siyah-gri kasket.
+- Kırçıl gri saç, kalın gri-beyaz pala bıyık.
+- Bej gömlek, üstünde kahverengi örgü yelek.
+- Siyah kumaş pantolon, kahverengi eski ayakkabı.
+- Elinde ince belli çay bardağı.
+- Yanında alçak ahşap tabure.
+- İfade: ağız düz çizgi, gülümsemiyor. Yalnız finalde küçük bir gülümseme.
 
----
-
-## BABA (65 yaş, 40 yıllık usta)
-
-- **Yüz:** geniş, köşeli çene. Derin alın kırışıkları, gözlerin kenarında kaz ayakları. Açık kahve gözler, kalın ve ağır göz kapakları. Bakışı sakin ama keskin. Kalın, gür, bembeyaz pala bıyık, uçları hafif sararmış (sigara). Kulakları büyük, burnu geniş.
-- **Saç:** kırçıl, kısa, arkaya taranmış, şakaklarda tamamen beyaz. Çoğu zaman kasketin altında.
-- **Ten:** koyu buğday, güneş ve yaşla yıpranmış, ellerinde yaş lekeleri.
-- **Vücut:** 1,72 boy, tıknaz, geniş omuzlu, hafif göbekli. Sırtı biraz kambur, yavaş hareket ediyor.
-- **Kıyafet:** gri yün kasket. Açık mavi, çizgili, düğmeleri boyna kadar kapalı gömlek. Üstünde eski kahverengi kumaş yelek, cebinden kurşun kalem ve gözlük kılıfı görünüyor. Koyu gri kumaş pantolon, ütü izi silik. Kahverengi eski deri ayakkabı.
-- **Eller:** iri, kalın parmaklı, nasırlı. Sağ elinde kalın bir alyans. Tırnak çizgilerinde silinmez eski yağ.
-- **Eşyalar:** alçak, boyası dökük ahşap tabure. İnce belli çay bardağı, tabağında bir küp şeker. Sol elinde kehribar tespih.
-- **Duruş ve ifade:** konuşmaz, bakar. Başını hafifçe sallar ya da kaşını çatar. Duygusunu gizler, bir kez yarım gülümser.
-
-**Kısa kimlik (her komuta ekle):**
 ```
-old Turkish master mechanic, 65, stocky, thick bushy white walrus mustache with yellowed tips, deep wrinkles, grey wool flat cap, light blue striped shirt buttoned to the neck, old brown cloth vest with a pencil in the pocket, dark grey trousers, large calloused hands, amber prayer beads, sits on a low worn wooden stool, tulip-shaped Turkish tea glass
-```
-
-**Karakter sayfası komutu:**
-```
-character reference sheet, original fictional character, old Turkish master auto mechanic in 1996, age 65, stocky build 172 cm, broad shoulders, slight belly, slightly hunched back, broad square jaw, deep forehead wrinkles, crow's feet, calm but sharp light brown eyes with heavy eyelids, thick bushy pure white walrus mustache with slightly yellowed tips, large ears, broad nose, short grey hair combed back with white temples, weathered dark olive skin with age spots on the hands, grey wool flat cap, light blue striped shirt buttoned to the neck, old brown cloth vest with a pencil and a glasses case in the pocket, dark grey cloth trousers, old brown leather shoes, large thick calloused hands with old oil in the creases, thick gold wedding ring, amber prayer beads in left hand, holding a tulip-shaped Turkish tea glass on a small saucer with a sugar cube, low worn wooden stool with chipped paint, stoic expression, front view, side view and three-quarter view sitting and standing, neutral light grey background, realistic graphic-novel illustration, warm faded film colors, 35mm film grain
+old Turkish master mechanic, age 65, stocky, dark grey flat cap, grey hair at the sides, thick grey-white walrus mustache, beige shirt with a brown knitted sweater vest, black trousers, old brown shoes, holding a small tulip-shaped Turkish tea glass, low wooden stool beside him, calm straight-line mouth, front view standing and a second pose sitting on the stool, original fictional character
 ```
 
 ---
 
 ## Sonraki bölümlerdeki karakterler (pilotta yok)
 
-**ELEKTRİKÇİ (50 yaş, inatçı müşteri):**
+**ELEKTRİKÇİ (50 yaş):** keldir, yanlardan siyah saç. Kalın siyah çerçeveli gözlük, kısa siyah bıyık. Bej iş ceketi, cebinde kalem. Kolları kavuşturulmuş.
 ```
-Turkish electrician, 50, thin, balding with combed-over hair, thick black-rimmed glasses, grey mustache, beige work jacket with a pen and a small voltage tester in the pocket, frowning, arms crossed, original fictional character
-```
-
-**TOPTANCI (45 yaş, parça satıcısı):**
-```
-Turkish auto parts wholesaler, 45, heavy-set, slicked-back black hair, thick black mustache, gold chain over an open-collar patterned 90s shirt, leather jacket, carrying a cardboard parts box, confident grin, original fictional character
+Turkish electrician, age 50, bald top with black hair on the sides, thick black-rimmed glasses, short black mustache, beige work jacket with a pen in the pocket, arms crossed, original fictional character
 ```
 
-**EMEKLİ TAKSİCİ (62 yaş, babanın eski müşterisi):**
+**TOPTANCI (45 yaş):** tombul. Geriye taranmış siyah saç, kalın siyah bıyık. Desenli 90'lar gömleği, kahverengi deri ceket. Kucağında karton koli.
 ```
-retired Turkish taxi driver, 62, round face, grey short hair, grey stubble, beige cardigan over a checked shirt, tinted 90s glasses, friendly but bargaining expression, standing next to a yellow Murat 124 taxi, original fictional character
+Turkish auto parts wholesaler, age 45, chubby, slicked-back black hair, thick black mustache, patterned 1990s shirt, brown leather jacket, carrying a cardboard box, original fictional character
+```
+
+**EMEKLİ TAKSİCİ (62 yaş):** yuvarlak yüzlü, kısa gri saçlı, gri kısa bıyıklı. Bej hırka, ekose gömlek.
+```
+retired Turkish taxi driver, age 62, round face, short grey hair, short grey mustache, beige cardigan over a checked shirt, original fictional character
 ```
 
 ---
 
-## Hepsine ekle: olmasın listesi
+## Referanstaki öbür karakterler
+Senaryoda yoklar:
+- başörtülü kadın
+- kız çocuk
+- inek
+- zarflı yaşlı adam
+
+İstersen anne karakteri eklenebilir; senariste yazdırırım.
+
+---
+
+## Olmasın listesi
 ```
-no smartphones, no modern cars, no LED lights, no plastic signs, no flat screens, no modern clothing, no logos, no text, no tattoos, no beard on the father, not a real person
+no realistic faces, no detailed facial features, no smartphones, no modern clothing, no logos, no readable text, not a real person
 ```
