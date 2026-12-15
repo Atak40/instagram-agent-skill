@@ -1,82 +1,97 @@
 # Karakter kartları · Babanın Dükkânı · 1996
 
-**Stil referansı:** `referans/stil.jpg` (kullanıcının seçtiği çizim). Her üretimde bu resmi stil referansı olarak yükle.
+**Kaynak:** `referans/stil.jpg`, kullanıcının seçtiği 6 karakter tipi. Karakterler bu resimdeki tiplerin aynısı olur. Her üretimde bu resmi referans olarak yükle.
 
-Stilin kuralları:
+**Stil kuralları:**
 - Sade, düz renkli çizgi film, çocuk kitabı havası.
 - Kalın siyah mürekkep kontur.
 - Yuvarlak, düz beyaz yüzler, küçük siyah nokta gözler, ince çizgi ağız. Yüzde gölge yok.
-- Toprak tonları: kahverengi, bordo, lacivert, haki, siyah.
-- Kumaşta hafif tarama ve yama dokusu. Krem kâğıt zemin.
-- Karakterler düz, önden, kollar yanda.
-
-Bu stilde ince detaylar (yara izi, kirli sakal, saat) görünmez. Karakteri ayırt eden şeyler: saç, bıyık, şapka, kıyafet rengi ve elindeki eşya.
+- Toprak tonları, kumaşta hafif tarama ve yama dokusu, krem kâğıt zemin.
 
 Hepsi kurgu karakterdir, gerçek kişi değildir.
 
 **Ortak stil satırı (her komutun sonuna ekle):**
 ```
-simple flat cartoon illustration in the style of the reference image, children's picture-book look, thick black ink outlines, round plain white faces, small black dot eyes, tiny line mouth, no facial shading, muted earthy colors, light hatching on clothes, cream paper background
+simple flat cartoon illustration in the style of the reference image, children's picture-book look, thick black ink outlines, round plain white faces, small black dot eyes, tiny line mouth, no facial shading, muted earthy colors, light hatching on clothes, cream paper background, original fictional character
 ```
 
 ---
 
-## SEN (oğul, 25 yaş)
-Referanstaki çocuğun büyümüş hâli.
-- Dağınık kahverengi saç, alnına düşen perçem, şapka yok.
-- İnce kahverengi bıyık. Babanınkinden çok daha küçük.
-- Lacivert iş tulumu, dizinde kahverengi bir yama. Üstünde gri önlük, cebinden bir tornavida sapı görünüyor.
-- Siyah lastik iş botları.
-- Elinde bir bez ya da bir somun anahtarı.
-- İfade: hafif gergin, ağız düz çizgi.
+## 1. SEN (resimde soldaki adam)
+- **Baş ve yüz:** siyah yassı kasket. Kısa koyu saç, kulakların yanında görünüyor. Kalın, kıvrık uçlu siyah bıyık.
+- **Üst:** bej, yakalı, uzun kollu gömlek. Üstünde kahverengi, V yakalı örgü süveter yelek.
+- **Alt:** siyah, bol kumaş pantolon.
+- **Ayak:** koyu kahverengi, çamurlu lastik çizme.
+- **Duruş:** dimdik, kollar yanda, ağız düz çizgi.
+- **Atölyede:** yeleğin üstüne gri bir önlük takılabilir, elinde bez ya da lokma.
 
 ```
-young Turkish mechanic, age 25, tall and slim, messy brown hair with a fringe, no hat, small thin brown mustache, navy work overalls with one brown patch on the knee, grey apron with a screwdriver handle in the pocket, black rubber work boots, holding a rag, slightly tense straight-line mouth, front view standing, original fictional character
+Turkish man, black flat cap, short dark hair, thick black mustache with curled ends, beige collared long-sleeve shirt, brown V-neck knitted sweater vest, loose black trousers, muddy dark brown rubber boots, standing straight with arms at sides, straight-line mouth
 ```
 
-## BABA (65 yaş, usta)
-Referanstaki sağdaki yaşlı adamın yüzü, soldaki adamın kıyafeti.
-- Siyah-gri kasket.
-- Kırçıl gri saç, kalın gri-beyaz pala bıyık.
-- Bej gömlek, üstünde kahverengi örgü yelek.
-- Siyah kumaş pantolon, kahverengi eski ayakkabı.
-- Elinde ince belli çay bardağı.
-- Yanında alçak ahşap tabure.
-- İfade: ağız düz çizgi, gülümsemiyor. Yalnız finalde küçük bir gülümseme.
+## 2. BABA (resimde sağdaki yaşlı adam)
+- **Baş ve yüz:** koyu gri yassı kasket. Yanlarda gri dalgalı saç. Kalın gri-beyaz bıyık. Alında ve gözlerin altında birkaç kırışıklık çizgisi.
+- **Üst:** siyah takım elbise ceketi, altında siyah yelek, koyu gri gömlek.
+- **Alt:** siyah kumaş pantolon.
+- **Ayak:** koyu kahverengi deri ayakkabı.
+- **Eşya:** sağ elinde beyaz zarf. Hikâyede dükkânın anahtarı ve kâğıtları bu zarfta.
+- **Dükkânda:** alçak ahşap taburede oturur, elinde ince belli çay bardağı.
 
 ```
-old Turkish master mechanic, age 65, stocky, dark grey flat cap, grey hair at the sides, thick grey-white walrus mustache, beige shirt with a brown knitted sweater vest, black trousers, old brown shoes, holding a small tulip-shaped Turkish tea glass, low wooden stool beside him, calm straight-line mouth, front view standing and a second pose sitting on the stool, original fictional character
+old Turkish man, dark grey flat cap, wavy grey hair at the sides, thick grey-white mustache, a few wrinkle lines on forehead and under eyes, black suit jacket over a black waistcoat, dark grey shirt, black trousers, dark brown leather shoes, holding a white envelope in his right hand
+```
+
+**Taburede oturan hâli:**
+```
+same old Turkish man sitting on a low wooden stool, holding a small tulip-shaped Turkish tea glass
+```
+
+## 3. EŞİN (resimde başörtülü kadın)
+- **Baş:** krem zemin üstüne pembe-kırmızı çiçekli başörtüsü, çene altından bağlı. Önden kahverengi saç görünüyor.
+- **Üst:** bordo, düğmeli, cepli örgü hırka. Altında gül kurusu bluz.
+- **Alt:** uzun, açık kahve zemin üstüne kırmızı-pembe çiçekli etek.
+- **Ayak:** kahverengi düz ayakkabı.
+- **Yüz:** hafif gülümseme.
+
+```
+Turkish woman, cream headscarf with small pink and red flowers tied under the chin, brown hair visible at the front, burgundy knitted button cardigan with pockets, dusty rose blouse, long tan skirt with red and pink floral pattern, brown flat shoes, gentle smile
+```
+
+## 4. OĞLUN (resimde erkek çocuk, 8-9 yaş)
+- **Saç:** dağınık kahverengi.
+- **Üst:** lacivert yün kazak. Dirseklerde ve gövdede kahverengi yamalar, dikiş izleri.
+- **Alt:** gri pantolon, dizlerde yama.
+- **Ayak:** siyah lastik çizme.
+- **Yüz:** küçük gülümseme.
+
+```
+Turkish boy about 8 years old, messy brown hair, navy blue wool sweater with brown patches and stitch marks, grey trousers with patched knees, black rubber boots, small smile
+```
+
+## 5. KIZIN (resimde kız çocuk, 5-6 yaş)
+- **Saç:** kahverengi, iki örgü, uçlarında küçük kurdele.
+- **Giysi:** kırmızı örgü elbise, beyaz yuvarlak yaka.
+- **Ayak:** beyaz çorap, kahverengi bantlı ayakkabı.
+- **Yüz:** küçük gülümseme.
+
+```
+Turkish girl about 5 years old, brown hair in two braids with small ties, red knitted dress with a round white collar, white socks, brown strap shoes, small smile
+```
+
+## 6. İNEK
+- **Renk:** açık sarı-krem.
+- **Baş:** kısa, yukarı kıvrık boynuzlar, pembe burun, iri nokta gözler.
+- **Boyun:** ip tasma, ucunda bronz çan.
+- **Duruş:** önden, dört ayak üstünde.
+
+```
+pale yellow cream cow, short upward-curved horns, pink nose, big dot eyes, rope collar with a bronze bell, standing facing forward
 ```
 
 ---
 
-## Sonraki bölümlerdeki karakterler (pilotta yok)
-
-**ELEKTRİKÇİ (50 yaş):** keldir, yanlardan siyah saç. Kalın siyah çerçeveli gözlük, kısa siyah bıyık. Bej iş ceketi, cebinde kalem. Kolları kavuşturulmuş.
-```
-Turkish electrician, age 50, bald top with black hair on the sides, thick black-rimmed glasses, short black mustache, beige work jacket with a pen in the pocket, arms crossed, original fictional character
-```
-
-**TOPTANCI (45 yaş):** tombul. Geriye taranmış siyah saç, kalın siyah bıyık. Desenli 90'lar gömleği, kahverengi deri ceket. Kucağında karton koli.
-```
-Turkish auto parts wholesaler, age 45, chubby, slicked-back black hair, thick black mustache, patterned 1990s shirt, brown leather jacket, carrying a cardboard box, original fictional character
-```
-
-**EMEKLİ TAKSİCİ (62 yaş):** yuvarlak yüzlü, kısa gri saçlı, gri kısa bıyıklı. Bej hırka, ekose gömlek.
-```
-retired Turkish taxi driver, age 62, round face, short grey hair, short grey mustache, beige cardigan over a checked shirt, original fictional character
-```
-
----
-
-## Referanstaki öbür karakterler
-Senaryoda yoklar:
-- başörtülü kadın
-- kız çocuk
-- inek
-- zarflı yaşlı adam
-
-İstersen anne karakteri eklenebilir; senariste yazdırırım.
+## Hikâyedeki yeri
+Eş, çocuklar ve inek şu an senaryoda yok. Senaryoya nasıl girecekleri kullanıcı kararıyla belirlenecek.
 
 ---
 
