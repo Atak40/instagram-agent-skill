@@ -1,0 +1,598 @@
+[
+ {
+  "sound": "cay_bardagi",
+  "round": 0,
+  "pleased": 0,
+  "params": {
+   "f0": 3100,
+   "tilt": 1.0,
+   "decay": 0.14,
+   "attack_ms": 0.4,
+   "click": 0.5,
+   "lowpass": 9000,
+   "room": 0.12,
+   "mix": 0.1,
+   "double": 0
+  },
+  "measures": {
+   "peak_db": -3.0,
+   "clip": 0.0,
+   "dc": 0.0,
+   "end": 0.0,
+   "lead": 0.6576,
+   "centre": 3199.5778,
+   "harsh_db": -0.1069,
+   "warm": 0.0,
+   "attack_ms": 2.4263,
+   "dur": 1.1028,
+   "rms_db": -16.9795,
+   "rough": 0.037,
+   "flat_db": -49.3545
+  },
+  "parts": {
+   "harsh": 0.126,
+   "sharp": 1.0,
+   "atk": 1.0,
+   "dur": 1.0,
+   "rough": 1.0,
+   "loud": 0.977,
+   "warmth": 0.95,
+   "tone": 1.0
+  },
+  "faults": {
+   "göze batan kusur": 100
+  }
+ },
+ {
+  "sound": "cay_bardagi",
+  "round": 1,
+  "pleased": 0,
+  "params": {
+   "f0": 2883.0,
+   "tilt": 0.9,
+   "decay": 0.14,
+   "attack_ms": 0.4,
+   "click": 0.5,
+   "lowpass": 7920.0,
+   "room": 0.12,
+   "mix": 0.1,
+   "double": 0
+  },
+  "measures": {
+   "peak_db": -3.0,
+   "clip": 0.0,
+   "dc": 0.0,
+   "end": 0.0,
+   "lead": 0.6576,
+   "centre": 2957.4992,
+   "harsh_db": -0.2185,
+   "warm": 0.0,
+   "attack_ms": 2.5624,
+   "dur": 1.1028,
+   "rms_db": -16.312,
+   "rough": 0.0445,
+   "flat_db": -46.6632
+  },
+  "parts": {
+   "harsh": 0.153,
+   "sharp": 1.0,
+   "atk": 1.0,
+   "dur": 1.0,
+   "rough": 1.0,
+   "loud": 0.962,
+   "warmth": 0.95,
+   "tone": 1.0
+  },
+  "faults": {
+   "göze batan kusur": 100
+  }
+ },
+ {
+  "sound": "cay_bardagi",
+  "round": 2,
+  "pleased": 0,
+  "params": {
+   "f0": 2681.19,
+   "tilt": 0.81,
+   "decay": 0.14,
+   "attack_ms": 0.4,
+   "click": 0.5,
+   "lowpass": 6969.6,
+   "room": 0.12,
+   "mix": 0.1,
+   "double": 0
+  },
+  "measures": {
+   "peak_db": -3.0,
+   "clip": 0.0,
+   "dc": 0.0,
+   "end": 0.0,
+   "lead": 0.6349,
+   "centre": 2762.2238,
+   "harsh_db": -0.4165,
+   "warm": 0.0,
+   "attack_ms": 2.449,
+   "dur": 1.1029,
+   "rms_db": -16.711,
+   "rough": 0.0508,
+   "flat_db": -43.4918
+  },
+  "parts": {
+   "harsh": 0.201,
+   "sharp": 1.0,
+   "atk": 1.0,
+   "dur": 1.0,
+   "rough": 1.0,
+   "loud": 0.971,
+   "warmth": 0.95,
+   "tone": 1.0
+  },
+  "faults": {
+   "göze batan kusur": 100
+  }
+ },
+ {
+  "sound": "cay_bardagi",
+  "round": 3,
+  "pleased": 14,
+  "params": {
+   "f0": 2493.5067,
+   "tilt": 0.729,
+   "decay": 0.14,
+   "attack_ms": 0.4,
+   "click": 0.5,
+   "lowpass": 6133.248,
+   "room": 0.12,
+   "mix": 0.1,
+   "double": 0
+  },
+  "measures": {
+   "peak_db": -3.0,
+   "clip": 0.0,
+   "dc": 0.0,
+   "end": 0.0,
+   "lead": 0.6349,
+   "centre": 2550.1662,
+   "harsh_db": -0.7521,
+   "warm": 0.0,
+   "attack_ms": 2.4263,
+   "dur": 1.1029,
+   "rms_db": -16.7277,
+   "rough": 0.0501,
+   "flat_db": -40.9528
+  },
+  "parts": {
+   "harsh": 0.282,
+   "sharp": 1.0,
+   "atk": 1.0,
+   "dur": 1.0,
+   "rough": 1.0,
+   "loud": 0.971,
+   "warmth": 0.95,
+   "tone": 1.0
+  },
+  "faults": {
+   "göze batan kusur": 86
+  }
+ },
+ {
+  "sound": "cay_bardagi",
+  "round": 4,
+  "pleased": 69,
+  "params": {
+   "f0": 2318.9612,
+   "tilt": 0.6561,
+   "decay": 0.14,
+   "attack_ms": 0.4,
+   "click": 0.5,
+   "lowpass": 5397.2582,
+   "room": 0.12,
+   "mix": 0.1,
+   "double": 0
+  },
+  "measures": {
+   "peak_db": -3.0,
+   "clip": 0.0,
+   "dc": 0.0,
+   "end": 0.0,
+   "lead": 0.6349,
+   "centre": 2331.2232,
+   "harsh_db": -1.2824,
+   "warm": 0.0,
+   "attack_ms": 2.449,
+   "dur": 1.1029,
+   "rms_db": -14.7564,
+   "rough": 0.0393,
+   "flat_db": -40.4947
+  },
+  "parts": {
+   "harsh": 0.41,
+   "sharp": 1.0,
+   "atk": 1.0,
+   "dur": 1.0,
+   "rough": 1.0,
+   "loud": 0.927,
+   "warmth": 0.95,
+   "tone": 1.0
+  },
+  "faults": {
+   "göze batan kusur": 31
+  }
+ },
+ {
+  "sound": "cay_bardagi",
+  "round": 5,
+  "pleased": 100,
+  "params": {
+   "f0": 2156.6339,
+   "tilt": 0.5905,
+   "decay": 0.14,
+   "attack_ms": 0.4,
+   "click": 0.5,
+   "lowpass": 4749.5873,
+   "room": 0.12,
+   "mix": 0.1,
+   "double": 0
+  },
+  "measures": {
+   "peak_db": -3.0,
+   "clip": 0.0,
+   "dc": 0.0,
+   "end": 0.0,
+   "lead": 0.6349,
+   "centre": 2157.0919,
+   "harsh_db": -2.0225,
+   "warm": 0.0,
+   "attack_ms": 2.381,
+   "dur": 1.1029,
+   "rms_db": -14.602,
+   "rough": 0.0504,
+   "flat_db": -39.963
+  },
+  "parts": {
+   "harsh": 0.589,
+   "sharp": 1.0,
+   "atk": 1.0,
+   "dur": 1.0,
+   "rough": 1.0,
+   "loud": 0.924,
+   "warmth": 0.95,
+   "tone": 1.0
+  },
+  "faults": {}
+ },
+ {
+  "sound": "tabure",
+  "round": 0,
+  "pleased": 100,
+  "params": {
+   "f0": 210,
+   "decay": 0.07,
+   "attack_ms": 0.8,
+   "click": 0.6,
+   "lowpass": 5200,
+   "room": 0.08,
+   "mix": 0.08
+  },
+  "measures": {
+   "peak_db": -3.0,
+   "clip": 0.0,
+   "dc": 0.0,
+   "end": 0.0,
+   "lead": 0.7937,
+   "centre": 223.1632,
+   "harsh_db": -24.466,
+   "warm": 0.9992,
+   "attack_ms": 3.8776,
+   "dur": 0.3023,
+   "rms_db": -16.8528,
+   "rough": 0.2061,
+   "flat_db": -40.1588
+  },
+  "parts": {
+   "harsh": 1.0,
+   "sharp": 1.0,
+   "atk": 1.0,
+   "dur": 1.0,
+   "rough": 0.983,
+   "loud": 0.974,
+   "warmth": 0.388,
+   "tone": 1.0
+  },
+  "faults": {}
+ },
+ {
+  "sound": "anahtar",
+  "round": 0,
+  "pleased": 0,
+  "params": {
+   "f0": 2900,
+   "decay": 0.05,
+   "attack_ms": 0.5,
+   "click": 0.6,
+   "lowpass": 9500,
+   "room": 0.1,
+   "mix": 0.1,
+   "hits": 9
+  },
+  "measures": {
+   "peak_db": -3.0,
+   "clip": 0.0,
+   "dc": 0.0,
+   "end": 0.0,
+   "lead": 0.7256,
+   "centre": 3338.0823,
+   "harsh_db": -0.2315,
+   "warm": 0.0,
+   "attack_ms": 2.381,
+   "dur": 1.102,
+   "rms_db": -18.2215,
+   "rough": 0.0925,
+   "flat_db": -22.289
+  },
+  "parts": {
+   "harsh": 0.156,
+   "sharp": 1.0,
+   "atk": 1.0,
+   "dur": 1.0,
+   "rough": 1.0,
+   "loud": 0.998,
+   "warmth": 0.95,
+   "tone": 1.0
+  },
+  "faults": {
+   "göze batan kusur": 100
+  }
+ },
+ {
+  "sound": "anahtar",
+  "round": 1,
+  "pleased": 0,
+  "params": {
+   "f0": 2697.0,
+   "decay": 0.05,
+   "attack_ms": 0.5,
+   "click": 0.6,
+   "lowpass": 8360.0,
+   "room": 0.1,
+   "mix": 0.1,
+   "hits": 9
+  },
+  "measures": {
+   "peak_db": -3.0,
+   "clip": 0.0,
+   "dc": 0.0,
+   "end": 0.0,
+   "lead": 0.7029,
+   "centre": 3189.833,
+   "harsh_db": -0.3681,
+   "warm": 0.0,
+   "attack_ms": 2.4036,
+   "dur": 1.1022,
+   "rms_db": -16.951,
+   "rough": 0.0932,
+   "flat_db": -26.5688
+  },
+  "parts": {
+   "harsh": 0.189,
+   "sharp": 1.0,
+   "atk": 1.0,
+   "dur": 1.0,
+   "rough": 1.0,
+   "loud": 0.976,
+   "warmth": 0.95,
+   "tone": 1.0
+  },
+  "faults": {
+   "göze batan kusur": 100
+  }
+ },
+ {
+  "sound": "anahtar",
+  "round": 2,
+  "pleased": 1,
+  "params": {
+   "f0": 2508.21,
+   "decay": 0.05,
+   "attack_ms": 0.5,
+   "click": 0.6,
+   "lowpass": 7356.8,
+   "room": 0.1,
+   "mix": 0.1,
+   "hits": 9
+  },
+  "measures": {
+   "peak_db": -3.0,
+   "clip": 0.0,
+   "dc": 0.0,
+   "end": 0.0,
+   "lead": 0.6803,
+   "centre": 2981.7303,
+   "harsh_db": -0.5662,
+   "warm": 0.0,
+   "attack_ms": 2.4036,
+   "dur": 1.1024,
+   "rms_db": -17.4418,
+   "rough": 0.0823,
+   "flat_db": -30.8344
+  },
+  "parts": {
+   "harsh": 0.237,
+   "sharp": 1.0,
+   "atk": 1.0,
+   "dur": 1.0,
+   "rough": 1.0,
+   "loud": 0.987,
+   "warmth": 0.95,
+   "tone": 1.0
+  },
+  "faults": {
+   "göze batan kusur": 99
+  }
+ },
+ {
+  "sound": "anahtar",
+  "round": 3,
+  "pleased": 43,
+  "params": {
+   "f0": 2332.6353,
+   "decay": 0.05,
+   "attack_ms": 0.5,
+   "click": 0.6,
+   "lowpass": 6473.984,
+   "room": 0.1,
+   "mix": 0.1,
+   "hits": 9
+  },
+  "measures": {
+   "peak_db": -3.0,
+   "clip": 0.0,
+   "dc": 0.0,
+   "end": 0.0,
+   "lead": 0.7256,
+   "centre": 2694.4438,
+   "harsh_db": -1.0126,
+   "warm": 0.0,
+   "attack_ms": 2.4263,
+   "dur": 1.1024,
+   "rms_db": -18.1432,
+   "rough": 0.0928,
+   "flat_db": -33.4564
+  },
+  "parts": {
+   "harsh": 0.345,
+   "sharp": 1.0,
+   "atk": 1.0,
+   "dur": 1.0,
+   "rough": 1.0,
+   "loud": 0.999,
+   "warmth": 0.95,
+   "tone": 1.0
+  },
+  "faults": {
+   "göze batan kusur": 57
+  }
+ },
+ {
+  "sound": "anahtar",
+  "round": 4,
+  "pleased": 69,
+  "params": {
+   "f0": 2169.3508,
+   "decay": 0.05,
+   "attack_ms": 0.5,
+   "click": 0.6,
+   "lowpass": 5697.1059,
+   "room": 0.1,
+   "mix": 0.1,
+   "hits": 9
+  },
+  "measures": {
+   "peak_db": -3.0,
+   "clip": 0.0,
+   "dc": 0.0,
+   "end": 0.0,
+   "lead": 0.7256,
+   "centre": 2535.4066,
+   "harsh_db": -1.2743,
+   "warm": 0.0,
+   "attack_ms": 2.4717,
+   "dur": 1.1026,
+   "rms_db": -17.9406,
+   "rough": 0.095,
+   "flat_db": -35.7443
+  },
+  "parts": {
+   "harsh": 0.408,
+   "sharp": 1.0,
+   "atk": 1.0,
+   "dur": 1.0,
+   "rough": 1.0,
+   "loud": 0.999,
+   "warmth": 0.95,
+   "tone": 1.0
+  },
+  "faults": {
+   "göze batan kusur": 31
+  }
+ },
+ {
+  "sound": "anahtar",
+  "round": 5,
+  "pleased": 100,
+  "params": {
+   "f0": 2017.4963,
+   "decay": 0.05,
+   "attack_ms": 0.5,
+   "click": 0.6,
+   "lowpass": 5013.4532,
+   "room": 0.1,
+   "mix": 0.1,
+   "hits": 9
+  },
+  "measures": {
+   "peak_db": -3.0,
+   "clip": 0.0,
+   "dc": 0.0,
+   "end": 0.0,
+   "lead": 0.6576,
+   "centre": 2315.0288,
+   "harsh_db": -1.8794,
+   "warm": 0.0,
+   "attack_ms": 2.4036,
+   "dur": 1.1028,
+   "rms_db": -17.1907,
+   "rough": 0.0826,
+   "flat_db": -37.9576
+  },
+  "parts": {
+   "harsh": 0.555,
+   "sharp": 1.0,
+   "atk": 1.0,
+   "dur": 1.0,
+   "rough": 1.0,
+   "loud": 0.982,
+   "warmth": 0.95,
+   "tone": 1.0
+  },
+  "faults": {}
+ },
+ {
+  "sound": "lift",
+  "round": 0,
+  "pleased": 90,
+  "params": {
+   "f0": 65,
+   "attack_ms": 900,
+   "lowpass": 3800
+  },
+  "measures": {
+   "peak_db": -3.0,
+   "clip": 0.0,
+   "dc": 0.0001,
+   "end": 0.0,
+   "lead": 182.1542,
+   "centre": 2158.3123,
+   "harsh_db": -2.5483,
+   "warm": 0.1249,
+   "attack_ms": 700.4308,
+   "dur": 1.6939,
+   "rms_db": -16.0619,
+   "rough": 0.3344,
+   "flat_db": -73.6531
+  },
+  "parts": {
+   "harsh": 0.708,
+   "sharp": 0.661,
+   "atk": 1.0,
+   "dur": 1.0,
+   "rough": 0.683,
+   "loud": 0.956,
+   "warmth": 1.0,
+   "tone": 1.0
+  },
+  "faults": {
+   "göze batan kusur": 2
+  }
+ }
+]
