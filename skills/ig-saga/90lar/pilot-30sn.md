@@ -26,7 +26,7 @@ HİKÂYE KURGU · 1996 · RAKAMLAR HAYALİ
 
 ---
 
-## Karakterler (önce bunları çiz, sonra hep aynı tarifi kullan)
+## Karakterler (ayrıntılı kartlar ve komutlar: karakterler.md)
 
 **SEN:**
 - 25 yaşında, ince yapılı, kısa siyah saçlı, ince 90'lar bıyığı.
