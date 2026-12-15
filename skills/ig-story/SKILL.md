@@ -94,4 +94,8 @@ STORIES  ·  Tuesday  ·  5 frames
 After: everyone who votes Yes gets a reply. That is the whole funnel.
 ```
 
+If the Stories are promoting a long story-driven video with figures in it,
+run `/ig-saga` first. It audits which numbers are estimates so the frames do not
+state a guess as a fact.
+
 Nothing is posted. The user posts it.
