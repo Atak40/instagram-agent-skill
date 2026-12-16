@@ -43,13 +43,64 @@ def music(n, sr, DUR):
     return out * fade * 1.0
 
 
+def load(path):
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"],
+                         capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.int16).astype(np.float32) / 32768
+
+
+def split_voice(path, n):
+    """Kendi kaydın (ör. AI Studio Aoede): sessizliklerden n parçaya böl."""
+    a = load(path)
+    hop = int(0.02 * SR)
+    rms = np.array([np.sqrt(np.mean(a[i:i + hop] ** 2)) for i in range(0, len(a) - hop, hop)])
+    thr = max(0.01, 0.08 * np.percentile(rms, 95))
+    loud = rms > thr
+    gaps, i = [], 0
+    while i < len(loud):
+        if not loud[i]:
+            j = i
+            while j < len(loud) and not loud[j]:
+                j += 1
+            if i > 0 and j < len(loud):
+                gaps.append((j - i, i, j))
+            i = j
+        else:
+            i += 1
+    cuts = sorted(sorted(gaps, reverse=True)[: n - 1], key=lambda g: g[1])
+    if len(cuts) < n - 1:
+        raise SystemExit(f"{path}: {n} parça bekleniyordu, {len(cuts)+1} bulundu. Satırlar arasında daha uzun durak bırak.")
+    bounds = [0] + [((g[1] + g[2]) // 2) * hop for g in cuts] + [len(a)]
+    segs = []
+    for k in range(n):
+        seg = a[bounds[k]:bounds[k + 1]]
+        idx = np.where(np.abs(seg) > thr)[0]
+        segs.append(seg[max(0, idx[0] - 800): idx[-1] + 2400] if len(idx) else seg)
+    return segs
+
+
+def own_voice(v, lang):
+    d0 = os.path.join(HERE, "videolar", v["slug"])
+    for ext in ("wav", "mp3", "m4a"):
+        p = os.path.join(d0, f"ses_{lang}.{ext}")
+        if os.path.exists(p):
+            return split_voice(p, len(timeline(v)))
+    return None
+
+
 def audio(v, tmp, lang="en"):
     DUR = duration(v)
     n = int(DUR * SR)
     mix = music(n, SR, DUR)
+    mine = own_voice(v, lang)
+    if mine:
+        print(f"  {lang}: kendi ses dosyan kullanılıyor")
     for i, ((st, en), line) in enumerate(zip(timeline(v), tts_lines(v, lang))):
-        a, sr = tts(line, os.path.join(tmp, f"{lang}{i}.wav"), lang)
-        assert sr == SR, sr
+        if mine:
+            a = mine[i] / max(1e-6, np.abs(mine[i]).max()) * 0.8
+        else:
+            a, sr = tts(line, os.path.join(tmp, f"{lang}{i}.wav"), lang)
+            assert sr == SR, sr
         if len(a) > (en - st - 0.3) * SR:
             print(f"  ! {lang} satır {i+1} uzun: {len(a)/SR:.2f} sn")
         s = int((st + 0.25) * SR)
