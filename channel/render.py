@@ -7,10 +7,12 @@ from PIL import Image, ImageDraw
 from draw import W, H, PAPER, INK, font, text, heart
 from scenes import SCENES
 from videos import VIDEOS
+from timeline import timeline, tts_lines
+from build import portrait_circle, fit, centered, SERIF, REG, RED, BLACK
 
 FPS, SLOT, DUR, SR = 24, 4.5, 28.0, 22050
 HERE = os.path.dirname(os.path.abspath(__file__))
-MODEL = os.environ.get("PIPER_MODEL", "en_US-ryan-high.onnx")
+MODEL = os.environ.get("PIPER_MODEL", "en_GB-cori-high.onnx")
 
 
 def tts(line, path):
@@ -39,12 +41,12 @@ def music(n, sr):
 def audio(v, tmp):
     n = int(DUR * SR)
     mix = music(n, SR)
-    for i, line in enumerate(v["lines"]["en"]):
+    for i, ((st, en), line) in enumerate(zip(timeline(v), tts_lines(v))):
         a, sr = tts(line, os.path.join(tmp, f"l{i}.wav"))
         assert sr == SR, sr
-        if len(a) > (SLOT - 0.3) * SR:
+        if len(a) > (en - st - 0.3) * SR:
             print(f"  ! satır {i+1} uzun: {len(a)/SR:.2f} sn")
-        s = int((i * SLOT + 0.25) * SR)
+        s = int((st + 0.25) * SR)
         e = min(n, s + len(a))
         mix[s:e] += a[: e - s] * 0.9
     mix = np.clip(mix, -1, 1)
@@ -57,7 +59,8 @@ def audio(v, tmp):
 
 def subtitle(d, line):
     f = font(54)
-    rows = textwrap.wrap(line, 30)
+    n = math.ceil(len(line) / 30)
+    rows = textwrap.wrap(line, math.ceil(len(line) / n) + 4)
     y = 1330
     for r in rows:
         w = d.textlength(r, font=f)
@@ -73,16 +76,59 @@ def enc(path, wav):
                              "-b:a", "128k", "-shortest", "-movflags", "+faststart", path], stdin=subprocess.PIPE)
 
 
-def frame(fs, A, sec):
-    i = min(5, int(sec // SLOT))
-    ts = sec - i * SLOT
+def quote_scene(img, v, lang, ts, A):
+    d = ImageDraw.Draw(img)
+    q = v["quote"]
+    r = 230
+    cy = 560
+    k = min(1, ts / 0.8)
+    d.ellipse([540 - r - 14, cy - r - 14, 540 + r + 14, cy + r + 14], fill=RED)
+    im, mask = portrait_circle(q["portrait"], r)
+    z = 1 + 0.06 * ts / 9  # yavaş yakınlaşma
+    zi = im.resize((int(2 * r * z), int(2 * r * z)))
+    o = (zi.width - 2 * r) // 2
+    img.paste(zi.crop((o, o, o + 2 * r, o + 2 * r)), (540 - r, cy - r), mask)
+    centered(d, [q["name"]], font_reg(52), cy + r + 35, BLACK)
+    centered(d, [q["years"]], font_reg(36), cy + r + 100, (120, 115, 110))
+    full = "“" + q[lang] + "”"
+    fq, rows = fit(d, full, SERIF, 64, 940, 26)
+    # sözcük sözcük beliren alıntı
+    words = full.split()
+    shown = int(len(words) * min(1, max(0, ts - 0.6) / 5.0)) if ts < 6 else len(words)
+    y = cy + r + 170
+    count = 0
+    for row in rows:
+        rw = row.split()
+        vis = " ".join(rw[: max(0, shown - count)])
+        count += len(rw)
+        w = d.textlength(row, font=fq)
+        d.text(((W - w) / 2, y), vis, font=fq, fill=BLACK)
+        y += fq.size * 1.3
+
+
+_reg = {}
+
+
+def font_reg(n):
+    from PIL import ImageFont
+    if n not in _reg:
+        _reg[n] = ImageFont.truetype(REG, n)
+    return _reg[n]
+
+
+def frame(v, fs, A, sec, lang):
+    tl = timeline(v)
+    i = next(j for j, (a, b) in enumerate(tl) if sec < b or j == len(tl) - 1)
+    st, en = tl[i]
+    ts = sec - st
     img = Image.new("RGB", (W, H), PAPER)
     d = ImageDraw.Draw(img)
-    fs[i](d, ts / SLOT, ts, A)
-    # küçük marka
+    if fs[i] == "QUOTE":
+        quote_scene(img, v, lang, ts, A)
+    else:
+        fs[i](d, ts / 4.5, ts, A)
     text(d, "INNER ECHO", W / 2, 1830, 34, (170, 160, 150))
-    # sahne geçişi: kağıda yumuşak geçiş
-    edge = min(ts, (SLOT if i < 5 else DUR - 5 * SLOT) - ts)
+    edge = min(ts, en - ts)
     if edge < 0.25:
         img = Image.blend(Image.new("RGB", (W, H), PAPER), img, max(0, edge / 0.25))
     return img, i
@@ -94,16 +140,22 @@ def render(v):
     tmp = os.path.join(d0, ".tmp"); os.makedirs(tmp, exist_ok=True)
     wav = audio(v, tmp)
     yt, ig = enc(os.path.join(d0, "youtube.mp4"), wav), enc(os.path.join(d0, "instagram.mp4"), wav)
-    tr = v["lines"]["tr"]
+    tl = timeline(v)
+    has_q = "QUOTE" in fs
     for n in range(int(DUR * FPS)):
         sec = n / FPS
-        img, i = frame(fs, A, sec)
+        img, i = frame(v, fs, A, sec, "en")
         yt.stdin.write(img.tobytes())
-        if sec >= i * SLOT + 0.1 and (sec <= (i + 1) * SLOT - 0.1 or i == 5 and sec < 27):
-            subtitle(ImageDraw.Draw(img), tr[i])
+        if fs[i] == "QUOTE":
+            img, _ = frame(v, fs, A, sec, "tr")
+        else:
+            st, en = tl[i]
+            line = v["lines"]["tr"][i]
+            if st + 0.1 <= sec <= min(en, 27.0) - 0.1:
+                subtitle(ImageDraw.Draw(img), line)
         ig.stdin.write(img.tobytes())
-        if n == int(1.3 * FPS):  # kapak arka planı: 1. sahne
-            frame(fs, A, 1.3)[0].save(os.path.join(d0, "bg.png"))
+        if n == int(1.3 * FPS):
+            frame(v, fs, A, 1.3, "en")[0].save(os.path.join(d0, "bg.png"))
     for p in (yt, ig):
         p.stdin.close(); p.wait()
     for f in os.listdir(tmp):
