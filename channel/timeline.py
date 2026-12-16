@@ -29,11 +29,11 @@ def cues(v, lang):
     return out
 
 
-def tts_lines(v):
+def tts_lines(v, lang="en"):
     res = []
-    for i, line in enumerate(v["lines"]["en"]):
+    for line in v["lines"][lang]:
         if isinstance(line, list):
-            res.append(v["quote"]["tts"])
+            res.append(v["quote"]["tts" if lang == "en" else "tts_" + lang])
         else:
-            res.append(line)
+            res.append(line.replace("'", "").replace("“", "").replace("”", ""))
     return res

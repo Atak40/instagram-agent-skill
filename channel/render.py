@@ -12,11 +12,16 @@ from build import portrait_circle, fit, centered, SERIF, REG, RED, BLACK
 
 FPS, SLOT, DUR, SR = 24, 4.5, 28.0, 22050
 HERE = os.path.dirname(os.path.abspath(__file__))
-MODEL = os.environ.get("PIPER_MODEL", "en_GB-cori-high.onnx")
+VOICES = {  # dil: (model, ek ayarlar)
+    "en": (os.environ.get("PIPER_MODEL", os.path.join(HERE, ".voices", "en_GB-cori-high.onnx")), ["--length-scale", "1.08"]),
+    "tr": (os.environ.get("PIPER_MODEL_TR", os.path.join(HERE, ".voices", "tr_eren.onnx")),
+           ["--length-scale", "1.1", "--noise-scale", "0.4", "--noise-w-scale", "0.3"]),
+}
 
 
-def tts(line, path):
-    subprocess.run([sys.executable, "-m", "piper", "-m", MODEL, "--length-scale", "1.08", "-f", path],
+def tts(line, path, lang="en"):
+    model, extra = VOICES[lang]
+    subprocess.run([sys.executable, "-m", "piper", "-m", model, "-c", model + ".json", *extra, "-f", path],
                    input=line.encode(), check=True, capture_output=True)
     with wave.open(path) as w:
         a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
@@ -38,20 +43,20 @@ def music(n, sr, DUR):
     return out * fade * 1.0
 
 
-def audio(v, tmp):
+def audio(v, tmp, lang="en"):
     DUR = duration(v)
     n = int(DUR * SR)
     mix = music(n, SR, DUR)
-    for i, ((st, en), line) in enumerate(zip(timeline(v), tts_lines(v))):
-        a, sr = tts(line, os.path.join(tmp, f"l{i}.wav"))
+    for i, ((st, en), line) in enumerate(zip(timeline(v), tts_lines(v, lang))):
+        a, sr = tts(line, os.path.join(tmp, f"{lang}{i}.wav"), lang)
         assert sr == SR, sr
         if len(a) > (en - st - 0.3) * SR:
-            print(f"  ! satır {i+1} uzun: {len(a)/SR:.2f} sn")
+            print(f"  ! {lang} satır {i+1} uzun: {len(a)/SR:.2f} sn")
         s = int((st + 0.25) * SR)
         e = min(n, s + len(a))
         mix[s:e] += a[: e - s] * 0.9
     mix = np.clip(mix, -1, 1)
-    out = os.path.join(tmp, "audio.wav")
+    out = os.path.join(tmp, f"audio_{lang}.wav")
     with wave.open(out, "w") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
         w.writeframes((mix * 32767).astype(np.int16).tobytes())
@@ -159,8 +164,8 @@ def render(v):
     fs, A = SCENES[v["slug"]]
     d0 = os.path.join(HERE, "videolar", v["slug"])
     tmp = os.path.join(d0, ".tmp"); os.makedirs(tmp, exist_ok=True)
-    wav = audio(v, tmp)
-    yt, ig = enc(os.path.join(d0, "youtube.mp4"), wav), enc(os.path.join(d0, "instagram.mp4"), wav)
+    yt = enc(os.path.join(d0, "youtube.mp4"), audio(v, tmp, "en"))
+    ig = enc(os.path.join(d0, "instagram.mp4"), audio(v, tmp, "tr" if "quote" in v else "en"))
     tl = timeline(v)
     has_q = "QUOTE" in fs
     DUR = duration(v)

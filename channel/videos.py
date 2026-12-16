@@ -14,7 +14,8 @@ VIDEOS = [
  "quote": {"name": "Søren Kierkegaard", "years": "1813 – 1855", "portrait": "kierkegaard.jpg",
            "en": "Life can only be understood backwards; but it must be lived forwards.",
            "tr": "Hayat ancak geriye bakarak anlaşılır; ama ileriye doğru yaşanmalıdır.",
-           "tts": "Kierkegaard wrote: Life can only be understood backwards. But it must be lived forwards."},
+           "tts": "Kierkegaard wrote: Life can only be understood backwards. But it must be lived forwards.",
+           "tts_tr": "Kirkegor şöyle yazdı: Hayat ancak geriye bakarak anlaşılır. Ama ileriye doğru yaşanmalıdır."},
  "lines": {
   "en": ["You don't miss them. You miss who you were then.",
          "The brain keeps the warmth, and deletes the cold.",
