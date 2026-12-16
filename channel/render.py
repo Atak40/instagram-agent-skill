@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw
 from draw import W, H, PAPER, INK, font, text, heart
 from scenes import SCENES
 from videos import VIDEOS
-from timeline import timeline, tts_lines
+from timeline import timeline, tts_lines, intro, duration
 from build import portrait_circle, fit, centered, SERIF, REG, RED, BLACK
 
 FPS, SLOT, DUR, SR = 24, 4.5, 28.0, 22050
@@ -23,7 +23,7 @@ def tts(line, path):
         return a, w.getframerate()
 
 
-def music(n, sr):
+def music(n, sr, DUR):
     t = np.arange(n) / sr
     out = np.zeros(n, np.float32)
     chords = [(220.0, 261.6, 329.6), (174.6, 220.0, 261.6), (196.0, 246.9, 293.7), (164.8, 207.7, 246.9)]
@@ -39,8 +39,9 @@ def music(n, sr):
 
 
 def audio(v, tmp):
+    DUR = duration(v)
     n = int(DUR * SR)
-    mix = music(n, SR)
+    mix = music(n, SR, DUR)
     for i, ((st, en), line) in enumerate(zip(timeline(v), tts_lines(v))):
         a, sr = tts(line, os.path.join(tmp, f"l{i}.wav"))
         assert sr == SR, sr
@@ -116,7 +117,27 @@ def font_reg(n):
     return _reg[n]
 
 
+_cov = {}
+
+
+def cover_frame(v, sec, lang):
+    key = (v["slug"], lang)
+    if key not in _cov:
+        p = os.path.join(HERE, "videolar", v["slug"], "kapak_instagram.png" if lang == "tr" else "kapak_youtube.png")
+        _cov[key] = Image.open(p).convert("RGB")
+    im = _cov[key]
+    z = 1 + 0.04 * sec / intro(v)  # hafif yakınlaşma
+    zw, zh = int(W * z), int(H * z)
+    im = im.resize((zw, zh)).crop(((zw - W) // 2, (zh - H) // 2, (zw - W) // 2 + W, (zh - H) // 2 + H))
+    left = intro(v) - sec
+    if left < 0.25:
+        im = Image.blend(Image.new("RGB", (W, H), PAPER), im, max(0, left / 0.25))
+    return im
+
+
 def frame(v, fs, A, sec, lang):
+    if sec < intro(v):
+        return cover_frame(v, sec, lang), -1
     tl = timeline(v)
     i = next(j for j, (a, b) in enumerate(tl) if sec < b or j == len(tl) - 1)
     st, en = tl[i]
@@ -142,20 +163,21 @@ def render(v):
     yt, ig = enc(os.path.join(d0, "youtube.mp4"), wav), enc(os.path.join(d0, "instagram.mp4"), wav)
     tl = timeline(v)
     has_q = "QUOTE" in fs
+    DUR = duration(v)
     for n in range(int(DUR * FPS)):
         sec = n / FPS
         img, i = frame(v, fs, A, sec, "en")
         yt.stdin.write(img.tobytes())
-        if fs[i] == "QUOTE":
+        if i < 0 or fs[i] == "QUOTE":
             img, _ = frame(v, fs, A, sec, "tr")
         else:
             st, en = tl[i]
             line = v["lines"]["tr"][i]
-            if st + 0.1 <= sec <= min(en, 27.0) - 0.1:
+            if st + 0.1 <= sec <= min(en, DUR - 1.0) - 0.1:
                 subtitle(ImageDraw.Draw(img), line)
         ig.stdin.write(img.tobytes())
-        if n == int(1.3 * FPS):
-            frame(v, fs, A, 1.3, "en")[0].save(os.path.join(d0, "bg.png"))
+        if n == int((intro(v) + 1.3) * FPS):
+            frame(v, fs, A, intro(v) + 1.3, "en")[0].save(os.path.join(d0, "bg.png"))
     for p in (yt, ig):
         p.stdin.close(); p.wait()
     for f in os.listdir(tmp):

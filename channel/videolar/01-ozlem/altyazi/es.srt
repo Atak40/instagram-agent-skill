@@ -1,23 +1,23 @@
 1
-00:00:00,100 --> 00:00:04,400
+00:00:01,600 --> 00:00:05,900
 No extrañas a esa persona. Extrañas quien eras entonces.
 
 2
-00:00:04,600 --> 00:00:08,900
+00:00:06,100 --> 00:00:10,400
 El cerebro guarda el calor y borra el frío.
 
 3
-00:00:09,100 --> 00:00:13,400
+00:00:10,600 --> 00:00:14,900
 Los psicólogos lo llaman recuerdo eufórico.
 
 4
-00:00:13,600 --> 00:00:18,000
+00:00:15,100 --> 00:00:19,500
 Kierkegaard escribió: «La vida solo puede entenderse hacia atrás,
 
 5
-00:00:18,000 --> 00:00:22,400
+00:00:19,500 --> 00:00:23,900
 pero debe vivirse hacia delante.»
 
 6
-00:00:22,600 --> 00:00:26,900
+00:00:24,100 --> 00:00:28,400
 Así que recuérdalo. Pero sigue caminando hacia delante.

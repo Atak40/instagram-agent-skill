@@ -1,23 +1,23 @@
 1
-00:00:00,100 --> 00:00:04,400
+00:00:01,600 --> 00:00:05,900
 You don't miss them. You miss who you were then.
 
 2
-00:00:04,600 --> 00:00:08,900
+00:00:06,100 --> 00:00:10,400
 The brain keeps the warmth, and deletes the cold.
 
 3
-00:00:09,100 --> 00:00:13,400
+00:00:10,600 --> 00:00:14,900
 Psychologists call it euphoric recall.
 
 4
-00:00:13,600 --> 00:00:18,000
+00:00:15,100 --> 00:00:19,500
 Kierkegaard wrote: “Life can only be understood backwards;
 
 5
-00:00:18,000 --> 00:00:22,400
+00:00:19,500 --> 00:00:23,900
 but it must be lived forwards.”
 
 6
-00:00:22,600 --> 00:00:26,900
+00:00:24,100 --> 00:00:28,400
 So remember it. But keep walking forward.

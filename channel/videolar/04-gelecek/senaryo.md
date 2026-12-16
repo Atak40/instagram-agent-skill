@@ -29,4 +29,4 @@ Her satırı kendi saniyesine koy. Görseli aynı aralığa koy.
 🎨 `a phone screen lighting up with an incoming call, warm glow in the dark room, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
 
 
-Toplam süre: 28 sn.
+İlk 0.0 sn kapak görseli. Toplam süre: 28.0 sn.

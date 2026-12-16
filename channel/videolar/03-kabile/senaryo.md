@@ -29,4 +29,4 @@ Her satırı kendi saniyesine koy. Görseli aynı aralığa koy.
 🎨 `a diverse group of friends around a modern bonfire, warm and welcoming, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
 
 
-Toplam süre: 28 sn.
+İlk 0.0 sn kapak görseli. Toplam süre: 28.0 sn.

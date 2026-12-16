@@ -4,7 +4,7 @@ Kapağa kendi görselini koymak için: videonun klasörüne bg.png koy, tekrar �
 import os, textwrap, datetime
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from videos import VIDEOS, STYLE
-from timeline import cues, timeline, tts_lines
+from timeline import cues, timeline, tts_lines, intro, duration
 
 SLOT = 4.5          # her satır 4.5 sn
 LANGS = {"en": "English", "tr": "Türkçe", "es": "Español", "pt": "Português", "de": "Deutsch", "fr": "Français"}
@@ -131,7 +131,7 @@ def main():
         for (a, b), line, scene in zip(timeline(v), tts_lines(v), v["scenes"]):
             sc.append(f"**{a:.1f}–{b:.1f} sn** — 🎙️ {line}\n\n"
                       f"🎨 `{scene}, {STYLE}`\n")
-        sc.append("\nToplam süre: 28 sn.\n")
+        sc.append(f"\nİlk {intro(v)} sn kapak görseli. Toplam süre: {duration(v)} sn.\n")
         open(os.path.join(d, "senaryo.md"), "w", encoding="utf-8").write("\n".join(sc))
         open(os.path.join(d, "youtube.txt"), "w", encoding="utf-8").write(
             f"BAŞLIK:\n{v['yt_title']}\n\nAÇIKLAMA:\n{v['yt_desc']}\n\n{v['yt_tags']}\n\n"
