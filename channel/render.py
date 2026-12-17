@@ -54,12 +54,16 @@ def tts_gemini(line, path, lang):
     if not data:
         raise SystemExit("Tüm ses modellerinin günlük ücretsiz kotası doldu. Yarın tekrar çalıştır.")
     pcm = base64.b64decode(data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
-    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", "-",
+    part = data["candidates"][0]["content"]["parts"][0]["inlineData"]
+    inp = [] if part.get("mimeType", "").startswith("audio/wav") else ["-f", "s16le", "-ar", "24000", "-ac", "1"]
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", *inp, "-i", "-", "-ac", "1",
                           "-ar", str(SR), "-f", "s16le", "-"], input=pcm, capture_output=True, check=True).stdout
     a = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
     idx = np.where(np.abs(a) > 0.01)[0]  # baştaki/sondaki sessizliği kırp
     if len(idx):
         a = a[max(0, idx[0] - 600): idx[-1] + 2000]
+    f = int(0.015 * SR)
+    a[:f] *= np.linspace(0, 1, f); a[-f:] *= np.linspace(1, 0, f)
     np.save(path, a)
     return a
 
@@ -158,7 +162,9 @@ def audio(v, tmp, lang="en"):
         s = int((st + 0.25) * SR)
         e = min(n, s + len(a))
         mix[s:e] += a[: e - s] * 0.9
-    mix = np.clip(mix, -1, 1)
+    peak = np.abs(mix).max()
+    if peak > 0.95:
+        mix *= 0.95 / peak  # kırpma yerine ses kısma
     out = os.path.join(tmp, f"audio_{lang}.wav")
     with wave.open(out, "w") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
