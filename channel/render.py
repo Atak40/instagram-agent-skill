@@ -19,7 +19,59 @@ VOICES = {  # dil: (model, ek ayarlar)
 }
 
 
+GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "")
+GEMINI_MODELS = ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts", "gemini-2.5-flash-preview-tts",
+                 "gemini-3.1-flash-tts-preview", "gemini-2.5-pro-preview-tts"]  # günlük kota dolunca sıradaki
+GEMINI_VOICE = "Aoede"
+
+
+
+def tts_gemini(line, path, lang):
+    """Gemini Aoede sesi. Satırlar önbelleğe alınır (videolar/<slug>/.ses)."""
+    import json, base64, time, urllib.request
+    body = json.dumps({"contents": [{"parts": [{"text": line}]}],
+                       "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
+                           "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_VOICE}}}}}).encode()
+    data = None
+    for model in list(GEMINI_MODELS):
+      url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+      for attempt in range(4):
+        req = urllib.request.Request(url, body, {"Content-Type": "application/json", "x-goog-api-key": GEMINI_KEY})
+        try:
+            data = json.load(urllib.request.urlopen(req, timeout=120))
+            break
+        except urllib.error.HTTPError as e:
+            msg = e.read().decode(errors="ignore")
+            if e.code == 429 and "PerDay" in msg:
+                GEMINI_MODELS.remove(model)
+                print(f"  {model}: günlük kota doldu, sıradaki model")
+                break
+            if e.code in (429, 500, 503) and attempt < 3:
+                time.sleep(20 * (attempt + 1)); continue
+            raise SystemExit(f"Gemini hatası {e.code}: {msg[:300]}")
+      if data:
+        break
+    if not data:
+        raise SystemExit("Tüm ses modellerinin günlük ücretsiz kotası doldu. Yarın tekrar çalıştır.")
+    pcm = base64.b64decode(data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", "-",
+                          "-ar", str(SR), "-f", "s16le", "-"], input=pcm, capture_output=True, check=True).stdout
+    a = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
+    idx = np.where(np.abs(a) > 0.01)[0]  # baştaki/sondaki sessizliği kırp
+    if len(idx):
+        a = a[max(0, idx[0] - 600): idx[-1] + 2000]
+    np.save(path, a)
+    return a
+
+
 def tts(line, path, lang="en"):
+    if GEMINI_KEY:
+        cache = path + ".npy"
+        if os.path.exists(cache + ".txt") and open(cache + ".txt").read() == lang + line and os.path.exists(cache):
+            return np.load(cache), SR
+        a = tts_gemini(line, path, lang)
+        open(cache + ".txt", "w").write(lang + line)
+        return a, SR
     model, extra = VOICES[lang]
     subprocess.run([sys.executable, "-m", "piper", "-m", model, "-c", model + ".json", *extra, "-f", path],
                    input=line.encode(), check=True, capture_output=True)
@@ -99,7 +151,7 @@ def audio(v, tmp, lang="en"):
         if mine:
             a = mine[i] / max(1e-6, np.abs(mine[i]).max()) * 0.8
         else:
-            a, sr = tts(line, os.path.join(tmp, f"{lang}{i}.wav"), lang)
+            a, sr = tts(line.replace("Kirkegor", "Kierkegaard") if GEMINI_KEY else line, os.path.join(os.path.dirname(tmp), ".ses", f"{lang}{i}.wav"), lang)
             assert sr == SR, sr
         if len(a) > (en - st - 0.3) * SR:
             print(f"  ! {lang} satır {i+1} uzun: {len(a)/SR:.2f} sn")
@@ -215,6 +267,7 @@ def render(v):
     fs, A = SCENES[v["slug"]]
     d0 = os.path.join(HERE, "videolar", v["slug"])
     tmp = os.path.join(d0, ".tmp"); os.makedirs(tmp, exist_ok=True)
+    cache_dir = os.path.join(d0, ".ses"); os.makedirs(cache_dir, exist_ok=True)
     yt = enc(os.path.join(d0, "youtube.mp4"), audio(v, tmp, "en"))
     ig = enc(os.path.join(d0, "instagram.mp4"), audio(v, tmp, "tr" if "quote" in v else "en"))
     tl = timeline(v)
