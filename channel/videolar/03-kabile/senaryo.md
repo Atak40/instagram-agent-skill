@@ -16,7 +16,7 @@ Her satırı kendi saniyesine koy. Görseli aynı aralığa koy.
 
 🎨 `a glowing red alarm light inside a stylized human brain, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
 
-**13.5–18.0 sn** — 🎙️ That's why rejection can hurt like real pain.
+**13.5–18.0 sn** — 🎙️ Thats why rejection can hurt like real pain.
 
 🎨 `a modern teenager reading a phone message, face hurt, blue light, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
 
@@ -24,7 +24,7 @@ Her satırı kendi saniyesine koy. Görseli aynı aralığa koy.
 
 🎨 `a brain scan with warm glowing regions, scientific and beautiful, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
 
-**22.5–28.0 sn** — 🎙️ You're not weak. You're human, built to belong.
+**22.5–28.0 sn** — 🎙️ Youre not weak. Youre human, built to belong.
 
 🎨 `a diverse group of friends around a modern bonfire, warm and welcoming, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
 

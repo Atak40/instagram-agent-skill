@@ -157,8 +157,16 @@ def audio(v, tmp, lang="en"):
         else:
             a, sr = tts(line.replace("Kirkegor", "Kierkegaard") if GEMINI_KEY else line, os.path.join(os.path.dirname(tmp), ".ses", f"{lang}{i}.wav"), lang)
             assert sr == SR, sr
-        if len(a) > (en - st - 0.3) * SR:
-            print(f"  ! {lang} satır {i+1} uzun: {len(a)/SR:.2f} sn")
+        room = (en - st - 0.3) * SR
+        if len(a) > room:  # hafifçe hızlandırıp sığdır (en fazla %15)
+            k = min(1.15, len(a) / room)
+            pcm = (np.clip(a, -1, 1) * 32767).astype(np.int16).tobytes()
+            out = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                                  "-af", f"atempo={k:.3f}", "-f", "s16le", "-"], input=pcm, capture_output=True, check=True).stdout
+            a = np.frombuffer(out, np.int16).astype(np.float32) / 32768
+            print(f"  {lang} satır {i+1}: %{(k-1)*100:.0f} hızlandırıldı")
+            if len(a) > room:
+                print(f"  ! {lang} satır {i+1} hâlâ uzun: {len(a)/SR:.2f} sn")
         s = int((st + 0.25) * SR)
         e = min(n, s + len(a))
         mix[s:e] += a[: e - s] * 0.9
@@ -203,7 +211,7 @@ def quote_scene(img, v, lang, ts, A):
     zi = im.resize((int(2 * r * z), int(2 * r * z)))
     o = (zi.width - 2 * r) // 2
     img.paste(zi.crop((o, o, o + 2 * r, o + 2 * r)), (540 - r, cy - r), mask)
-    centered(d, [q["name"]], font_reg(52), cy + r + 35, BLACK)
+    centered(d, [q.get("name_" + lang, q["name"])], font_reg(52), cy + r + 35, BLACK)
     centered(d, [q["years"]], font_reg(36), cy + r + 100, (120, 115, 110))
     full = "“" + q[lang] + "”"
     fq, rows = fit(d, full, SERIF, 64, 940, 26)

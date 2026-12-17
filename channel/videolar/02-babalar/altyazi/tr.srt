@@ -1,23 +1,23 @@
 1
-00:00:00,100 --> 00:00:04,400
-Bazı babalar bir kez bile 'Seni seviyorum' demedi.
+00:00:01,600 --> 00:00:05,900
+Bazı babalar bir kez bile “Seni seviyorum” demedi.
 
 2
-00:00:04,600 --> 00:00:08,900
-'Yemek yedin mi?' dediler. 'Dikkatli sür' dediler.
+00:00:06,100 --> 00:00:10,400
+“Yemek yedin mi?” dediler, “Dikkatli sür” dediler.
 
 3
-00:00:09,100 --> 00:00:13,400
-Çoğu, duyguların zayıflık sayıldığı evlerde büyüdü.
-
-4
-00:00:13,600 --> 00:00:17,900
+00:00:10,600 --> 00:00:14,900
 Sevgileri endişe, emek ve sessizlik olarak çıktı.
 
+4
+00:00:15,100 --> 00:00:19,500
+Tolstoy şöyle yazdı: “Bütün mutlu aileler birbirine benzer;
+
 5
-00:00:18,100 --> 00:00:22,400
-Kimsenin sana çevirmeyi öğretmediği bir dil.
+00:00:19,500 --> 00:00:23,900
+her mutsuz ailenin mutsuzluğu kendine özgüdür.”
 
 6
-00:00:22,600 --> 00:00:26,900
-Belki bugün, söyleyen sen olursun.
+00:00:24,100 --> 00:00:28,400
+Her aile kendi dilinde sever. Bugün sen kendi dilinde söyle.

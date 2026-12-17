@@ -111,7 +111,7 @@ def quote_cover(path, v, lang):
     img.paste(im, (540 - r, cy - r), mask)
     y = cy + r + 40
     fn = ImageFont.truetype(REG, 54)
-    y = centered(d, [q["name"]], fn, y, BLACK)
+    y = centered(d, [q.get("name_" + lang, q["name"])], fn, y, BLACK)
     fq, rows = fit(d, "“" + q[lang] + "”", SERIF, 50, 940, 34)
     centered(d, rows, fq, y + 20, BLACK)
     img.save(path)

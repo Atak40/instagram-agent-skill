@@ -4,7 +4,7 @@
 
 Her satırı kendi saniyesine koy. Görseli aynı aralığa koy.
 
-**1.5–6.0 sn** — 🎙️ You don't miss them. You miss who you were then.
+**1.5–6.0 sn** — 🎙️ You dont miss them. You miss who you were then.
 
 🎨 `a young woman alone on a night train looking at her reflection in the window, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
 

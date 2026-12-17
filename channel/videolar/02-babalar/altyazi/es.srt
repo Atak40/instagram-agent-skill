@@ -1,23 +1,23 @@
 1
-00:00:00,100 --> 00:00:04,400
-Algunos padres nunca dijeron 'te quiero'.
+00:00:01,600 --> 00:00:05,900
+Algunos padres nunca dijeron «te quiero».
 
 2
-00:00:04,600 --> 00:00:08,900
-Decían '¿Comiste?' y 'Maneja con cuidado'.
+00:00:06,100 --> 00:00:10,400
+Decían «¿Comiste?» y «Maneja con cuidado».
 
 3
-00:00:09,100 --> 00:00:13,400
-Muchos crecieron donde sentir era debilidad.
+00:00:10,600 --> 00:00:14,900
+Su amor salía como preocupación, trabajo y silencio.
 
 4
-00:00:13,600 --> 00:00:17,900
-Así que su amor salía como preocupación, trabajo y silencio.
+00:00:15,100 --> 00:00:19,500
+Tolstói escribió: «Todas las familias felices se parecen;
 
 5
-00:00:18,100 --> 00:00:22,400
-Un idioma que nadie te enseñó a traducir.
+00:00:19,500 --> 00:00:23,900
+cada familia infeliz lo es a su manera.»
 
 6
-00:00:22,600 --> 00:00:26,900
-Quizás hoy puedas ser tú quien lo diga.
+00:00:24,100 --> 00:00:28,400
+Cada familia ama en su propio idioma. Dilo hoy en el tuyo.

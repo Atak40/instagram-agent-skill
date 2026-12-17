@@ -4,29 +4,25 @@
 
 Her satırı kendi saniyesine koy. Görseli aynı aralığa koy.
 
-**0.0–4.5 sn** — 🎙️ Some fathers never once said 'I love you.'
+**1.5–6.0 sn** — 🎙️ Some fathers never once said I love you.
 
-🎨 `a tired middle-aged father at a kitchen table late at night, single lamp, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
+🎨 `a tired father at a kitchen table late at night, single lamp, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
 
-**4.5–9.0 sn** — 🎙️ They said 'Did you eat?' and 'Drive safe.'
+**6.0–10.5 sn** — 🎙️ They said Did you eat? and Drive safe.
 
-🎨 `the father handing car keys to his grown child at the door, not smiling, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
+🎨 `the father handing car keys to his grown child at the door, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
 
-**9.0–13.5 sn** — 🎙️ Many grew up where feelings meant weakness.
+**10.5–15.0 sn** — 🎙️ Their love came out as worry, work and silence.
 
-🎨 `a small boy crying, a stern grandfather turning away, 1970s home, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
+🎨 `the father working a night shift in a factory, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
 
-**13.5–18.0 sn** — 🎙️ So their love came out as worry, work and silence.
+**15.0–24.0 sn** — 🎙️ Tolstoy wrote: All happy families are alike. Each unhappy family is unhappy in its own way.
 
-🎨 `the father working a night shift in a factory, sweat and dim lights, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
+🎨 `portrait of Leo Tolstoy with the quote, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
 
-**18.0–22.5 sn** — 🎙️ A language no one taught you to translate.
+**24.0–29.5 sn** — 🎙️ Every family loves in its own language. Say it in yours, today.
 
-🎨 `an old handwritten note on a fridge: just a drawing of a heart, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
-
-**22.5–28.0 sn** — 🎙️ Maybe today, you can be the one who says it.
-
-🎨 `an adult child hugging the father from behind, the father's eyes wet, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
+🎨 `an adult child hugging the father, the father's eyes wet, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
 
 
-İlk 0.0 sn kapak görseli. Toplam süre: 28.0 sn.
+İlk 1.5 sn kapak görseli. Toplam süre: 29.5 sn.

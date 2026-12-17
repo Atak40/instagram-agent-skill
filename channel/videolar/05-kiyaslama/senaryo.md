@@ -12,7 +12,7 @@ Her satırı kendi saniyesine koy. Görseli aynı aralığa koy.
 
 🎨 `split image: a sunny yacht party on one side, a grey rainy office on the other, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
 
-**9.0–13.5 sn** — 🎙️ Envy isn't evil. It's a map of what you want.
+**9.0–13.5 sn** — 🎙️ Envy isnt evil. Its a map of what you want.
 
 🎨 `an old treasure map glowing, drawn in light from a person's chest, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
 

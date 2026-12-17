@@ -8,7 +8,7 @@ Her satırı kendi saniyesine koy. Görseli aynı aralığa koy.
 
 🎨 `a young WWI soldier writing a letter by candlelight in a muddy trench, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
 
-**4.5–9.0 sn** — 🎙️ 'Keep my chair by the fire.'
+**4.5–9.0 sn** — 🎙️ Keep my chair by the fire.
 
 🎨 `an old wooden armchair beside a glowing fireplace in a small cottage, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
 
@@ -20,7 +20,7 @@ Her satırı kendi saniyesine koy. Görseli aynı aralığa koy.
 
 🎨 `a heart-shaped glow drifting alone through a dark empty room, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
 
-**18.0–22.5 sn** — 🎙️ We don't get over it. We grow around it.
+**18.0–22.5 sn** — 🎙️ We dont get over it. We grow around it.
 
 🎨 `a small plant growing around an old stone, new leaves wrapping it, soft cinematic digital painting, warm muted colors, gentle film grain, emotional lighting, vertical 9:16, no text, no letters`
 
