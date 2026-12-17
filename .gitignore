@@ -6,3 +6,4 @@ __pycache__/
 .voices/
 channel/videolar/*/.ses/
 channel/videolar/*/.tmp*/
+node_modules/
