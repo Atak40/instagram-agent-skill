@@ -44,41 +44,44 @@ def person(layer, x, fy, look, face=1, sit=False, lean=0, arms=((15, 10), (-15, 
     sh = (hip[0] + lx * 17, hip[1] + ly * 17)
     # arka kol
     a_back = arms[1]
-    limb(d, (sh[0] - face, sh[1] + 2), a_back[0], a_back[1], 8, 8, 3, look["shirt_d"], look["skin_d"])
+    limb(d, (sh[0] - face, sh[1] + 2), a_back[0], a_back[1], 8, 8, 4, look["shirt_d"], look["skin_d"])
     # bacaklar
     for i, (a1, a2) in enumerate(legs):
-        e = limb(d, (hip[0] + (1 if i else -1), hip[1]), a1, a2, 11, 11, 4,
+        e = limb(d, (hip[0] + (2 if i else -2), hip[1]), a1, a2, 10, 10, 5,
                  look["pants_d"] if i == 0 else look["pants"], look["pants_d"] if i == 0 else look["pants"])
         d.rectangle([e[0] - 2 + (2 * face if True else 0), e[1] - 1, e[0] + 2 + 2 * face, e[1] + 1], fill=look["shoes"])
     # gövde
-    tw = 5
+    tw = 6
     pts = [(hip[0] - tw, hip[1]), (hip[0] + tw, hip[1]), (sh[0] + tw + 1, sh[1]), (sh[0] - tw - 1, sh[1])]
     d.polygon(pts, fill=look["shirt"])
     d.polygon([(hip[0] - tw * face, hip[1]), (hip[0] - (tw - 3) * face, hip[1]),
                (sh[0] - (tw - 2) * face, sh[1]), (sh[0] - (tw + 1) * face, sh[1])], fill=look["shirt_d"])
     d.line([(hip[0] - tw, hip[1] - 1), (hip[0] + tw, hip[1] - 1)], fill=look["pants_d"], width=2)  # kemer
     # baş
-    hx, hy = sh[0] + lx * 7, sh[1] + ly * 7
+    hx, hy = sh[0] + lx * 9, sh[1] + ly * 9
     d.rectangle([hx - 2, sh[1] - 3, hx + 1, sh[1]], fill=look["skin_d"])
-    d.ellipse([hx - 6, hy - 7, hx + 6, hy + 6], fill=look["skin"])
-    d.pieslice([hx - 6, hy - 7, hx + 6, hy + 6], 90 - 90 * face, 90 - 90 * face + 1, fill=look["skin_d"])
+    d.ellipse([hx - 9, hy - 10, hx + 9, hy + 8], fill=look["skin"])
+    d.ellipse([hx - 9 * face - 1, hy - 1, hx - 9 * face + 2, hy + 3], fill=look["skin_d"])  # kulak
     if look.get("helmet"):
         d.chord([hx - 8, hy - 9, hx + 8, hy + 3], 180, 360, fill=(240, 200, 40))
         d.line([(hx - 9, hy - 3), (hx + 9, hy - 3)], fill=(200, 160, 30), width=2)
     else:
-        d.chord([hx - 7, hy - 8, hx + 7, hy + 4], 180, 360, fill=look["hair"])
-        d.rectangle([hx - 7 * face - (2 if face < 0 else 0), hy - 4, hx - 5 * face + (2 if face > 0 else 0), hy + 1],
-                    fill=look["hair_d"])
+        d.chord([hx - 10, hy - 12, hx + 10, hy + 2], 180, 360, fill=look["hair"])
+        d.polygon([(hx - 10 * face, hy - 5), (hx - 4 * face, hy - 6), (hx - 9 * face, hy + 2)], fill=look["hair"])
+        d.line([(hx - 5, hy - 10), (hx + 2, hy - 11)], fill=tuple(min(255, c + 40) for c in look["hair"]))  # parlama
     ex = hx + 2 * face
     if blink:
         d.line([(ex - 1, hy), (ex + 1, hy)], fill=OUTLINE)
         d.line([(ex + 4 * face - 1, hy), (ex + 4 * face + 1, hy)], fill=OUTLINE)
     else:
-        d.point([(ex, hy - 1), (ex, hy), (ex + 4 * face, hy - 1), (ex + 4 * face, hy)], fill=OUTLINE)
-    d.line([(ex - 1, hy - 3), (ex + 1, hy - 3)], fill=look["hair_d"])  # kaş
+        for exx in (ex, ex + 5 * face):
+            d.rectangle([exx - 1, hy - 2, exx, hy + 1], fill=OUTLINE)
+            d.point((exx - (1 if face > 0 else 0), hy - 2), fill=(255, 255, 255))
+    d.line([(ex - 1, hy - 4), (ex + 1, hy - 4)], fill=look["hair_d"]); d.line([(ex + 5 * face - 1, hy - 4), (ex + 5 * face + 1, hy - 4)], fill=look["hair_d"])
+    d.point((ex + 7 * face, hy + 3), fill=(240, 150, 140))  # yanak
     if look.get("mustache"):
-        d.line([(ex - 1, hy + 3), (ex + 4 * face, hy + 3)], fill=look["hair_d"], width=2)
-    my = hy + 5
+        d.line([(ex - 1, hy + 4), (ex + 5 * face, hy + 4)], fill=look["hair_d"], width=2)
+    my = hy + 6
     if mouth == "smile":
         d.point([(ex, my), (ex + 1 * face, my + 1), (ex + 2 * face, my + 1), (ex + 3 * face, my)], fill=OUTLINE)
     elif mouth == "sad":
@@ -226,22 +229,49 @@ def sc_factory(t, ts):
 
 
 def sc_hug(t, ts):
+    """Son kare: çocuk koşup babasına sarılır; baba eğilip saçını okşar."""
     im = Image.new("RGB", (PW, PH)); d = ImageDraw.Draw(im)
-    wall_floor(d, (230, 190, 150), (214, 174, 136), (150, 110, 80), (130, 94, 68))
-    r = int(30 + 40 * min(1, t * 1.5))
-    for i in range(6, 0, -1):
-        rr = r * i / 6
-        c = tuple(int(a + (b - a) * (1 - i / 6) * 0.6) for a, b in zip((230, 190, 150), (255, 240, 200)))
-        d.ellipse([90 - rr, 150 - rr, 90 + rr, 150 + rr], fill=c)
+    wall_floor(d, (226, 186, 148), (212, 170, 132), (150, 110, 80), (130, 94, 68))
+    # pencereden akşam güneşi
+    d.rectangle([62, 88, 118, 140], fill=(120, 84, 60))
+    for k in range(26):
+        c = tuple(int(x + (y - x) * k / 26) for x, y in zip((255, 200, 120), (255, 150, 110)))
+        d.line([(65, 91 + k * 2), (115, 91 + k * 2)], fill=c, width=2)
+    d.line([(90, 91), (90, 139)], fill=(120, 84, 60), width=2); d.line([(65, 115), (115, 115)], fill=(120, 84, 60), width=2)
+    d.ellipse([96, 120, 108, 132], fill=(255, 236, 170))
+    beam = Image.new("RGBA", (PW, PH)); bd = ImageDraw.Draw(beam)
+    bd.polygon([(66, 140), (116, 140), (130, GROUND + 4), (56, GROUND + 4)], fill=(255, 220, 150, 60))
+    im.paste(beam, (0, 0), beam)
+    d.ellipse([70, GROUND - 3, 116, GROUND + 4], fill=(170, 126, 92))  # gölge
+    come = min(1.0, t * 3.0)  # çocuk 1/3 sürede gelir
     layer = Image.new("RGBA", (PW, PH))
-    person(layer, 98, GROUND, FATHER, face=-1, arms=((-15, -10), (15, 10)), mouth="smile", tear=(ts * 0.5) % 1,
-           blink=(ts % 3) < 0.15)
-    person(layer, 82, GROUND, CHILD, face=1, arms=((80, 120), (70, 110)), mouth="smile", blink=True)
-    im.paste(outlined(layer), (0, 0), outlined(layer))
-    for i in range(3):
-        y = 120 - ((ts * 10 + i * 18) % 50)
-        x = 86 + 10 * math.sin(ts * 2 + i)
-        d.polygon([(x, y + 3), (x - 3, y), (x - 2, y - 2), (x, y - 1), (x + 2, y - 2), (x + 3, y)], fill=(230, 80, 100))
+    # baba: hafif öne eğilmiş, kolları çocuğu sarıyor
+    person(layer, 100, GROUND, FATHER, face=-1, lean=-8 * come,
+           arms=((-75, -35), (-65, -30)) if come >= 1 else ((-15, -10), (15, 10)),
+           mouth="smile", tear=(ts * 0.5) % 1 if come >= 1 else None, blink=(ts % 3) < 0.15)
+    # çocuk: daha küçük çizilip ölçeklenir (baş babanın göğsüne gelir)
+    kid = Image.new("RGBA", (PW, PH))
+    step = math.sin(ts * 14) * 25 * (1 - come)
+    person(kid, 60, GROUND, CHILD, face=1, lean=6 if come >= 1 else 0,
+           arms=((80, 40), (70, 35)) if come >= 1 else ((step, 20), (-step, 20)),
+           legs=None if come >= 1 else ((step, 10), (-step, -10)),
+           mouth="smile", blink=come >= 1)
+    sc = 0.74
+    kid = kid.resize((int(PW * sc), int(PH * sc)), Image.NEAREST)
+    kx = int(42 + 46 * come - 60 * sc)
+    layer.alpha_composite(kid, (kx, int(GROUND - GROUND * sc)))
+    o = outlined(layer)
+    im.paste(o, (0, 0), o)
+    # yükselen kalpler ve ışık tozları
+    if come >= 1:
+        for i in range(3):
+            y = 128 - ((ts * 9 + i * 16) % 44)
+            x = 92 + 9 * math.sin(ts * 2 + i * 2)
+            d.polygon([(x, y + 3), (x - 3, y), (x - 2, y - 2), (x, y - 1), (x + 2, y - 2), (x + 3, y)], fill=(232, 84, 104))
+    for i in range(10):
+        x = (i * 37 + ts * 4) % 60 + 62
+        y = GROUND - ((i * 23 + ts * 6) % 70)
+        d.point((x, y), fill=(255, 240, 200))
     return im
 
 

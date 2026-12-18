@@ -1,23 +1,23 @@
 1
-00:00:01,600 --> 00:00:05,900
+00:00:01,600 --> 00:00:04,719
 Manche Väter haben nie „Ich hab dich lieb“ gesagt.
 
 2
-00:00:06,100 --> 00:00:10,400
+00:00:04,919 --> 00:00:08,278
 Sie sagten „Hast du gegessen?“ und „Fahr vorsichtig.“
 
 3
-00:00:10,600 --> 00:00:14,900
+00:00:08,478 --> 00:00:12,437
 Ihre Liebe zeigte sich als Sorge, Arbeit und Schweigen.
 
 4
-00:00:15,100 --> 00:00:19,500
+00:00:12,637 --> 00:00:16,300
 Tolstoi schrieb: „Alle glücklichen Familien gleichen einander;
 
 5
-00:00:19,500 --> 00:00:23,900
+00:00:16,300 --> 00:00:19,963
 jede unglückliche Familie ist auf ihre eigene Weise unglücklich.“
 
 6
-00:00:24,100 --> 00:00:28,400
+00:00:20,163 --> 00:00:24,300
 Jede Familie liebt in ihrer eigenen Sprache. Sag es heute in deiner.

@@ -144,30 +144,65 @@ def own_voice(v, lang):
     return None
 
 
-def audio(v, tmp, lang="en"):
-    DUR = duration(v)
-    n = int(DUR * SR)
-    mix = music(n, SR, DUR)
+def tempo(a, k):
+    if abs(k - 1) < 0.01:
+        return a
+    pcm = (np.clip(a, -1, 1) * 32767).astype(np.int16).tobytes()
+    out = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                          "-af", f"atempo={k:.3f}", "-f", "s16le", "-"], input=pcm, capture_output=True, check=True).stdout
+    return np.frombuffer(out, np.int16).astype(np.float32) / 32768
+
+
+BASE_TEMPO, GAP, TAIL = 1.12, 0.28, 0.7
+
+
+def voice_segments(v, tmp, lang):
     mine = own_voice(v, lang)
-    if mine:
-        print(f"  {lang}: kendi ses dosyan kullanılıyor")
-    for i, ((st, en), line) in enumerate(zip(timeline(v), tts_lines(v, lang))):
+    segs = []
+    for i, line in enumerate(tts_lines(v, lang)):
         if mine:
             a = mine[i] / max(1e-6, np.abs(mine[i]).max()) * 0.8
         else:
-            a, sr = tts(line.replace("Kirkegor", "Kierkegaard") if GEMINI_KEY else line, os.path.join(os.path.dirname(tmp), ".ses", f"{lang}{i}.wav"), lang)
-            assert sr == SR, sr
-        room = (en - st - 0.3) * SR
-        if len(a) > room:  # hafifçe hızlandırıp sığdır (en fazla %15)
-            k = min(1.15, len(a) / room)
-            pcm = (np.clip(a, -1, 1) * 32767).astype(np.int16).tobytes()
-            out = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-",
-                                  "-af", f"atempo={k:.3f}", "-f", "s16le", "-"], input=pcm, capture_output=True, check=True).stdout
-            a = np.frombuffer(out, np.int16).astype(np.float32) / 32768
-            print(f"  {lang} satır {i+1}: %{(k-1)*100:.0f} hızlandırıldı")
-            if len(a) > room:
-                print(f"  ! {lang} satır {i+1} hâlâ uzun: {len(a)/SR:.2f} sn")
-        s = int((st + 0.25) * SR)
+            a, sr = tts(line.replace("Kirkegor", "Kierkegaard") if GEMINI_KEY else line,
+                        os.path.join(os.path.dirname(tmp), ".ses", f"{lang}{i}.wav"), lang)
+        segs.append(a)
+    return segs
+
+
+def plan(v, tmp, lang):
+    """Sesleri hızlandır, satırları art arda diz, toplamı 25 sn'ye oturt."""
+    import timeline as T
+    raw = voice_segments(v, tmp, lang)
+    avail = T.TARGET - intro(v) - TAIL
+    k = BASE_TEMPO
+    total = sum(len(a) for a in raw) / SR / k + GAP * len(raw)
+    if total > avail:
+        k = min(1.35, k * (sum(len(a) for a in raw) / SR) / (k * (avail - GAP * len(raw))))
+        k = max(k, BASE_TEMPO)
+    segs = [tempo(a, k) for a in raw]
+    lens = [len(a) / SR for a in segs]
+    extra = max(0.0, avail - sum(lens) - GAP * len(segs))
+    tl, t = [], intro(v)
+    for i, L in enumerate(lens):
+        hold = GAP + extra / len(lens) + (0.4 if isinstance(v["lines"][lang][i], list) else 0)
+        en = t + L + hold if i < len(lens) - 1 else T.TARGET
+        tl.append((round(t, 3), round(en, 3)))
+        t = en
+    T.set_dynamic(v, lang, tl)
+    print(f"  {lang}: konuşma hızı x{k:.2f}, toplam {T.TARGET} sn")
+    return segs
+
+
+def audio(v, tmp, lang="en"):
+    if "quote" in v:
+        segs = plan(v, tmp, lang)
+        tl, DUR = timeline(v, lang), duration(v, lang)
+    else:
+        segs, tl, DUR = voice_segments(v, tmp, lang), timeline(v), duration(v)
+    n = int(DUR * SR)
+    mix = music(n, SR, DUR)
+    for (st, en), a in zip(tl, segs):
+        s = int((st + 0.08) * SR)
         e = min(n, s + len(a))
         mix[s:e] += a[: e - s] * 0.9
     peak = np.abs(mix).max()
@@ -217,7 +252,8 @@ def quote_scene(img, v, lang, ts, A):
     fq, rows = fit(d, full, SERIF, 64, 940, 26)
     # sözcük sözcük beliren alıntı
     words = full.split()
-    shown = int(len(words) * min(1, max(0, ts - 0.6) / 5.0)) if ts < 6 else len(words)
+    reveal = max(1.5, (timeline(v, lang)[3][1] - timeline(v, lang)[3][0]) * 0.55) if "quote" in v else 5.0
+    shown = int(len(words) * min(1, max(0, ts - 0.3) / reveal))
     y = cy + r + 170
     count = 0
     for row in rows:
@@ -260,7 +296,7 @@ def cover_frame(v, sec, lang):
 def frame(v, fs, A, sec, lang):
     if sec < intro(v):
         return cover_frame(v, sec, lang), -1
-    tl = timeline(v)
+    tl = timeline(v, lang)
     i = next(j for j, (a, b) in enumerate(tl) if sec < b or j == len(tl) - 1)
     st, en = tl[i]
     ts = sec - st
@@ -269,7 +305,7 @@ def frame(v, fs, A, sec, lang):
     if fs[i] == "QUOTE":
         quote_scene(img, v, lang, ts, A)
     else:
-        fs[i](d, ts / 4.5, ts, A)
+        fs[i](d, ts / (en - st), ts, A)
     text(d, "INNER ECHO", W / 2, 1830, 34, (170, 160, 150))
     edge = min(ts, en - ts)
     if edge < 0.25:
@@ -277,32 +313,38 @@ def frame(v, fs, A, sec, lang):
     return img, i
 
 
+def write_srt(v):
+    """YouTube altyazıları: 6 dil, İngilizce sesin zamanlamasına göre."""
+    from timeline import cues
+    from build import LANGS, srt
+    d = os.path.join(HERE, "videolar", v["slug"], "altyazi")
+    os.makedirs(d, exist_ok=True)
+    for code in LANGS:
+        with open(os.path.join(d, f"{code}.srt"), "w", encoding="utf-8") as fh:
+            fh.write(srt(cues(v, code, "en" if "quote" in v else None)))
+
+
 def render(v):
     fs, A = SCENES[v["slug"]]
     d0 = os.path.join(HERE, "videolar", v["slug"])
     tmp = os.path.join(d0, ".tmp"); os.makedirs(tmp, exist_ok=True)
     cache_dir = os.path.join(d0, ".ses"); os.makedirs(cache_dir, exist_ok=True)
-    yt = enc(os.path.join(d0, "youtube.mp4"), audio(v, tmp, "en"))
-    ig = enc(os.path.join(d0, "instagram.mp4"), audio(v, tmp, "tr" if "quote" in v else "en"))
-    tl = timeline(v)
-    has_q = "QUOTE" in fs
-    DUR = duration(v)
-    for n in range(int(DUR * FPS)):
-        sec = n / FPS
-        img, i = frame(v, fs, A, sec, "en")
-        yt.stdin.write(img.tobytes())
-        if i < 0 or fs[i] == "QUOTE":
-            img, _ = frame(v, fs, A, sec, "tr")
-        else:
-            st, en = tl[i]
-            line = v["lines"]["tr"][i]
-            if st + 0.1 <= sec <= min(en, DUR - 1.0) - 0.1:
-                subtitle(ImageDraw.Draw(img), line)
-        ig.stdin.write(img.tobytes())
-        if n == int((intro(v) + 1.3) * FPS):
-            frame(v, fs, A, intro(v) + 1.3, "en")[0].save(os.path.join(d0, "bg.png"))
-    for p in (yt, ig):
+    langs = [("youtube", "en"), ("instagram", "tr" if "quote" in v else "en")]
+    for out_name, lang in langs:
+        p = enc(os.path.join(d0, out_name + ".mp4"), audio(v, tmp, lang))
+        tl, DUR = timeline(v, lang), duration(v, lang)
+        for n in range(int(DUR * FPS)):
+            sec = n / FPS
+            img, i = frame(v, fs, A, sec, lang)
+            if out_name == "instagram" and i >= 0 and fs[i] != "QUOTE":
+                st, en = tl[i]
+                if st + 0.1 <= sec <= min(en, DUR - 0.6) - 0.1:
+                    subtitle(ImageDraw.Draw(img), v["lines"]["tr"][i])
+            p.stdin.write(img.tobytes())
+            if out_name == "youtube" and n == int((intro(v) + 1.3) * FPS):
+                img.save(os.path.join(d0, "bg.png"))
         p.stdin.close(); p.wait()
+    write_srt(v)
     for f in os.listdir(tmp):
         os.remove(os.path.join(tmp, f))
     os.rmdir(tmp)

@@ -1,23 +1,23 @@
 1
-00:00:01,600 --> 00:00:05,900
+00:00:01,600 --> 00:00:04,719
 Some fathers never once said “I love you.”
 
 2
-00:00:06,100 --> 00:00:10,400
+00:00:04,919 --> 00:00:08,278
 They said “Did you eat?” and “Drive safe.”
 
 3
-00:00:10,600 --> 00:00:14,900
+00:00:08,478 --> 00:00:12,437
 Their love came out as worry, work and silence.
 
 4
-00:00:15,100 --> 00:00:19,500
+00:00:12,637 --> 00:00:16,300
 Tolstoy wrote: “All happy families are alike;
 
 5
-00:00:19,500 --> 00:00:23,900
+00:00:16,300 --> 00:00:19,963
 each unhappy family is unhappy in its own way.”
 
 6
-00:00:24,100 --> 00:00:28,400
+00:00:20,163 --> 00:00:24,300
 Every family loves in its own language. Say it in yours, today.

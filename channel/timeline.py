@@ -5,22 +5,36 @@ TL_QUOTE = [(a + INTRO, b + INTRO) for a, b in [(0, 4.5), (4.5, 9), (9, 13.5), (
 TL_OLD = [(i * 4.5, (i + 1) * 4.5 if i < 5 else 28) for i in range(6)]
 
 
+TARGET = 25.0  # alıntılı videolarda hedef süre
+_DYN = {}      # (slug, dil) -> sese göre hesaplanmış zaman çizelgesi
+
+
+def set_dynamic(v, lang, tl):
+    _DYN[(v["slug"], lang)] = tl
+
+
 def intro(v):
     return INTRO if "quote" in v else 0.0
 
 
-def duration(v):
+def duration(v, lang=None):
+    if (v["slug"], lang) in _DYN:
+        return TARGET
     return DUR + intro(v)
 
 
-def timeline(v):
+def timeline(v, lang=None):
+    if (v["slug"], lang) in _DYN:
+        return _DYN[(v["slug"], lang)]
     return TL_QUOTE if "quote" in v else TL_OLD
 
 
-def cues(v, lang):
+def cues(v, lang, tl_lang=None):
+    """tl_lang: zamanlamanın alınacağı ses dili (YouTube altyazıları İngilizce sese göre)."""
     out = []
-    for (s, e), line in zip(timeline(v), v["lines"][lang]):
-        e = min(e, duration(v) - 1.0)
+    tl_lang = tl_lang or lang
+    for (s, e), line in zip(timeline(v, tl_lang), v["lines"][lang]):
+        e = min(e, duration(v, tl_lang) - 0.6)
         if isinstance(line, list):
             m = (s + e) / 2
             out += [(s + 0.1, m, line[0]), (m, e - 0.1, line[1])]

@@ -1,23 +1,23 @@
 1
-00:00:01,600 --> 00:00:05,900
+00:00:01,600 --> 00:00:04,719
 Certains pères n'ont jamais dit « je t'aime ».
 
 2
-00:00:06,100 --> 00:00:10,400
+00:00:04,919 --> 00:00:08,278
 Ils disaient « Tu as mangé ? » et « Roule prudemment. »
 
 3
-00:00:10,600 --> 00:00:14,900
+00:00:08,478 --> 00:00:12,437
 Leur amour sortait en inquiétude, en travail, en silence.
 
 4
-00:00:15,100 --> 00:00:19,500
+00:00:12,637 --> 00:00:16,300
 Tolstoï écrivait : « Toutes les familles heureuses se ressemblent ;
 
 5
-00:00:19,500 --> 00:00:23,900
+00:00:16,300 --> 00:00:19,963
 chaque famille malheureuse l'est à sa façon. »
 
 6
-00:00:24,100 --> 00:00:28,400
+00:00:20,163 --> 00:00:24,300
 Chaque famille aime dans sa propre langue. Dis-le aujourd'hui, dans la tienne.

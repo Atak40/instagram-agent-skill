@@ -1,23 +1,23 @@
 1
-00:00:01,600 --> 00:00:05,900
+00:00:01,600 --> 00:00:04,719
 Alguns pais nunca disseram “eu te amo”.
 
 2
-00:00:06,100 --> 00:00:10,400
+00:00:04,919 --> 00:00:08,278
 Diziam “Já comeu?” e “Dirija com cuidado”.
 
 3
-00:00:10,600 --> 00:00:14,900
+00:00:08,478 --> 00:00:12,437
 O amor deles saía como preocupação, trabalho e silêncio.
 
 4
-00:00:15,100 --> 00:00:19,500
+00:00:12,637 --> 00:00:16,300
 Tolstói escreveu: “Todas as famílias felizes se parecem;
 
 5
-00:00:19,500 --> 00:00:23,900
+00:00:16,300 --> 00:00:19,963
 cada família infeliz é infeliz à sua maneira.”
 
 6
-00:00:24,100 --> 00:00:28,400
+00:00:20,163 --> 00:00:24,300
 Cada família ama na sua própria língua. Diga hoje, na sua.

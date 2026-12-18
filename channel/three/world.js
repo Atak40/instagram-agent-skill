@@ -62,31 +62,61 @@ function mesh(g, color, opts = {}) {
 }
 const box = (w, h, d, col, o) => mesh(geo('box', w, h, d), col, o);
 
-// ---------------------------------------------------------------- karakter
+// ---------------------------------------------------------------- karakter (insansı)
+function torsoGeo(belly) {
+  const vx = STYLE === 'voxel', lp = STYLE === 'lowpoly' || STYLE === 'vector';
+  if (vx) return new THREE.BoxGeometry(0.42, 0.62, 0.26 + belly * 0.06);
+  const pts = [[0.0, 0], [0.17, 0.0], [0.18, 0.08], [0.17 + belly * 0.03, 0.22], [0.19, 0.4], [0.22, 0.54], [0.2, 0.6], [0.07, 0.64], [0, 0.64]]
+    .map(([x, y]) => new THREE.Vector2(x, y));
+  const g = new THREE.LatheGeometry(pts, lp ? 7 : 28);
+  g.scale(1, 1, 0.62 + belly * 0.12); return g;
+}
 function person(look) {
   const root = new THREE.Group();
   const pelvis = new THREE.Group(); pelvis.position.y = 0.95; root.add(pelvis);
   const torso = new THREE.Group(); pelvis.add(torso);
-  const body = mesh(geo('limb', 0.17, 0.62), look.shirt); body.position.y = 0.3; torso.add(body);
-  const neck = new THREE.Group(); neck.position.y = 0.62; torso.add(neck);
-  const head = mesh(geo('sphere', 0.14), look.skin); head.position.y = 0.17; neck.add(head);
-  const hair = mesh(geo('sphere', 0.15), look.hair); hair.position.set(0, 0.22, -0.03); hair.scale.set(1, 0.75, 1); neck.add(hair);
-  if (look.helmet) { const hm = mesh(geo('sphere', 0.17), 0xf2c21b); hm.position.set(0, 0.24, 0); hm.scale.set(1, 0.65, 1); neck.add(hm); }
-  for (const s of [-1, 1]) { const e = box(0.028, 0.028, 0.02, 0x111111, { noOutline: true }); e.position.set(s * 0.05, 0.19, 0.13); neck.add(e); }
-  if (look.mustache) { const m = box(0.11, 0.025, 0.03, look.hairDark, { noOutline: true }); m.position.set(0, 0.11, 0.135); neck.add(m); }
+  const body = mesh(torsoGeo(look.belly || 0), look.shirt); body.position.y = -0.04; torso.add(body);
+  const belt = mesh(geo('cyl', 0.175, 0.175, 0.05), look.pants); belt.position.y = 0.0; belt.scale.z = 0.66; torso.add(belt);
+  if (look.jacket) { for (const sd of [-1, 1]) { const lap = box(0.07, 0.5, 0.03, look.jacket); lap.position.set(sd * 0.1, 0.3, 0.13); lap.rotation.z = sd * 0.12; torso.add(lap); } }
+  const collar = box(0.2, 0.05, 0.05, look.collar || 0xf0f0f0); collar.position.set(0, 0.6, 0.08); torso.add(collar);
+  const neckM = mesh(geo('cyl', 0.055, 0.06, 0.1), look.skin); neckM.position.y = 0.66; torso.add(neckM);
+  const neck = new THREE.Group(); neck.position.y = 0.68; torso.add(neck);
+  const head = mesh(geo('sphere', 0.15), look.skin); head.position.y = 0.15; head.scale.set(0.92, 1.08, 0.98); neck.add(head);
+  for (const sd of [-1, 1]) {
+    const ear = mesh(geo('sphere', 0.035), look.skin, { noOutline: true }); ear.position.set(sd * 0.14, 0.15, 0); ear.scale.set(0.6, 1, 0.8); neck.add(ear);
+    const ew = mesh(geo('sphere', 0.026), 0xffffff, { noOutline: true }); ew.position.set(sd * 0.055, 0.18, 0.125); ew.scale.z = 0.5; neck.add(ew);
+    const pu = mesh(geo('sphere', 0.014), 0x1a1410, { noOutline: true }); pu.position.set(sd * 0.055, 0.18, 0.14); neck.add(pu);
+    const br = box(0.06, 0.014, 0.02, look.hairDark, { noOutline: true }); br.position.set(sd * 0.055, 0.225, 0.13); br.rotation.z = -sd * (look.sad ? 0.25 : 0.05); neck.add(br);
+  }
+  const nose = mesh(geo('sphere', 0.025), look.skinDark || look.skin, { noOutline: true }); nose.position.set(0, 0.14, 0.15); nose.scale.set(0.8, 1, 1.1); neck.add(nose);
+  const mouth = box(0.06, 0.012, 0.02, 0x8a4a40, { noOutline: true }); mouth.position.set(0, 0.075, 0.135); neck.add(mouth);
+  if (look.mustache) { const m = box(0.11, 0.028, 0.035, look.hairDark, { noOutline: true }); m.position.set(0, 0.1, 0.145); neck.add(m); }
+  if (look.helmet) { const hm = mesh(geo('sphere', 0.18), 0xf2c21b); hm.position.set(0, 0.24, 0); hm.scale.set(1, 0.62, 1.05); neck.add(hm);
+    const brim = mesh(geo('cyl', 0.2, 0.2, 0.02), 0xf2c21b); brim.position.set(0, 0.2, 0.04); neck.add(brim); }
+  else if (look.tousled) {
+    for (const [x, y, z, r] of [[0, 0.26, -0.01, 0.12], [-0.08, 0.24, 0.05, 0.07], [0.07, 0.25, 0.06, 0.07], [0.0, 0.27, 0.08, 0.06], [-0.1, 0.18, -0.06, 0.08], [0.1, 0.18, -0.06, 0.08], [0, 0.2, -0.1, 0.11]]) {
+      const h = mesh(geo('sphere', r), look.hair); h.position.set(x, y, z); neck.add(h); }
+  } else {
+    const cap = mesh(geo('sphere', 0.158), look.hair); cap.position.set(0, 0.19, -0.03); cap.scale.set(1, 0.62, 1); neck.add(cap);
+    for (const sd of [-1, 1]) { const sb = box(0.03, 0.08, 0.06, look.hair, { noOutline: true }); sb.position.set(sd * 0.135, 0.15, 0.02); neck.add(sb); }
+  }
   const arms = [], legs = [];
-  for (const s of [-1, 1]) {
-    const sh = new THREE.Group(); sh.position.set(s * 0.22, 0.55, 0); torso.add(sh);
-    const ua = mesh(geo('limb', 0.055, 0.3), look.shirt); ua.position.y = -0.15; sh.add(ua);
+  for (const sd of [-1, 1]) {
+    const sh = new THREE.Group(); sh.position.set(sd * 0.23, 0.55, 0); torso.add(sh);
+    const shoulder = mesh(geo('sphere', 0.07), look.jacket || look.shirt); sh.add(shoulder);
+    const ua = mesh(geo('limb', 0.065, 0.3), look.jacket || look.shirt); ua.position.y = -0.15; sh.add(ua);
     const el = new THREE.Group(); el.position.y = -0.3; sh.add(el);
-    const fa = mesh(geo('limb', 0.05, 0.28), look.skin); fa.position.y = -0.14; el.add(fa);
-    const hand = new THREE.Group(); hand.position.y = -0.3; el.add(hand);
+    const cuff = mesh(geo('limb', 0.06, 0.16), look.jacket || look.shirt); cuff.position.y = -0.06; el.add(cuff);
+    const fa = mesh(geo('limb', 0.048, 0.18), look.skin); fa.position.y = -0.18; el.add(fa);
+    const handM = mesh(geo('sphere', 0.055), look.skin); handM.position.y = -0.3; handM.scale.set(0.8, 1.15, 0.6); el.add(handM);
+    const thumb = mesh(geo('sphere', 0.022), look.skin, { noOutline: true }); thumb.position.set(-sd * 0.04, -0.28, 0.03); el.add(thumb);
+    const hand = new THREE.Group(); hand.position.y = -0.33; el.add(hand);
     arms.push({ sh, el, hand });
-    const hp = new THREE.Group(); hp.position.set(s * 0.09, 0, 0); pelvis.add(hp);
-    const th = mesh(geo('limb', 0.075, 0.46), look.pants); th.position.y = -0.23; hp.add(th);
+    const hp = new THREE.Group(); hp.position.set(sd * 0.095, 0, 0); pelvis.add(hp);
+    const th = mesh(geo('limb', 0.088, 0.47), look.pants); th.position.y = -0.22; hp.add(th);
     const kn = new THREE.Group(); kn.position.y = -0.46; hp.add(kn);
-    const shn = mesh(geo('limb', 0.065, 0.45), look.pants); shn.position.y = -0.22; kn.add(shn);
-    const shoe = box(0.12, 0.07, 0.22, look.shoes); shoe.position.set(0, -0.47, 0.05); kn.add(shoe);
+    const shn = mesh(geo('limb', 0.072, 0.44), look.pants); shn.position.y = -0.21; kn.add(shn);
+    const shoe = mesh(geo('sphere', 0.08), look.shoes); shoe.position.set(0, -0.45, 0.06); shoe.scale.set(0.9, 0.55, 1.6); kn.add(shoe);
     legs.push({ hp, kn });
   }
   root.userData = { pelvis, torso, neck, arms, legs };
@@ -98,12 +128,12 @@ function pose(p, o) {
   u.torso.rotation.x = o.lean || 0; u.neck.rotation.x = o.head || 0;
   (o.arms || [[0, 0.1, 0], [0, -0.1, 0]]).forEach((a, i) => { u.arms[i].sh.rotation.set(a[0], 0, a[1]); u.arms[i].el.rotation.x = a[2]; });
   (o.legs || [[0, 0], [0, 0]]).forEach((l, i) => { u.legs[i].hp.rotation.x = l[0]; u.legs[i].kn.rotation.x = l[1]; });
-  u.pelvis.position.y = o.sit ? 0.5 : 0.95;
+  u.pelvis.position.y = o.sit ? 0.52 : 0.93;
 }
 
-const FATHER = { skin: 0xe2b28c, hair: 0x9a9aa2, hairDark: 0x6e6e76, shirt: 0x46709f, pants: 0x463c36, shoes: 0x2a2220, mustache: true };
-const CHILD = { skin: 0xecc09c, hair: 0x3c2818, hairDark: 0x2a1a10, shirt: 0xc85a50, pants: 0x3c4664, shoes: 0x322824 };
-const WORKER = { ...FATHER, shirt: 0xd68c28, helmet: true };
+const FATHER = { skin: 0xe2b28c, skinDark: 0xd09a74, hair: 0xa8a8b0, hairDark: 0x6e6e76, shirt: 0x7a9cc0, jacket: 0x5a4a3c, collar: 0xe8e2d0, pants: 0x3e3632, shoes: 0x2a2220, mustache: true, belly: 1, sad: true };
+const CHILD = { skin: 0xecc09c, skinDark: 0xdcaa84, hair: 0x3c2818, hairDark: 0x2a1a10, shirt: 0xc85a50, collar: 0xb04a42, pants: 0x3c4664, shoes: 0xeeeeee, tousled: true };
+const WORKER = { ...FATHER, shirt: 0xd68c28, jacket: null, collar: 0xb87018, helmet: true };
 
 // ---------------------------------------------------------------- oda
 function room(wallCol, floorCol, night) {
@@ -120,7 +150,7 @@ function room(wallCol, floorCol, night) {
 }
 function camera(x = 0) {
   const c = new THREE.PerspectiveCamera(30, W / H, 0.1, 50);
-  c.position.set(x, 1.55, 8.4); c.lookAt(x, 0.9, 0); return c;
+  c.position.set(x, 1.5, 6.6); c.lookAt(x, 0.82, 0); return c;
 }
 
 // ---------------------------------------------------------------- sahneler
@@ -193,17 +223,18 @@ function hug() {
   const s = room(0xe6b892, 0x96704e, false), cam = camera();
   const glow = new THREE.PointLight(0xffd9a0, 0, 6, 1.2); glow.position.set(0, 1.5, 1.2); s.add(glow);
   const halo = mesh(geo('sphere', 0.9), 0xfff0c8, { emissive: STYLE !== 'vector' }); halo.position.set(0, 1.4, -1.5); halo.scale.set(1, 1, 0.05); s.add(halo);
-  const dad = person(FATHER); dad.position.set(0.16, 0, 0); dad.rotation.y = -Math.PI / 2 + 0.35; s.add(dad);
-  const kid = person(CHILD); kid.position.set(-0.16, 0, 0); kid.rotation.y = Math.PI / 2 - 0.35; s.add(kid);
+  const dad = person(FATHER); dad.position.set(0.2, 0, 0); dad.rotation.y = -Math.PI / 2 + 0.5; s.add(dad);
+  const kid = person(CHILD); kid.scale.setScalar(0.72); kid.position.set(-0.12, 0, 0.05); kid.rotation.y = Math.PI / 2 - 0.5; s.add(kid);
   const hs = new THREE.Shape(); hs.moveTo(0, -0.08); hs.bezierCurveTo(-0.16, 0.02, -0.08, 0.14, 0, 0.06); hs.bezierCurveTo(0.08, 0.14, 0.16, 0.02, 0, -0.08);
   const hg = new THREE.ExtrudeGeometry(hs, { depth: 0.04, bevelEnabled: STYLE !== 'voxel' && STYLE !== 'lowpoly', bevelSize: 0.01, bevelThickness: 0.01 });
   const hearts = [0, 1, 2].map(() => { const h = mesh(hg, 0xe0506a, { emissive: STYLE === 'vector' }); s.add(h); return h; });
   return { s, cam, update(t, ts) {
     const k = Math.min(1, t * 1.6);
-    pose(dad, { arms: [[-1.2 * k, 0.6 * k, -1.2 * k], [-1.2 * k, -0.6 * k, -1.2 * k]], head: 0.1 });
+    pose(dad, { arms: [[-0.9 * k, 0.5 * k, -1.0 * k], [-0.9 * k, -0.5 * k, -1.0 * k]], head: 0.35 * k });
+    dad.rotation.x = 0; dad.children.forEach(c => {}); 
     pose(kid, { arms: [[-1.3 * k, 0.5 * k, -1.3 * k], [-1.3 * k, -0.5 * k, -1.3 * k]], head: 0.05 });
     glow.intensity = 3 * k; halo.scale.setScalar(0.4 + 0.6 * k); halo.scale.z = 0.05;
-    hearts.forEach((h, i) => { const y = 1.9 + ((ts * 0.35 + i * 0.33) % 1) * 0.9; h.position.set(0.15 * Math.sin(ts * 2 + i), y, 0.3); h.rotation.y = ts * 1.5 + i; h.scale.setScalar(1.4); });
+    hearts.forEach((h, i) => { const y = 1.75 + ((ts * 0.35 + i * 0.33) % 1) * 0.6; h.position.set(0.15 * Math.sin(ts * 2 + i), y, 0.3); h.rotation.y = ts * 1.5 + i; h.scale.setScalar(1.4); });
   } };
 }
 

@@ -1,23 +1,23 @@
 1
-00:00:01,600 --> 00:00:05,900
+00:00:01,600 --> 00:00:04,719
 Bazı babalar bir kez bile “Seni seviyorum” demedi.
 
 2
-00:00:06,100 --> 00:00:10,400
+00:00:04,919 --> 00:00:08,278
 “Yemek yedin mi?” dediler, “Dikkatli sür” dediler.
 
 3
-00:00:10,600 --> 00:00:14,900
+00:00:08,478 --> 00:00:12,437
 Sevgileri endişe, emek ve sessizlik olarak çıktı.
 
 4
-00:00:15,100 --> 00:00:19,500
+00:00:12,637 --> 00:00:16,300
 Tolstoy şöyle yazdı: “Bütün mutlu aileler birbirine benzer;
 
 5
-00:00:19,500 --> 00:00:23,900
+00:00:16,300 --> 00:00:19,963
 her mutsuz ailenin mutsuzluğu kendine özgüdür.”
 
 6
-00:00:24,100 --> 00:00:28,400
+00:00:20,163 --> 00:00:24,300
 Her aile kendi dilinde sever. Bugün sen kendi dilinde söyle.

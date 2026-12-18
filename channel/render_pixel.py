@@ -34,7 +34,7 @@ def quote(ts):
     full = "“" + q[lang] + "”"
     f, rows = R.fit(d, full, R.REG, 60, 940, 28)
     words = full.split()
-    shown = int(len(words) * min(1, max(0, ts - 0.6) / 5.0)) if ts < 6 else len(words)
+    shown = int(len(words) * min(1, max(0, ts - 0.4) / ((en - st) * 0.55)))
     y, c = 880, 0
     for row in rows:
         rw = row.split()
@@ -47,8 +47,9 @@ def quote(ts):
 d0 = os.path.join(R.HERE, "videolar", slug)
 out_dir = os.path.join(d0, "stiller"); os.makedirs(out_dir, exist_ok=True)
 tmp = os.path.join(d0, f".tmp_{style}_{lang}"); os.makedirs(tmp, exist_ok=True)
-p = R.enc(os.path.join(out_dir, f"{NAMES[style]}_{'instagram' if lang == 'tr' else 'youtube'}.mp4"), R.audio(v, tmp, lang))
-tl, DUR = timeline(v), duration(v)
+AUD = R.audio(v, tmp, lang)  # önce ses: 25 sn zaman çizelgesini kurar
+tl, DUR = timeline(v, lang), duration(v, lang)
+p = R.enc(os.path.join(out_dir, f"{NAMES[style]}_{'instagram' if lang == 'tr' else 'youtube'}.mp4"), AUD)
 for n in range(int(DUR * R.FPS)):
     sec = n / R.FPS
     if sec < intro(v):
@@ -60,8 +61,8 @@ for n in range(int(DUR * R.FPS)):
         if fs[i] == "QUOTE":
             img = quote(ts)
         else:
-            img = stylize(P.shot(fs[i], ts / 4.5, ts), ts)
-            if lang == "tr" and st + 0.1 <= sec <= min(en, DUR - 1.0) - 0.1:
+            img = stylize(P.shot(fs[i], ts / (en - st), ts), ts)
+            if lang == "tr" and st + 0.1 <= sec <= min(en, DUR - 0.6) - 0.1:
                 R.subtitle(ImageDraw.Draw(img), v["lines"]["tr"][i])
         edge = min(ts, en - ts)
         if edge < 0.25:
