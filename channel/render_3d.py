@@ -10,7 +10,8 @@ from scenes import SCENES
 slug, style = sys.argv[1], sys.argv[2]
 lang = sys.argv[3] if len(sys.argv) > 3 else "tr"
 NAMES = {"cel": "2-cel-3d", "realistic": "3-gercekci", "clay": "4-claymation", "voxel": "5-voxel",
-         "vector": "6-arcade-vector", "lowpoly": "8-lowpoly"}
+         "vector": "6-arcade-vector", "lowpoly": "8-lowpoly",
+         "silhouette": "10-siluet", "paper": "11-kagit", "watercolor": "12-suluboya"}
 v = next(x for x in VIDEOS if x["slug"] == slug)
 fs, A = SCENES[slug]
 d0 = os.path.join(R.HERE, "videolar", slug)
@@ -57,8 +58,31 @@ def post(img, n):
     if style == "clay":
         a = np.asarray(img, np.float32) * (1 - 0.4 * VIG)
         return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+    if style == "watercolor":
+        small = img.resize((360, 640), Image.LANCZOS).filter(ImageFilter.MedianFilter(5))
+        a = np.asarray(small.resize((1080, 1920), Image.BICUBIC).filter(ImageFilter.GaussianBlur(2)), np.float32)
+        a = 255 - (255 - a) * (0.78 + 0.3 * BLOT)  # şeffaf, lekeli boya
+        edge = np.asarray(small.convert("L").filter(ImageFilter.FIND_EDGES).resize((1080, 1920), Image.BICUBIC)
+                          .filter(ImageFilter.GaussianBlur(1.5)), np.float32)[..., None]
+        a = a * (1 - np.clip(edge / 255 * 2.6, 0, 0.6)) * PAPER * PAPER
+        return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+    if style == "paper":
+        a = np.asarray(img, np.float32) * (0.94 + 0.06 * PAPER) * (1 - 0.3 * VIG)
+        return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+    if style == "silhouette":
+        a = np.asarray(img, np.float32)
+        b = np.asarray(img.resize((270, 480)).filter(ImageFilter.GaussianBlur(20)).resize((1080, 1920)), np.float32)
+        a = (a + b * 0.35) * (1 - 0.35 * VIG)
+        return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
     return img
 
+
+_pp = np.asarray(Image.fromarray((rng.normal(0, 1, (480, 270)) * 40 + 128).clip(0, 255).astype(np.uint8))
+                 .resize((1080, 1920), Image.BICUBIC).filter(ImageFilter.GaussianBlur(3)), np.float32)
+PAPER = (0.93 + 0.07 * (_pp / 255))[..., None]
+_bl = np.asarray(Image.fromarray((rng.normal(0, 1, (24, 14)) * 60 + 128).clip(0, 255).astype(np.uint8))
+                 .resize((1080, 1920), Image.BICUBIC).filter(ImageFilter.GaussianBlur(40)), np.float32)
+BLOT = ((_bl - _bl.min()) / (np.ptp(_bl) + 1e-6))[..., None]
 
 p = R.enc(os.path.join(d0, "stiller", f"{NAMES[style]}_{'instagram' if lang == 'tr' else 'youtube'}.mp4"), AUD)
 for item in plan:

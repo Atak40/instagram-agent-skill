@@ -6,7 +6,7 @@ const W = 720, H = 1280;
 const renderer = new THREE.WebGLRenderer({ antialias: STYLE !== 'voxel', preserveDrawingBuffer: true });
 renderer.setSize(W, H);
 renderer.setPixelRatio(1);
-renderer.shadowMap.enabled = STYLE !== 'vector';
+renderer.shadowMap.enabled = STYLE !== 'vector' && STYLE !== 'silhouette';
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 if (STYLE === 'realistic') { renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.1; }
 document.body.appendChild(renderer.domElement);
@@ -16,6 +16,17 @@ const grad = (() => { const d = new Uint8Array([90, 255]); const t = new THREE.D
 const noise = (() => { const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d'); const im = g.createImageData(256, 256);
   for (let i = 0; i < im.data.length; i += 4) { const v = 128 + (Math.random() - 0.5) * 90; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 255; }
   g.putImageData(im, 0, 0); const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(3, 3); return t; })();
+const paperTex = (() => { const c = document.createElement('canvas'); c.width = c.height = 512; const g = c.getContext('2d');
+  g.fillStyle = '#f4efe4'; g.fillRect(0, 0, 512, 512);
+  for (let i = 0; i < 2500; i++) { g.strokeStyle = `rgba(120,100,70,${Math.random() * 0.12})`; g.lineWidth = Math.random() * 1.2; const x = Math.random() * 512, y = Math.random() * 512, a = Math.random() * 6.28, l = 4 + Math.random() * 14;
+    g.beginPath(); g.moveTo(x, y); g.lineTo(x + Math.cos(a) * l, y + Math.sin(a) * l); g.stroke(); }
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(2, 2); return t; })();
+const grad3 = (() => { const d = new Uint8Array([110, 190, 255]); const t = new THREE.DataTexture(d, 3, 1, THREE.RedFormat); t.minFilter = t.magFilter = THREE.NearestFilter; t.needsUpdate = true; return t; })();
+function skyTex(night) { const c = document.createElement('canvas'); c.width = 4; c.height = 512; const g = c.getContext('2d');
+  const gr = g.createLinearGradient(0, 0, 0, 512);
+  if (night) { gr.addColorStop(0, '#0b1030'); gr.addColorStop(0.55, '#3a2d6a'); gr.addColorStop(1, '#c86a7a'); }
+  else { gr.addColorStop(0, '#f6c768'); gr.addColorStop(0.5, '#f08a4b'); gr.addColorStop(1, '#b3405a'); }
+  g.fillStyle = gr; g.fillRect(0, 0, 4, 512); return new THREE.CanvasTexture(c); }
 const NEON = [0x39fff0, 0xff3df0, 0xfff23d, 0x6dff4a, 0xff8a3d];
 let neonI = 0;
 
@@ -29,6 +40,9 @@ function mat(color, opts = {}) {
     case 'lowpoly': return new THREE.MeshStandardMaterial({ color: c, roughness: 1, flatShading: true });
     case 'voxel': return new THREE.MeshLambertMaterial({ color: c });
     case 'vector': return new THREE.MeshBasicMaterial({ color: 0x05030c });
+    case 'silhouette': return new THREE.MeshBasicMaterial({ color: 0x0a0608 });
+    case 'paper': return new THREE.MeshToonMaterial({ color: c.clone().offsetHSL(0, -0.1, 0.12), gradientMap: grad3, map: paperTex });
+    case 'watercolor': return new THREE.MeshLambertMaterial({ color: c.clone().offsetHSL(0, 0.15, 0.04) });
   }
 }
 
@@ -50,9 +64,9 @@ function mesh(g, color, opts = {}) {
   const m = new THREE.Mesh(g, mat(color, opts));
   m.castShadow = m.receiveShadow = STYLE !== 'vector';
   const grp = new THREE.Group(); grp.add(m);
-  if (STYLE === 'cel' && !opts.emissive && !opts.noOutline) {
-    const o = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ color: 0x101018, side: THREE.BackSide }));
-    o.scale.setScalar(opts.big ? 1.015 : 1.16); grp.add(o);
+  if ((STYLE === 'cel' || STYLE === 'paper') && !opts.emissive && !opts.noOutline) {
+    const o = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ color: STYLE === 'paper' ? 0xfbf8f0 : 0x101018, side: THREE.BackSide }));
+    o.scale.setScalar(opts.big ? 1.015 : (STYLE === 'paper' ? 1.1 : 1.16)); grp.add(o);
   }
   if (STYLE === 'vector') {
     const col = opts.emissive ? new THREE.Color(color) : new THREE.Color(NEON[(neonI++) % NEON.length]);
@@ -142,6 +156,13 @@ function room(wallCol, floorCol, night) {
   if (STYLE === 'realistic') s.fog = new THREE.Fog(s.background, 6, 14);
   const floor = box(12, 0.1, 16, floorCol, { big: true }); floor.position.set(0, -0.05, 4); s.add(floor);
   const wall = box(10, 9, 0.1, wallCol, { big: true }); wall.position.set(0, 4.5, -1.6); s.add(wall);
+  if (STYLE === 'silhouette') {  // duvar yerine gün batımı / gece göğü
+    wall.children[0].material = new THREE.MeshBasicMaterial({ map: skyTex(night) });
+    const sunD = new THREE.Mesh(new THREE.CircleGeometry(night ? 0.35 : 0.7, 48), new THREE.MeshBasicMaterial({ color: night ? 0xfff2c8 : 0xffe9a8 }));
+    sunD.position.set(night ? 1.2 : -0.9, night ? 2.6 : 1.35, -1.54); s.add(sunD);
+    if (night) for (let i = 0; i < 60; i++) { const st = new THREE.Mesh(new THREE.CircleGeometry(0.012 + Math.random() * 0.012, 6), new THREE.MeshBasicMaterial({ color: 0xffffff }));
+      st.position.set(-3 + Math.random() * 6, 1.6 + Math.random() * 3, -1.54); s.add(st); }
+  }
   s.add(new THREE.HemisphereLight(0xffffff, 0x444455, night ? 0.35 : 0.9));
   const sun = new THREE.DirectionalLight(0xfff1dd, night ? 0.25 : 1.6);
   sun.position.set(-2, 5, 4); sun.castShadow = true; sun.shadow.mapSize.set(1024, 1024);
@@ -227,7 +248,7 @@ function hug() {
   const kid = person(CHILD); kid.scale.setScalar(0.72); kid.position.set(-0.12, 0, 0.05); kid.rotation.y = Math.PI / 2 - 0.5; s.add(kid);
   const hs = new THREE.Shape(); hs.moveTo(0, -0.08); hs.bezierCurveTo(-0.16, 0.02, -0.08, 0.14, 0, 0.06); hs.bezierCurveTo(0.08, 0.14, 0.16, 0.02, 0, -0.08);
   const hg = new THREE.ExtrudeGeometry(hs, { depth: 0.04, bevelEnabled: STYLE !== 'voxel' && STYLE !== 'lowpoly', bevelSize: 0.01, bevelThickness: 0.01 });
-  const hearts = [0, 1, 2].map(() => { const h = mesh(hg, 0xe0506a, { emissive: STYLE === 'vector' }); s.add(h); return h; });
+  const hearts = [0, 1, 2].map(() => { const h = mesh(hg, 0xe0506a, { emissive: STYLE === 'vector' || STYLE === 'silhouette' }); s.add(h); return h; });
   return { s, cam, update(t, ts) {
     const k = Math.min(1, t * 1.6);
     pose(dad, { arms: [[-0.9 * k, 0.5 * k, -1.0 * k], [-0.9 * k, -0.5 * k, -1.0 * k]], head: 0.35 * k });
