@@ -27,7 +27,8 @@ SC = {0: load("s1"), 1: load("s2"), 2: load("s3"), 4: load("s5")}
 MOVE = {0: (1.0, 1.08, -0.3, 0.0), 1: (1.06, 1.0, 0.3, -0.2), 2: (1.0, 1.07, 0.0, 0.3), 4: (1.0, 1.1, 0.0, -0.3)}
 THINK = os.path.join(src, f"{key}_dusunce.png")
 THINK = Image.open(THINK).convert("RGB") if os.path.exists(THINK) else None
-BUBBLE_AT = (300, 520)  # düşünce balonunun merkezi (fabrika sahnesi)
+# düşünce balonu merkezi ve babanın başının yeri (fabrika sahnesi, tarza göre)
+BUBBLE_AT, HEAD = {"a": ((270, 250), (470, 360)), "c": ((270, 270), (450, 430))}.get(key, ((270, 250), (470, 360)))
 qbg = SC[4].filter(ImageFilter.GaussianBlur(30)).resize((W, H))
 QBG = Image.blend(qbg, Image.new("RGB", (W, H), (250, 244, 232)), 0.78)
 
@@ -52,12 +53,12 @@ def bubble(img, ts):
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
     bx, by = BUBBLE_AT
-    hx, hy = bx + 170, by + 380  # kafaya doğru küçük daireler
+    hx, hy = HEAD  # kafaya doğru küçük daireler
     for j, r in enumerate((16, 24, 34)):
         if k > j * 0.2:
             x, y = hx - (hx - bx) * (j + 1) / 4.5, hy - (hy - by) * (j + 1) / 4.5
             d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 255, 255, 235), outline=(60, 60, 70, 255), width=4)
-    R0 = int(230 * min(1, k * 1.3))
+    R0 = int(185 * min(1, k * 1.3))
     if R0 > 20:
         # bulut kenarı
         for a in range(0, 360, 30):
