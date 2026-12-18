@@ -247,7 +247,7 @@ def quote_scene(img, v, lang, ts, A):
     o = (zi.width - 2 * r) // 2
     img.paste(zi.crop((o, o, o + 2 * r, o + 2 * r)), (540 - r, cy - r), mask)
     centered(d, [q.get("name_" + lang, q["name"])], font_reg(52), cy + r + 35, BLACK)
-    centered(d, [q["years"]], font_reg(36), cy + r + 100, (120, 115, 110))
+    centered(d, [q.get("years_" + lang, q["years"])], font_reg(36), cy + r + 100, (120, 115, 110))
     full = "“" + q[lang] + "”"
     fq, rows = fit(d, full, SERIF, 64, 940, 26)
     # sözcük sözcük beliren alıntı
