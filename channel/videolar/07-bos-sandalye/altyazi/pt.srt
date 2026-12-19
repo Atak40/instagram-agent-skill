@@ -1,23 +1,23 @@
 1
-00:00:00,100 --> 00:00:04,400
-Imagine 1916. Um soldado escreve para casa:
+00:00:01,600 --> 00:00:05,610
+Você ainda não consegue sentar na cadeira dele à mesa, né?
 
 2
-00:00:04,600 --> 00:00:08,900
-'Guardem minha cadeira perto da lareira.'
+00:00:05,810 --> 00:00:12,368
+Você nunca apagou o número. Às vezes ouve um áudio antigo só para ouvir a voz.
 
 3
-00:00:09,100 --> 00:00:13,400
-Ele nunca volta. A mãe a mantém vazia por anos.
+00:00:12,568 --> 00:00:16,470
+O luto não passa. A gente aprende a crescer ao redor dele.
 
 4
-00:00:13,600 --> 00:00:17,900
-O luto é o amor que não tem mais para onde ir.
+00:00:16,670 --> 00:00:18,666
+A rainha Elizabeth II disse:
 
 5
-00:00:18,100 --> 00:00:22,400
-Não superamos. Crescemos ao redor dele.
+00:00:18,666 --> 00:00:20,661
+“O luto é o preço que pagamos pelo amor.”
 
 6
-00:00:22,600 --> 00:00:26,900
-Quem é a cadeira vazia na sua casa?
+00:00:20,861 --> 00:00:24,300
+Quanto mais você sente falta, mais você amou.

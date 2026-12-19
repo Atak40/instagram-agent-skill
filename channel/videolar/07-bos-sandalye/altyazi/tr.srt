@@ -1,23 +1,23 @@
 1
-00:00:00,100 --> 00:00:04,400
-Yıl 1916 olsun. Bir asker eve mektup yazıyor:
+00:00:01,600 --> 00:00:05,610
+Sofrada hâlâ onun sandalyesine oturamıyorsun, değil mi?
 
 2
-00:00:04,600 --> 00:00:08,900
-'Ateşin yanındaki sandalyemi saklayın.'
+00:00:05,810 --> 00:00:12,368
+Numarasını silemedin. Sesini duymak için eski sesli mesajını dinliyorsun.
 
 3
-00:00:09,100 --> 00:00:13,400
-Hiç dönmüyor. Annesi o sandalyeyi yıllarca boş tutuyor.
+00:00:12,568 --> 00:00:16,470
+Yas geçmez. Biz onun etrafında büyümeyi öğreniriz.
 
 4
-00:00:13,600 --> 00:00:17,900
-Yas, gidecek yeri kalmamış sevgidir.
+00:00:16,670 --> 00:00:18,666
+Kraliçe II. Elizabeth şöyle dedi:
 
 5
-00:00:18,100 --> 00:00:22,400
-Onu atlatmayız. Onun etrafında büyürüz.
+00:00:18,666 --> 00:00:20,661
+“Yas, sevgi için ödediğimiz bedeldir.”
 
 6
-00:00:22,600 --> 00:00:26,900
-Senin evindeki boş sandalye kim?
+00:00:20,861 --> 00:00:24,300
+Ne kadar özlüyorsan, o kadar sevmişsin.

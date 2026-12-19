@@ -1,23 +1,23 @@
 1
-00:00:00,100 --> 00:00:04,400
-Imagine 1916. Un soldat écrit chez lui :
+00:00:01,600 --> 00:00:05,610
+Tu ne peux toujours pas t'asseoir sur sa chaise à table, n'est-ce pas ?
 
 2
-00:00:04,600 --> 00:00:08,900
-« Gardez ma chaise près du feu. »
+00:00:05,810 --> 00:00:12,368
+Tu n'as jamais effacé son numéro. Parfois tu réécoutes un vieux message juste pour entendre sa voix.
 
 3
-00:00:09,100 --> 00:00:13,400
-Il ne revient jamais. Sa mère la laisse vide pendant des années.
+00:00:12,568 --> 00:00:16,470
+Le deuil ne passe pas. On apprend à grandir autour.
 
 4
-00:00:13,600 --> 00:00:17,900
-Le deuil, c'est l'amour qui n'a plus où aller.
+00:00:16,670 --> 00:00:18,666
+La reine Elizabeth II a dit :
 
 5
-00:00:18,100 --> 00:00:22,400
-On ne s'en remet pas. On grandit autour.
+00:00:18,666 --> 00:00:20,661
+« Le chagrin est le prix que nous payons pour l'amour. »
 
 6
-00:00:22,600 --> 00:00:26,900
-Qui est la chaise vide de ta maison ?
+00:00:20,861 --> 00:00:24,300
+Plus il te manque, plus tu l'as aimé.

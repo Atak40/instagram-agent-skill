@@ -116,3 +116,6 @@ for n in range(int(DUR * R.FPS)):
     p.stdin.write(img.tobytes())
 p.stdin.close(); p.wait()
 print("✓", out)
+if lang == "en":
+    R.write_srt(v)  # YouTube: 6 dil altyazı, İngilizce sesin zamanlamasına göre
+    print("✓ altyazılar")

@@ -1,23 +1,23 @@
 1
-00:00:00,100 --> 00:00:04,400
-Stell dir 1916 vor. Ein Soldat schreibt nach Hause:
+00:00:01,600 --> 00:00:05,610
+Du kannst dich am Tisch immer noch nicht auf seinen Stuhl setzen, oder?
 
 2
-00:00:04,600 --> 00:00:08,900
-'Haltet meinen Stuhl am Feuer frei.'
+00:00:05,810 --> 00:00:12,368
+Du hast die Nummer nie gelöscht. Manchmal hörst du eine alte Sprachnachricht, nur um die Stimme zu hören.
 
 3
-00:00:09,100 --> 00:00:13,400
-Er kehrt nie zurück. Seine Mutter lässt ihn jahrelang leer.
+00:00:12,568 --> 00:00:16,470
+Trauer vergeht nicht. Wir lernen, um sie herum zu wachsen.
 
 4
-00:00:13,600 --> 00:00:17,900
-Trauer ist Liebe, die nirgendwo mehr hinkann.
+00:00:16,670 --> 00:00:18,666
+Königin Elizabeth II. sagte:
 
 5
-00:00:18,100 --> 00:00:22,400
-Wir kommen nicht darüber hinweg. Wir wachsen darum herum.
+00:00:18,666 --> 00:00:20,661
+„Trauer ist der Preis, den wir für die Liebe zahlen.“
 
 6
-00:00:22,600 --> 00:00:26,900
-Wer ist der leere Stuhl in deinem Zuhause?
+00:00:20,861 --> 00:00:24,300
+Je mehr du vermisst, desto mehr hast du geliebt.

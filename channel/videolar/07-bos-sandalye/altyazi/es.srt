@@ -1,23 +1,23 @@
 1
-00:00:00,100 --> 00:00:04,400
-Imagina 1916. Un soldado escribe a casa:
+00:00:01,600 --> 00:00:05,610
+Todavía no puedes sentarte en su silla en la mesa, ¿verdad?
 
 2
-00:00:04,600 --> 00:00:08,900
-'Guarden mi silla junto al fuego.'
+00:00:05,810 --> 00:00:12,368
+Nunca borraste su número. A veces escuchas un viejo audio solo para oír su voz.
 
 3
-00:00:09,100 --> 00:00:13,400
-Nunca vuelve. Su madre la deja vacía durante años.
+00:00:12,568 --> 00:00:16,470
+El duelo no pasa. Aprendemos a crecer a su alrededor.
 
 4
-00:00:13,600 --> 00:00:17,900
-El duelo es amor que ya no tiene a dónde ir.
+00:00:16,670 --> 00:00:18,666
+La reina Isabel II dijo:
 
 5
-00:00:18,100 --> 00:00:22,400
-No lo superamos. Crecemos a su alrededor.
+00:00:18,666 --> 00:00:20,661
+«El dolor es el precio que pagamos por el amor.»
 
 6
-00:00:22,600 --> 00:00:26,900
-¿Quién es la silla vacía en tu casa?
+00:00:20,861 --> 00:00:24,300
+Cuanto más lo extrañas, más lo amaste.
