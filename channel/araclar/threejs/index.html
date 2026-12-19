@@ -1,0 +1,43 @@
+<!doctype html><html><body style="margin:0;background:#000">
+<script type="module">
+import * as THREE from '../../three/node_modules/three/build/three.module.js';
+const W = 720, H = 1280;
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+r.setSize(W, H); r.setPixelRatio(1); document.body.appendChild(r.domElement);
+r.outputColorSpace = THREE.SRGBColorSpace;
+const ld = new THREE.TextureLoader();
+const NAMES = ['s1', 's2', 's3', 's5'];
+// her sahne için kamera yolu: [başlangıç x,y,z], [bitiş x,y,z], derinlik gücü
+const PATH = [[[-0.12, 0.04, 3.35], [0.1, -0.03, 2.95], 0.45],
+              [[0.12, 0.06, 3.35], [-0.1, 0.0, 3.0], 0.4],
+              [[0.0, -0.06, 3.4], [0.08, 0.03, 2.95], 0.5],
+              [[-0.1, 0.0, 3.0], [0.08, 0.05, 3.35], 0.4]];
+const scenes = [];
+const vs = `uniform sampler2D dep; uniform float k; varying vec2 vUv;
+void main(){ vUv=uv; vec3 p=position; float d=texture2D(dep,uv).r; p.z += (d-0.5)*k; gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.0);} `;
+const fs = `uniform sampler2D img; varying vec2 vUv;
+void main(){ gl_FragColor=texture2D(img,vUv);
+#include <colorspace_fragment>
+}`;
+async function load(src) { return new Promise(res => ld.load(src, t => res(t))); }
+window.init = async (dir) => {
+  for (const n of NAMES) {
+    const img = await load(`${dir}/a_${n}.png`), dep = await load(`${dir}/a_${n}_depth.png`);
+    img.colorSpace = THREE.SRGBColorSpace;
+    const asp = img.image.width / img.image.height;
+    const g = new THREE.PlaneGeometry(2 * asp, 2, 320, 560);
+    const m = new THREE.ShaderMaterial({ uniforms: { img: { value: img }, dep: { value: dep }, k: { value: 0.5 } }, vertexShader: vs, fragmentShader: fs });
+    const s = new THREE.Scene(); s.add(new THREE.Mesh(g, m));
+    scenes.push({ s, m });
+  }
+  window.ready = true;
+};
+const cam = new THREE.PerspectiveCamera(32, W / H, 0.01, 20);
+window.renderFrame = (i, t) => {
+  const [a, b, k] = PATH[i]; const e = t * t * (3 - 2 * t);
+  cam.position.set(a[0] + (b[0] - a[0]) * e, a[1] + (b[1] - a[1]) * e, a[2] + (b[2] - a[2]) * e);
+  cam.lookAt(0, 0, 0); scenes[i].m.uniforms.k.value = k;
+  r.render(scenes[i].s, cam);
+  return r.domElement.toDataURL('image/jpeg', 0.92);
+};
+</script></body></html>

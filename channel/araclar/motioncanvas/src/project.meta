@@ -1,0 +1,32 @@
+{
+  "version": 0,
+  "shared": {
+    "background": "rgb(244,237,226)",
+    "range": [
+      0,
+      null
+    ],
+    "size": {
+      "x": 1080,
+      "y": 1920
+    },
+    "audioOffset": 0
+  },
+  "preview": {
+    "fps": 24,
+    "resolutionScale": 0.5
+  },
+  "rendering": {
+    "fps": 24,
+    "resolutionScale": 1,
+    "colorSpace": "srgb",
+    "exporter": {
+      "name": "@motion-canvas/core/image-sequence",
+      "options": {
+        "fileType": "image/jpeg",
+        "quality": 92,
+        "groupByScene": false
+      }
+    }
+  }
+}

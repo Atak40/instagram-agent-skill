@@ -7,3 +7,7 @@ __pycache__/
 channel/videolar/*/.ses/
 channel/videolar/*/.tmp*/
 node_modules/
+channel/araclar/motioncanvas/output/
+channel/araclar/remotion/public/
+channel/araclar/motioncanvas/src/img/
+channel/videolar/*/.tmp_araclar/
