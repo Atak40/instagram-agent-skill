@@ -5,34 +5,34 @@
  "timeline": [
   [
    1.5,
-   6.41
+   6.14
   ],
   [
-   6.41,
-   11.455
+   6.14,
+   10.301
   ],
   [
-   11.455,
-   15.435
+   10.301,
+   14.097
   ],
   [
-   15.435,
-   20.783
+   14.097,
+   19.586
   ],
   [
-   20.783,
+   19.586,
    25.0
   ]
  ],
  "lines": [
-  "Gece yatakta telefonda gezinirken birden kendini kötü hissettin, değil mi?",
-  "Onun tatili, onun düğünü, onun yeni işi... Sen de pijamalarınla oradasın.",
-  "Belki de onların vitrinini kendi kulisimizle kıyaslıyoruz.",
+  "Ezop anlatır: Ağzında bir kemikle köprüden geçen bir köpek, suya baktı.",
+  "Sudaki köpeğin kemiği, kendisininkinden çok daha büyük görünüyordu.",
+  "Onu da kapmak için ağzını açtı… ve kendi kemiği suya düştü.",
   [
    "Lao Tzu şöyle yazdı: “Başkalarını tanıyan akıllıdır;",
    "kendini tanıyan bilgedir.”"
   ],
-  "Belki bugün tek kıyas, dünkü halimizle olabilir."
+  "Ekrandaki hayatlar da o yansıma gibi. Bazen onlara bakarken, elimizdekini düşürüyoruz."
  ],
  "quote": {
   "name": "Lao Tzu",
@@ -46,5 +46,5 @@
   "tts_tr": "Lao Tzu şöyle yazdı: Başkalarını tanıyan akıllıdır. Kendini tanıyan bilgedir."
  },
  "topic": "KIYASLAMA",
- "hook": "Instagram'a bakınca neden kötü hissediyorsun?"
+ "hook": "Elindekini neden göremiyoruz?"
 }

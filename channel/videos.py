@@ -605,3 +605,62 @@ for _v in VIDEOS:
         for _l, _t in _tx.items():
             _v["lines"][_l][_i] = _t
     _v.update(_SOFT_META.get(_v["slug"], {}))
+
+# --- v4: önce hikâye, en sonda ders (Nasreddin Hoca tarzı). Hikâye: Ezop, "Köpek ve Yansıması" (Perry 133).
+_STORY = {
+    "05-kiyaslama": {
+        "lines": {
+            "tr": ["Ezop anlatır: Ağzında bir kemikle köprüden geçen bir köpek, suya baktı.",
+                   "Sudaki köpeğin kemiği, kendisininkinden çok daha büyük görünüyordu.",
+                   "Onu da kapmak için ağzını açtı… ve kendi kemiği suya düştü.",
+                   None,
+                   "Ekrandaki hayatlar da o yansıma gibi. Bazen onlara bakarken, elimizdekini düşürüyoruz."],
+            "en": ["Aesop tells of a dog crossing a bridge with a bone, looking down at the water.",
+                   "The dog in the water seemed to have a much bigger bone.",
+                   "He opened his mouth to grab that one too... and his own bone fell into the river.",
+                   None,
+                   "The lives on our screens are like that reflection. Sometimes, staring at them, we drop what we already have."],
+            "de": ["Äsop erzählt von einem Hund, der mit einem Knochen über eine Brücke ging und ins Wasser sah.",
+                   "Der Hund im Wasser schien einen viel größeren Knochen zu haben.",
+                   "Er öffnete das Maul, um auch den zu schnappen ... und sein eigener Knochen fiel in den Fluss.",
+                   None,
+                   "Die Leben auf unseren Bildschirmen sind wie dieses Spiegelbild. Manchmal verlieren wir dabei, was wir schon haben."],
+            "es": ["Esopo cuenta de un perro que cruzaba un puente con un hueso y miró al agua.",
+                   "El perro del agua parecía tener un hueso mucho más grande.",
+                   "Abrió la boca para quitárselo... y su propio hueso cayó al río.",
+                   None,
+                   "Las vidas de nuestras pantallas son como ese reflejo. A veces, mirándolas, soltamos lo que ya tenemos."],
+            "pt": ["Esopo conta de um cão que atravessava uma ponte com um osso e olhou para a água.",
+                   "O cão na água parecia ter um osso muito maior.",
+                   "Abriu a boca para pegar aquele também... e o seu próprio osso caiu no rio.",
+                   None,
+                   "As vidas nas nossas telas são como aquele reflexo. Às vezes, olhando para elas, deixamos cair o que já temos."],
+            "fr": ["Ésope raconte l'histoire d'un chien qui traversait un pont avec un os et regarda l'eau.",
+                   "Le chien dans l'eau semblait avoir un os bien plus gros.",
+                   "Il ouvrit la gueule pour le prendre aussi... et son propre os tomba dans la rivière.",
+                   None,
+                   "Les vies sur nos écrans sont comme ce reflet. Parfois, à force de les regarder, on lâche ce qu'on a déjà."],
+        },
+        "hook_tr": "Elindekini neden göremiyoruz?",
+        "hook_en": "Why can't we see what we already have?",
+        "cover_tr": "Elindekini neden göremiyoruz?",
+        "cover_en": "Why can't we see what we already have?",
+        "scenes": ["a dog crossing a wooden bridge with a bone in its mouth",
+                   "the dog looking at its reflection in the river",
+                   "the bone falls into the water, splash",
+                   "portrait of Lao Tzu with the quote",
+                   "a young woman in bed at night, scrolling her phone"],
+        "yt_title": "The dog who dropped his bone #shorts",
+        "yt_desc": "Aesop's fable of the dog and its reflection. The lives on our screens are like that reflection. Lao Tzu: knowing others is intelligence; knowing yourself is true wisdom.",
+        "ig_caption": "Ezop'un köpeği, sudaki daha büyük kemiğe uzanırken kendi kemiğini düşürdü. 🐕\nEkrandaki hayatlar da o yansıma gibi.\nBazen onlara bakarken, elimizdekini düşürüyoruz. 🤍",
+    },
+}
+for _v in VIDEOS:
+    _p = _STORY.get(_v["slug"])
+    if not _p:
+        continue
+    for _lang, _ls in _p["lines"].items():
+        for _i, _t in enumerate(_ls):
+            if _t is not None:
+                _v["lines"][_lang][_i] = _t
+    _v.update({k: x for k, x in _p.items() if k != "lines"})

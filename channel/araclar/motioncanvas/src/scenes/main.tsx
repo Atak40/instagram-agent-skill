@@ -32,12 +32,12 @@ export default makeScene2D(function* (view) {
     view.add(
       <Rect ref={card} width={860} height={1180} y={-230} x={1100} radius={48} clip lineWidth={10} stroke={'#1b1b1b'}
         shadowColor={'rgba(0,0,0,0.35)'} shadowBlur={40} shadowOffsetY={20} rotation={8}>
-        <Img src={imgs[i]!} width={860} height={1505} />
+        <Img src={imgs[i]!} width={860} height={1505} y={i === 1 ? -150 : 0} />
       </Rect>,
     );
     view.add(<Rect ref={bar} width={0} height={18} y={430} radius={9} fill={ACC[i]} />);
     view.add(<Line ref={ln} points={[[-420, 470], [420, 470]]} stroke={'#1b1b1b'} lineWidth={4} end={0} />);
-    view.add(<Txt ref={txt} text={''} y={640} width={900} textWrap textAlign={'center'} fontFamily={SANS} fontWeight={700}
+    view.add(<Txt ref={txt} text={''} y={505} offset={[0, -1]} width={900} textWrap textAlign={'center'} fontFamily={SANS} fontWeight={700}
       fontSize={62} lineHeight={84} fill={'#1b1b1b'} />);
     const line = plan.lines[i] as string;
     const typing = Math.max(1, len - 2.0);
