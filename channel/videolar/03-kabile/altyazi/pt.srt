@@ -1,23 +1,23 @@
 1
-00:00:01,600 --> 00:00:06,861
+00:00:01,600 --> 00:00:06,905
 Sua mensagem ficou no “visto”. Sem resposta. Você olhou o celular o dia todo, não foi?
 
 2
-00:00:07,061 --> 00:00:11,085
+00:00:07,105 --> 00:00:11,175
 Todo mundo foi convidado, menos você. Você descobriu pelas fotos.
 
 3
-00:00:11,285 --> 00:00:15,132
-Seu cérebro sente isso como uma dor real. Você não está exagerando.
+00:00:11,375 --> 00:00:15,650
+O cérebro sente isso como uma dor real. O que você sente é muito real.
 
 4
-00:00:15,332 --> 00:00:17,675
+00:00:15,850 --> 00:00:18,214
 Aristóteles escreveu: “O homem é, por natureza,
 
 5
-00:00:17,675 --> 00:00:20,017
+00:00:18,214 --> 00:00:20,579
 um animal social.”
 
 6
-00:00:20,217 --> 00:00:24,300
-Não há nada de errado com você. Dói porque você quer ser amado.
+00:00:20,779 --> 00:00:24,300
+Dói porque você quer ser amado. Isso é profundamente humano.

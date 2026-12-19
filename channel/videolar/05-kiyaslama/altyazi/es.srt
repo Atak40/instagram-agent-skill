@@ -1,23 +1,23 @@
 1
-00:00:01,600 --> 00:00:05,228
+00:00:01,600 --> 00:00:05,205
 Revisando el móvil en la cama de noche, y de pronto te sientes peor, ¿verdad?
 
 2
-00:00:05,428 --> 00:00:10,509
+00:00:05,405 --> 00:00:10,465
 Sus vacaciones, su boda, su nuevo trabajo... y tú, en pijama.
 
 3
-00:00:10,709 --> 00:00:14,108
-Pero comparas tu detrás de escena con su mejor escaparate.
+00:00:10,665 --> 00:00:13,695
+Quizás comparamos nuestro detrás de escena con su mejor escaparate.
 
 4
-00:00:14,308 --> 00:00:17,475
+00:00:13,895 --> 00:00:17,051
 Lao Tse escribió: «Conocer a otros es inteligencia;
 
 5
-00:00:17,475 --> 00:00:20,642
+00:00:17,051 --> 00:00:20,207
 conocerse a sí mismo es verdadera sabiduría.»
 
 6
-00:00:20,842 --> 00:00:24,300
-Deja el móvil. Hoy compite solo con quien eras ayer.
+00:00:20,407 --> 00:00:24,300
+Quizás hoy la única comparación sea con quienes fuimos ayer.

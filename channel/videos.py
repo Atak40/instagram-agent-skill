@@ -560,3 +560,48 @@ UPDATES = {'03-kabile': {'hook_tr': 'Mesajın “görüldü” mü kaldı?',
                                    'Portre: Joel Rouse / Ministry of Defence (OGL v3.0)'}}
 for _v in VIDEOS:
     _v.update(UPDATES.get(_v["slug"], {}))
+
+# --- v3: emir kipi ve yargı yerine yumuşak, kapsayıcı dil (satır 3 ve 5).
+_SOFT = {
+    "03-kabile": {2: {"en": "The brain feels this like real pain. What you feel is very real.",
+                      "tr": "Beyin bunu gerçek bir acı gibi yaşar. Hissettiğin şey çok gerçek.",
+                      "es": "El cerebro lo siente como un dolor real. Lo que sientes es muy real.",
+                      "pt": "O cérebro sente isso como uma dor real. O que você sente é muito real.",
+                      "de": "Das Gehirn fühlt das wie echten Schmerz. Was du fühlst, ist sehr echt.",
+                      "fr": "Le cerveau le ressent comme une vraie douleur. Ce que tu ressens est bien réel."},
+                  4: {"en": "It hurts because you want to be loved. That's deeply human.",
+                      "tr": "Acıtıyor, çünkü sevilmek istiyorsun. Bu çok insani.",
+                      "es": "Duele porque quieres que te quieran. Eso es profundamente humano.",
+                      "pt": "Dói porque você quer ser amado. Isso é profundamente humano.",
+                      "de": "Es tut weh, weil du geliebt werden willst. Das ist zutiefst menschlich.",
+                      "fr": "Ça fait mal parce que tu veux être aimé. C'est profondément humain."}},
+    "05-kiyaslama": {2: {"en": "Maybe we're comparing our backstage to their highlight reel.",
+                         "tr": "Belki de onların vitrinini kendi kulisimizle kıyaslıyoruz.",
+                         "es": "Quizás comparamos nuestro detrás de escena con su mejor escaparate.",
+                         "pt": "Talvez a gente compare os nossos bastidores com a vitrine deles.",
+                         "de": "Vielleicht vergleichen wir unsere Kulissen mit ihrem Schaufenster.",
+                         "fr": "Peut-être comparons-nous nos coulisses à leur vitrine."},
+                     4: {"en": "Maybe today, the only comparison is with who we were yesterday.",
+                         "tr": "Belki bugün tek kıyas, dünkü halimizle olabilir.",
+                         "es": "Quizás hoy la única comparación sea con quienes fuimos ayer.",
+                         "pt": "Talvez hoje a única comparação seja com quem fomos ontem.",
+                         "de": "Vielleicht ist der einzige Vergleich heute der mit unserem Gestern.",
+                         "fr": "Peut-être qu'aujourd'hui, la seule comparaison, c'est avec qui nous étions hier."}},
+}
+_SOFT_META = {
+    "03-kabile": {"ig_caption": "Mesajın “görüldü” kaldı ve bütün gün telefona baktın. 📱\n"
+                                "Beyin bunu gerçek bir acı gibi yaşar. Hissettiğin şey çok gerçek.\n"
+                                "Acıtıyor, çünkü sevilmek istiyorsun. 🤍",
+                  "yt_desc": "Left on seen. Not invited. The brain feels rejection like real pain. Aristotle knew it: "
+                             "man is by nature a social animal. It hurts because you want to be loved."},
+    "05-kiyaslama": {"ig_caption": "Gece telefonda gezinirken birden kendini kötü hissettin mi? 📱\n"
+                                   "Belki de onların vitrinini kendi kulisimizle kıyaslıyoruz.\n"
+                                   "Belki bugün tek kıyas, dünkü halimizle olabilir. 🤍",
+                     "yt_desc": "Maybe we're comparing our backstage to their highlight reel. Lao Tzu: knowing others "
+                                "is intelligence; knowing yourself is true wisdom."},
+}
+for _v in VIDEOS:
+    for _i, _tx in _SOFT.get(_v["slug"], {}).items():
+        for _l, _t in _tx.items():
+            _v["lines"][_l][_i] = _t
+    _v.update(_SOFT_META.get(_v["slug"], {}))

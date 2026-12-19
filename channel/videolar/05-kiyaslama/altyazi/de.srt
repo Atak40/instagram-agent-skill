@@ -1,23 +1,23 @@
 1
-00:00:01,600 --> 00:00:05,228
+00:00:01,600 --> 00:00:05,205
 Nachts im Bett scrollen, und plötzlich fühlst du dich schlechter, oder?
 
 2
-00:00:05,428 --> 00:00:10,509
+00:00:05,405 --> 00:00:10,465
 Ihr Urlaub, ihre Hochzeit, ihr neuer Job... und du im Schlafanzug.
 
 3
-00:00:10,709 --> 00:00:14,108
-Aber du vergleichst deine Kulissen mit ihrem Schaufenster.
+00:00:10,665 --> 00:00:13,695
+Vielleicht vergleichen wir unsere Kulissen mit ihrem Schaufenster.
 
 4
-00:00:14,308 --> 00:00:17,475
+00:00:13,895 --> 00:00:17,051
 Laozi schrieb: „Wer andere kennt, ist klug;
 
 5
-00:00:17,475 --> 00:00:20,642
+00:00:17,051 --> 00:00:20,207
 wer sich selbst kennt, ist weise.“
 
 6
-00:00:20,842 --> 00:00:24,300
-Leg das Handy weg. Heute läufst du nur gegen dein Gestern.
+00:00:20,407 --> 00:00:24,300
+Vielleicht ist der einzige Vergleich heute der mit unserem Gestern.

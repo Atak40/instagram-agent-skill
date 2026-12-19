@@ -1,23 +1,23 @@
 1
-00:00:01,600 --> 00:00:05,228
+00:00:01,600 --> 00:00:05,205
 Tu scrolles au lit la nuit, et soudain tu te sens moins bien, non ?
 
 2
-00:00:05,428 --> 00:00:10,509
+00:00:05,405 --> 00:00:10,465
 Leurs vacances, leur mariage, leur nouveau job... et toi, en pyjama.
 
 3
-00:00:10,709 --> 00:00:14,108
-Mais tu compares tes coulisses à leur vitrine.
+00:00:10,665 --> 00:00:13,695
+Peut-être comparons-nous nos coulisses à leur vitrine.
 
 4
-00:00:14,308 --> 00:00:17,475
+00:00:13,895 --> 00:00:17,051
 Lao Tseu a écrit : « Connaître les autres, c'est l'intelligence ;
 
 5
-00:00:17,475 --> 00:00:20,642
+00:00:17,051 --> 00:00:20,207
 se connaître soi-même, c'est la vraie sagesse. »
 
 6
-00:00:20,842 --> 00:00:24,300
-Pose ton téléphone. Aujourd'hui, ne fais la course qu'avec toi d'hier.
+00:00:20,407 --> 00:00:24,300
+Peut-être qu'aujourd'hui, la seule comparaison, c'est avec qui nous étions hier.

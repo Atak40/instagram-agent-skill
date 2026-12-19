@@ -1,23 +1,23 @@
 1
-00:00:01,600 --> 00:00:06,861
+00:00:01,600 --> 00:00:06,905
 Deine Nachricht wurde „gesehen“. Keine Antwort. Du hast den ganzen Tag aufs Handy geschaut, oder?
 
 2
-00:00:07,061 --> 00:00:11,085
+00:00:07,105 --> 00:00:11,175
 Alle wurden eingeladen, nur du nicht. Du hast es auf den Fotos gesehen.
 
 3
-00:00:11,285 --> 00:00:15,132
-Dein Gehirn fühlt das wie echten Schmerz. Du übertreibst nicht.
+00:00:11,375 --> 00:00:15,650
+Das Gehirn fühlt das wie echten Schmerz. Was du fühlst, ist sehr echt.
 
 4
-00:00:15,332 --> 00:00:17,675
+00:00:15,850 --> 00:00:18,214
 Aristoteles schrieb: „Der Mensch ist von Natur aus
 
 5
-00:00:17,675 --> 00:00:20,017
+00:00:18,214 --> 00:00:20,579
 ein soziales Wesen.“
 
 6
-00:00:20,217 --> 00:00:24,300
-Mit dir ist alles in Ordnung. Es tut weh, weil du geliebt werden willst.
+00:00:20,779 --> 00:00:24,300
+Es tut weh, weil du geliebt werden willst. Das ist zutiefst menschlich.

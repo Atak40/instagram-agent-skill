@@ -1,23 +1,23 @@
 1
-00:00:01,600 --> 00:00:06,861
+00:00:01,600 --> 00:00:06,905
 Mesajın “görüldü” kaldı. Bütün gün telefona baktın, değil mi?
 
 2
-00:00:07,061 --> 00:00:11,085
+00:00:07,105 --> 00:00:11,175
 Herkes çağrılmış, sen değil. Fotoğraflardan öğrendin.
 
 3
-00:00:11,285 --> 00:00:15,132
-Beynin bunu gerçek bir acı gibi yaşar. Abartmıyorsun.
+00:00:11,375 --> 00:00:15,650
+Beyin bunu gerçek bir acı gibi yaşar. Hissettiğin şey çok gerçek.
 
 4
-00:00:15,332 --> 00:00:17,675
+00:00:15,850 --> 00:00:18,214
 Aristoteles şöyle yazdı: “İnsan doğası gereği
 
 5
-00:00:17,675 --> 00:00:20,017
+00:00:18,214 --> 00:00:20,579
 toplumsal bir varlıktır.”
 
 6
-00:00:20,217 --> 00:00:24,300
-Sende bir sorun yok. Acıtıyor, çünkü sevilmek istiyorsun.
+00:00:20,779 --> 00:00:24,300
+Acıtıyor, çünkü sevilmek istiyorsun. Bu çok insani.
