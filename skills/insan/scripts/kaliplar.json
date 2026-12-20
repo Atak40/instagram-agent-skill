@@ -1,0 +1,1051 @@
+{
+ "surum": "1.0",
+ "kaynak": "Wikipedia:Signs of AI writing (20 Aralık 2026) + Türkçe karşılıklar",
+ "not": "Tarayıcı bu desenleri büyük/küçük harf duyarsız arar. Sevdiğin bir kelimeyi çıkarmak için ilgili satırı sil.",
+ "kaliplar": [
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\b(önemli|kilit|kritik|hayati|merkezi) bir rol\\w*",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\bdönüm noktası\\w*",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\b(kalıcı|silinmez|derin) bir iz\\w*",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\bdaha geniş bir \\w+",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\bzemin hazırla\\w*",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\b(bir|en büyük) (kanıtı|göstergesi)\\b",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\byeni bir dönemin\\b",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\bkritik (bir )?öneme? sahip\\w*",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\bköklü bir geçmiş\\w*",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\btartışmaları şekillendir\\w*",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\b(plays?|played) an? (pivotal|crucial|vital|key|significant) role\\b",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\b(stands|serves) as an?\\b",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\b(is|was|stands as) a testament\\b",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\b(a )?testament to\\b",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\bmark(s|ed|ing) a (pivotal|significant|key)\\b",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\bset(s|ting)? the stage\\b",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\bindelible mark\\b",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\bdeeply rooted\\b",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\bevolving landscape\\b",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\bkey turning point\\b",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\breflects? (the )?broader\\b",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\bfocal point\\b",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "onem",
+   "seviye": "guclu",
+   "desen": "\\bshaped (the )?(discussions?|debates?|conversations?)\\b",
+   "not": "Şişirilmiş önem. Olguyu söyle, önemi okura bırak."
+  },
+  {
+   "kategori": "sig-analiz",
+   "seviye": "guclu",
+   "desen": "\\b\\w+(?:ı|i|u|ü|yı|yi|yu|yü|nı|ni|nu|nü) (vurgulayarak|yansıtarak|sembolize ederek|pekiştirerek)\\b",
+   "not": "Cümle sonuna eklenmiş yorum kuyruğu. Çoğu zaman silinebilir."
+  },
+  {
+   "kategori": "sig-analiz",
+   "seviye": "guclu",
+   "desen": "\\b(katkı sağlayarak|katkıda bulunarak|güçlendirerek|altını çizerek)\\b",
+   "not": "Cümle sonuna eklenmiş yorum kuyruğu. Çoğu zaman silinebilir."
+  },
+  {
+   "kategori": "sig-analiz",
+   "seviye": "guclu",
+   "desen": "\\bdeğerli içgörüler\\w*",
+   "not": "Cümle sonuna eklenmiş yorum kuyruğu. Çoğu zaman silinebilir."
+  },
+  {
+   "kategori": "sig-analiz",
+   "seviye": "guclu",
+   "desen": ",\\s*(highlighting|underscoring|emphasizing|reflecting|symbolizing|showcasing|contributing to|fostering|ensuring)\\b",
+   "not": "Cümle sonuna eklenmiş yorum kuyruğu. Çoğu zaman silinebilir."
+  },
+  {
+   "kategori": "sig-analiz",
+   "seviye": "guclu",
+   "desen": "\\bvaluable insights\\b",
+   "not": "Cümle sonuna eklenmiş yorum kuyruğu. Çoğu zaman silinebilir."
+  },
+  {
+   "kategori": "sig-analiz",
+   "seviye": "guclu",
+   "desen": "\\b(aligns?|resonates?) with\\b",
+   "not": "Cümle sonuna eklenmiş yorum kuyruğu. Çoğu zaman silinebilir."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bderinlemesine\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bzengin bir doku\\w*",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\beşsiz\\w*",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bbüyüleyici\\w*",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bgöz alıcı\\w*",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bdünyasına dal\\w*",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\byolculuğ?a çık\\w*",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bkapı arala\\w*",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\baltını çiz\\w*",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bön plana çıkar\\w*",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bgözler önüne ser\\w*",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bvazgeçilmez\\w*",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bsinerji\\w*",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bbütüncül\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bçok boyutlu\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\btitizlikle\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bözenle seçilmiş\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bdönüştürücü\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bkatma değer\\w*",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bgünümüzün hızla\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bhızla değişen dünya\\w*",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bdijital çağ\\w*",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bserüven\\w*",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bilham verici\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bdelv(e|es|ed|ing)\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\btapestry\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\btestament\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bunderscor(e|es|ed|ing)\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bpivotal\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bcrucial\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bvibrant\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bintricate\\w*",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bintricacies\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bmeticulous\\w*",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bfoster(s|ed|ing)?\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bshowcas(e|es|ed|ing)\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "zayif",
+   "desen": "\\blandscape\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "zayif",
+   "desen": "\\brobust\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bseamless\\w*",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bleverag(e|es|ed|ing)\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bboasts?\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bbolstered\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bgarner\\w*",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\binterplay\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "zayif",
+   "desen": "\\benduring\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bdeep dive\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bmultifaceted\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "^\\s*Additionally\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "guclu",
+   "desen": "\\bin today's (fast-paced|digital|ever-changing)\\b",
+   "not": "Yapay zekâ kelimesi. Birden fazlası bir aradaysa güçlü işaret."
+  },
+  {
+   "kategori": "paralellik",
+   "seviye": "guclu",
+   "desen": "\\bsadece\\b[^.!?\\n]{1,60}\\bdeğil\\b",
+   "not": "Olumsuz paralellik ('X değil, Y'). Düz söyle."
+  },
+  {
+   "kategori": "paralellik",
+   "seviye": "guclu",
+   "desen": "\\byalnızca\\b[^.!?\\n]{1,60}\\bdeğil\\b",
+   "not": "Olumsuz paralellik ('X değil, Y'). Düz söyle."
+  },
+  {
+   "kategori": "paralellik",
+   "seviye": "guclu",
+   "desen": "\\bdeğil,\\s*(aynı zamanda|bir)\\b",
+   "not": "Olumsuz paralellik ('X değil, Y'). Düz söyle."
+  },
+  {
+   "kategori": "paralellik",
+   "seviye": "guclu",
+   "desen": "\\bmesele\\b[^.!?\\n]{1,40}\\bdeğil\\b",
+   "not": "Olumsuz paralellik ('X değil, Y'). Düz söyle."
+  },
+  {
+   "kategori": "paralellik",
+   "seviye": "guclu",
+   "desen": "\\bne\\b[^.!?\\n]{1,30},?\\s*ne\\b[^.!?\\n]{1,30},\\s*sadece\\b",
+   "not": "Olumsuz paralellik ('X değil, Y'). Düz söyle."
+  },
+  {
+   "kategori": "paralellik",
+   "seviye": "guclu",
+   "desen": "\\bnot (just|only|merely)\\b[^.!?\\n]{1,60}\\b(but|it's|it is)\\b",
+   "not": "Olumsuz paralellik ('X değil, Y'). Düz söyle."
+  },
+  {
+   "kategori": "paralellik",
+   "seviye": "zayif",
+   "desen": "\\b(it's|it is|this is|this isn't|it isn't) not\\b",
+   "not": "Olumsuz paralellik ('X değil, Y'). Düz söyle."
+  },
+  {
+   "kategori": "paralellik",
+   "seviye": "guclu",
+   "desen": "\\bisn't\\b[^.!?\\n]{1,40}[,;—-]\\s*it's\\b",
+   "not": "Olumsuz paralellik ('X değil, Y'). Düz söyle."
+  },
+  {
+   "kategori": "paralellik",
+   "seviye": "guclu",
+   "desen": "\\bno\\s+\\w+,\\s*no\\s+\\w+,\\s*just\\b",
+   "not": "Olumsuz paralellik ('X değil, Y'). Düz söyle."
+  },
+  {
+   "kategori": "paralellik",
+   "seviye": "zayif",
+   "desen": "\\brather than\\b",
+   "not": "Olumsuz paralellik ('X değil, Y'). Düz söyle."
+  },
+  {
+   "kategori": "paralellik",
+   "seviye": "guclu",
+   "desen": "\\b\\w+ olarak değil,?\\s*\\w+ olarak\\b",
+   "not": "Olumsuz paralellik ('X değil, Y'). Düz söyle."
+  },
+  {
+   "kategori": "paralellik",
+   "seviye": "guclu",
+   "desen": "\\byerine\\b[^.!?\\n]{1,40}\\bolarak ele alınmalı\\w*",
+   "not": "Olumsuz paralellik ('X değil, Y'). Düz söyle."
+  },
+  {
+   "kategori": "kopula",
+   "seviye": "zayif",
+   "desen": "\\bolarak hizmet (ver|et)\\w*",
+   "not": "'Olmak' fiilinden kaçış. Çoğu zaman '-dır' ya da 'var' yeter."
+  },
+  {
+   "kategori": "kopula",
+   "seviye": "zayif",
+   "desen": "\\bolarak konumlan\\w*",
+   "not": "'Olmak' fiilinden kaçış. Çoğu zaman '-dır' ya da 'var' yeter."
+  },
+  {
+   "kategori": "kopula",
+   "seviye": "zayif",
+   "desen": "\\bişlevi gör\\w*",
+   "not": "'Olmak' fiilinden kaçış. Çoğu zaman '-dır' ya da 'var' yeter."
+  },
+  {
+   "kategori": "kopula",
+   "seviye": "zayif",
+   "desen": "\\bev sahipliği yap\\w*",
+   "not": "'Olmak' fiilinden kaçış. Çoğu zaman '-dır' ya da 'var' yeter."
+  },
+  {
+   "kategori": "kopula",
+   "seviye": "zayif",
+   "desen": "\\b(serves|functions|operates) as\\b",
+   "not": "'Olmak' fiilinden kaçış. Çoğu zaman '-dır' ya da 'var' yeter."
+  },
+  {
+   "kategori": "kopula",
+   "seviye": "zayif",
+   "desen": "\\brefers to\\b",
+   "not": "'Olmak' fiilinden kaçış. Çoğu zaman '-dır' ya da 'var' yeter."
+  },
+  {
+   "kategori": "belirsiz-atif",
+   "seviye": "guclu",
+   "desen": "\\buzmanlara göre\\b",
+   "not": "Belirsiz otorite ya da bağlantı. Kim? Ne ilişki? Söyleyemiyorsan çıkar."
+  },
+  {
+   "kategori": "belirsiz-atif",
+   "seviye": "guclu",
+   "desen": "\\b(birçok|pek çok|bazı) (uzman|kaynak|çevre|gözlemci|eleştirmen)\\w*",
+   "not": "Belirsiz otorite ya da bağlantı. Kim? Ne ilişki? Söyleyemiyorsan çıkar."
+  },
+  {
+   "kategori": "belirsiz-atif",
+   "seviye": "guclu",
+   "desen": "\\bgözlemciler\\b",
+   "not": "Belirsiz otorite ya da bağlantı. Kim? Ne ilişki? Söyleyemiyorsan çıkar."
+  },
+  {
+   "kategori": "belirsiz-atif",
+   "seviye": "guclu",
+   "desen": "\\bsektör raporları\\w*",
+   "not": "Belirsiz otorite ya da bağlantı. Kim? Ne ilişki? Söyleyemiyorsan çıkar."
+  },
+  {
+   "kategori": "belirsiz-atif",
+   "seviye": "guclu",
+   "desen": "\\bile ilişkilendiril\\w*",
+   "not": "Belirsiz otorite ya da bağlantı. Kim? Ne ilişki? Söyleyemiyorsan çıkar."
+  },
+  {
+   "kategori": "belirsiz-atif",
+   "seviye": "guclu",
+   "desen": "\\bile özdeşleş\\w*",
+   "not": "Belirsiz otorite ya da bağlantı. Kim? Ne ilişki? Söyleyemiyorsan çıkar."
+  },
+  {
+   "kategori": "belirsiz-atif",
+   "seviye": "guclu",
+   "desen": "\\b(experts|observers|critics|analysts) (argue|say|note|have)\\b",
+   "not": "Belirsiz otorite ya da bağlantı. Kim? Ne ilişki? Söyleyemiyorsan çıkar."
+  },
+  {
+   "kategori": "belirsiz-atif",
+   "seviye": "guclu",
+   "desen": "\\bindustry reports\\b",
+   "not": "Belirsiz otorite ya da bağlantı. Kim? Ne ilişki? Söyleyemiyorsan çıkar."
+  },
+  {
+   "kategori": "belirsiz-atif",
+   "seviye": "guclu",
+   "desen": "\\b(is|was|were|are) (widely |closely )?associated with\\b",
+   "not": "Belirsiz otorite ya da bağlantı. Kim? Ne ilişki? Söyleyemiyorsan çıkar."
+  },
+  {
+   "kategori": "belirsiz-atif",
+   "seviye": "guclu",
+   "desen": "\\bin connection with\\b",
+   "not": "Belirsiz otorite ya da bağlantı. Kim? Ne ilişki? Söyleyemiyorsan çıkar."
+  },
+  {
+   "kategori": "belirsiz-atif",
+   "seviye": "guclu",
+   "desen": "\\b(aktif|güçlü) (bir )?(sosyal medya|dijital) (varlı|varlığı)\\w*",
+   "not": "Belirsiz otorite ya da bağlantı. Kim? Ne ilişki? Söyleyemiyorsan çıkar."
+  },
+  {
+   "kategori": "belirsiz-atif",
+   "seviye": "guclu",
+   "desen": "\\b(active|strong) (social media|digital|online) presence\\b",
+   "not": "Belirsiz otorite ya da bağlantı. Kim? Ne ilişki? Söyleyemiyorsan çıkar."
+  },
+  {
+   "kategori": "belirsiz-atif",
+   "seviye": "guclu",
+   "desen": "\\b(ulusal|yerel|bölgesel) medya kuruluşları\\w*",
+   "not": "Belirsiz otorite ya da bağlantı. Kim? Ne ilişki? Söyleyemiyorsan çıkar."
+  },
+  {
+   "kategori": "belirsiz-atif",
+   "seviye": "guclu",
+   "desen": "\\bindependent coverage\\b",
+   "not": "Belirsiz otorite ya da bağlantı. Kim? Ne ilişki? Söyleyemiyorsan çıkar."
+  },
+  {
+   "kategori": "belirsiz-atif",
+   "seviye": "guclu",
+   "desen": "\\btrade publications\\b",
+   "not": "Belirsiz otorite ya da bağlantı. Kim? Ne ilişki? Söyleyemiyorsan çıkar."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "zayif",
+   "desen": "\\bsonuç olarak\\b",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "^\\s*özetle\\b",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "zayif",
+   "desen": "\\bkısacası\\b",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\bunutmamak gerekir\\w*",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\bbelirtmek (gerekir|önemlidir)\\w*",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\bşunu belirtmek\\b",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\b(tüm )?bu zorluklara rağmen\\b",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\bgelecek parlak\\b",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\bgelecek vizyonu\\w*",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\bin (summary|conclusion)\\b",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\bit is important to note\\b",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\bdespite these challenges\\b",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\bfuture outlook\\b",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\b(ayrıntılı|detaylı) bilgi sınırlı\\w*",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\b(yeterince|geniş çapta) belgelenmemiş\\w*",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\bmevcut bilgilere göre\\b",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\bdüşük (bir )?profil\\w*",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\bkarıştırılmamalıdır\\b",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\btek başına (göstermez|kanıtlamaz)\\b",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\bbased on available information\\b",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\bnot widely (documented|available|disclosed)\\b",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\bshould be treated as\\b",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\bdoes not (by itself )?establish\\b",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\bas of my last (knowledge|training) update\\b",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\bas an ai( language model)?\\b",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\bbir yapay zekâ olarak\\b",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "kapanis",
+   "seviye": "guclu",
+   "desen": "\\bbir yapay zeka olarak\\b",
+   "not": "Kalıp kapanış ya da didaktik uyarı. Yeni bir şey söylemiyorsa sil."
+  },
+  {
+   "kategori": "sohbet",
+   "seviye": "guclu",
+   "desen": "\\belbette!",
+   "not": "Sohbet kalıntısı. Teslim edilen metne girmez."
+  },
+  {
+   "kategori": "sohbet",
+   "seviye": "guclu",
+   "desen": "\\btabii ki!",
+   "not": "Sohbet kalıntısı. Teslim edilen metne girmez."
+  },
+  {
+   "kategori": "sohbet",
+   "seviye": "guclu",
+   "desen": "\\bharika (bir )?soru\\w*",
+   "not": "Sohbet kalıntısı. Teslim edilen metne girmez."
+  },
+  {
+   "kategori": "sohbet",
+   "seviye": "guclu",
+   "desen": "\\bkesinlikle haklısın\\w*",
+   "not": "Sohbet kalıntısı. Teslim edilen metne girmez."
+  },
+  {
+   "kategori": "sohbet",
+   "seviye": "guclu",
+   "desen": "\\bumarım (bu )?(yardımcı|işine|faydalı)\\w*",
+   "not": "Sohbet kalıntısı. Teslim edilen metne girmez."
+  },
+  {
+   "kategori": "sohbet",
+   "seviye": "guclu",
+   "desen": "\\bbaşka bir şey (ister|var|lazım)\\w*",
+   "not": "Sohbet kalıntısı. Teslim edilen metne girmez."
+  },
+  {
+   "kategori": "sohbet",
+   "seviye": "guclu",
+   "desen": "\\bişte (sana|size|senin|sizin)\\b",
+   "not": "Sohbet kalıntısı. Teslim edilen metne girmez."
+  },
+  {
+   "kategori": "sohbet",
+   "seviye": "zayif",
+   "desen": "\\bdilersen(iz)?\\b",
+   "not": "Sohbet kalıntısı. Teslim edilen metne girmez."
+  },
+  {
+   "kategori": "sohbet",
+   "seviye": "guclu",
+   "desen": "\\bi hope this helps\\b",
+   "not": "Sohbet kalıntısı. Teslim edilen metne girmez."
+  },
+  {
+   "kategori": "sohbet",
+   "seviye": "guclu",
+   "desen": "^\\s*(certainly|of course|absolutely)!",
+   "not": "Sohbet kalıntısı. Teslim edilen metne girmez."
+  },
+  {
+   "kategori": "sohbet",
+   "seviye": "guclu",
+   "desen": "\\byou're absolutely right\\b",
+   "not": "Sohbet kalıntısı. Teslim edilen metne girmez."
+  },
+  {
+   "kategori": "sohbet",
+   "seviye": "zayif",
+   "desen": "\\bwould you like\\b",
+   "not": "Sohbet kalıntısı. Teslim edilen metne girmez."
+  },
+  {
+   "kategori": "sohbet",
+   "seviye": "guclu",
+   "desen": "\\bis there anything else\\b",
+   "not": "Sohbet kalıntısı. Teslim edilen metne girmez."
+  },
+  {
+   "kategori": "sohbet",
+   "seviye": "zayif",
+   "desen": "\\blet me know\\b",
+   "not": "Sohbet kalıntısı. Teslim edilen metne girmez."
+  },
+  {
+   "kategori": "sohbet",
+   "seviye": "guclu",
+   "desen": "^\\s*here('s| is) (a|an|the|your)\\b",
+   "not": "Sohbet kalıntısı. Teslim edilen metne girmez."
+  },
+  {
+   "kategori": "bicim",
+   "seviye": "guclu",
+   "desen": "—",
+   "not": "Biçim izi."
+  },
+  {
+   "kategori": "bicim",
+   "seviye": "guclu",
+   "desen": "[“”‘’]",
+   "not": "Biçim izi."
+  },
+  {
+   "kategori": "bicim",
+   "seviye": "guclu",
+   "desen": "\\*\\*[^*]+\\*\\*",
+   "not": "Biçim izi."
+  },
+  {
+   "kategori": "bicim",
+   "seviye": "guclu",
+   "desen": "^\\s*#{1,6}\\s",
+   "not": "Biçim izi."
+  },
+  {
+   "kategori": "bicim",
+   "seviye": "guclu",
+   "desen": "^\\s*-{3,}\\s*$",
+   "not": "Biçim izi."
+  },
+  {
+   "kategori": "bicim",
+   "seviye": "guclu",
+   "desen": "\\[[^\\]]+\\]\\(https?://",
+   "not": "Biçim izi."
+  },
+  {
+   "kategori": "bicim",
+   "seviye": "guclu",
+   "desen": "```",
+   "not": "Biçim izi."
+  },
+  {
+   "kategori": "bicim",
+   "seviye": "guclu",
+   "desen": "^\\s*[\\U0001F300-\\U0001FAFF\\u2600-\\u27BF]",
+   "not": "Biçim izi."
+  },
+  {
+   "kategori": "bicim",
+   "seviye": "guclu",
+   "desen": "[​‌‍⁠﻿­]",
+   "not": "Biçim izi."
+  },
+  {
+   "kategori": "sablon",
+   "seviye": "guclu",
+   "desen": "\\[(İsim|Ad|Adınız|Şirket|Şirket Adı|Tarih|Your Name|Name|Company|Date|Link|URL)[^\\]]*\\]",
+   "not": "Doldurulmamış şablon ya da sohbet arayüzü artığı."
+  },
+  {
+   "kategori": "sablon",
+   "seviye": "guclu",
+   "desen": "\\bINSERT_\\w+",
+   "not": "Doldurulmamış şablon ya da sohbet arayüzü artığı."
+  },
+  {
+   "kategori": "sablon",
+   "seviye": "guclu",
+   "desen": "\\b20\\d\\d-(xx|XX)-(xx|XX)\\b",
+   "not": "Doldurulmamış şablon ya da sohbet arayüzü artığı."
+  },
+  {
+   "kategori": "sablon",
+   "seviye": "guclu",
+   "desen": "utm_source=(chatgpt\\.com|openai|copilot\\.com)",
+   "not": "Doldurulmamış şablon ya da sohbet arayüzü artığı."
+  },
+  {
+   "kategori": "sablon",
+   "seviye": "guclu",
+   "desen": "referrer=grok\\.com",
+   "not": "Doldurulmamış şablon ya da sohbet arayüzü artığı."
+  },
+  {
+   "kategori": "sablon",
+   "seviye": "guclu",
+   "desen": "oaicite",
+   "not": "Doldurulmamış şablon ya da sohbet arayüzü artığı."
+  },
+  {
+   "kategori": "sablon",
+   "seviye": "guclu",
+   "desen": "contentReference",
+   "not": "Doldurulmamış şablon ya da sohbet arayüzü artığı."
+  },
+  {
+   "kategori": "sablon",
+   "seviye": "guclu",
+   "desen": "\\bturn\\d+search\\d+\\b",
+   "not": "Doldurulmamış şablon ya da sohbet arayüzü artığı."
+  },
+  {
+   "kategori": "sablon",
+   "seviye": "guclu",
+   "desen": "↩",
+   "not": "Doldurulmamış şablon ya da sohbet arayüzü artığı."
+  },
+  {
+   "kategori": "sablon",
+   "seviye": "guclu",
+   "desen": "example\\.com/\\w+",
+   "not": "Doldurulmamış şablon ya da sohbet arayüzü artığı."
+  },
+  {
+   "kategori": "ucleme",
+   "seviye": "zayif",
+   "desen": "\\b\\w+, \\w+ (ve|and) \\w+\\b",
+   "not": "Üçlü sıralama olabilir. Gerçekten üç şey var mı, yoksa ritim için mi?"
+  },
+  {
+   "kategori": "kelime",
+   "seviye": "zayif",
+   "desen": "\\byolculu(k|ğ)\\w*",
+   "not": "Mecaz 'yolculuk' mu? Öyleyse çıkar."
+  }
+ ]
+}

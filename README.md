@@ -31,7 +31,7 @@ Or do it yourself, in Claude Code:
 
 ```bash
 git clone https://github.com/Jakeschincariol/instagram-agent-skill.git
-cp -r instagram-agent-skill/skills/ig-* ~/.claude/skills/
+cp -r instagram-agent-skill/skills/ig-* instagram-agent-skill/skills/insan ~/.claude/skills/
 ```
 
 Or as a plugin:
@@ -69,6 +69,19 @@ out loud.
 | `/ig-dm` | The keyword delivery, the first message, the collab pitch, and the two follow-ups. Two. |
 | `/ig-repurpose` | One video, podcast or newsletter into a week of reels and carousels that each stand alone. |
 | `/ig-audit` | Post-mortem on what you already posted. Ranks by outlier multiple and sends per reach, not views. |
+
+### Plus one for everything else: `/insan`
+
+`/insan` ("human" in Turkish) is a general writing skill for emails, product
+descriptions, bios and posts, in Turkish or English. It works from the
+checklist Wikipedia's editors keep at
+[Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing):
+inflated significance, "-ing" analysis tails, "not just X, but Y", rule-of-three
+padding, the AI vocabulary by model era, chat leftovers, em dashes and
+template artifacts. Each item comes with Turkish equivalents. It reads the list
+before it writes, then runs `scripts/tara.py` on the draft. The scanner flags
+lines and never rewrites them. The full list is in
+[`references/isaretler.md`](skills/insan/references/isaretler.md).
 
 ## The five tools that actually run
 
