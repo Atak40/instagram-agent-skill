@@ -1,0 +1,50 @@
+{
+ "fps": 24,
+ "duration": 25.0,
+ "intro": 1.5,
+ "timeline": [
+  [
+   1.5,
+   7.312
+  ],
+  [
+   7.312,
+   9.767
+  ],
+  [
+   9.767,
+   14.618
+  ],
+  [
+   14.618,
+   19.86
+  ],
+  [
+   19.86,
+   25.0
+  ]
+ ],
+ "lines": [
+  "1995'te yalnız bir anne, yazdığı ilk kitabı yayınevlerine gönderdi.",
+  "On iki yayınevi geri çevirdi.",
+  "Sonunda küçük bir yayınevi kabul etti. Kitabın adı Harry Potter'dı.",
+  [
+   "Aristoteles şöyle yazdı: “İnsan doğası gereği",
+   "toplumsal bir varlıktır.”"
+  ],
+  "Belki bir \"hayır\", değerimizi değil, sadece o kapıyı anlatır."
+ ],
+ "quote": {
+  "name": "Aristotle",
+  "name_tr": "Aristoteles",
+  "years": "384 – 322 BC",
+  "years_tr": "MÖ 384 – 322",
+  "portrait": "aristoteles.jpg",
+  "en": "Man is by nature a social animal.",
+  "tr": "İnsan doğası gereği toplumsal bir varlıktır.",
+  "tts": "Aristotle wrote: Man is by nature a social animal.",
+  "tts_tr": "Aristoteles şöyle yazdı: İnsan doğası gereği toplumsal bir varlıktır."
+ },
+ "topic": "REDDEDİLMEK",
+ "hook": "Bir \"hayır\" bizi ne kadar anlatır?"
+}

@@ -1,0 +1,49 @@
+{
+ "fps": 24,
+ "duration": 25.0,
+ "intro": 1.5,
+ "timeline": [
+  [
+   1.5,
+   5.873
+  ],
+  [
+   5.873,
+   9.455
+  ],
+  [
+   9.455,
+   13.418
+  ],
+  [
+   13.418,
+   20.216
+  ],
+  [
+   20.216,
+   25.0
+  ]
+ ],
+ "lines": [
+  "Grimm Kardeşler anlatır: Yaşlı bir dedenin elleri titrer, çorbası dökülürdü.",
+  "Oğlu onu sofradan kaldırıp köşede tahta bir kâseden yedirdi.",
+  "Bir gün torun tahta oyuyordu: \"Siz yaşlanınca size kâse yapıyorum.\"",
+  [
+   "Tolstoy şöyle yazdı: “Bütün mutlu aileler birbirine benzer;",
+   "her mutsuz ailenin mutsuzluğu kendine özgüdür.”"
+  ],
+  "O akşam dede sofraya döndü. Çocuklar söylediğimizi değil, yaptığımızı öğreniyor."
+ ],
+ "quote": {
+  "name": "Leo Tolstoy",
+  "name_tr": "Lev Tolstoy",
+  "years": "1828 – 1910",
+  "portrait": "tolstoy.jpg",
+  "en": "All happy families are alike; each unhappy family is unhappy in its own way.",
+  "tr": "Bütün mutlu aileler birbirine benzer; her mutsuz ailenin mutsuzluğu kendine özgüdür.",
+  "tts": "Tolstoy wrote: All happy families are alike. Each unhappy family is unhappy in its own way.",
+  "tts_tr": "Tolstoy şöyle yazdı: Bütün mutlu aileler birbirine benzer. Her mutsuz ailenin mutsuzluğu kendine özgüdür."
+ },
+ "topic": "BABA",
+ "hook": "Çocuklar bizden ne öğrenir?"
+}

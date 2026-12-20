@@ -664,3 +664,131 @@ for _v in VIDEOS:
             if _t is not None:
                 _v["lines"][_lang][_i] = _t
     _v.update({k: x for k, x in _p.items() if k != "lines"})
+
+# --- v3 hikâyeler: önce gerçek/kaynaklı hikâye, sonda ders (SENARYOLAR-V3.md).
+_SEX = {"en": ["Saint-Exupéry wrote: “One sees clearly only with the heart;", "what is essential is invisible to the eye.”"],
+        "tr": ["Saint-Exupéry şöyle yazdı: “İnsan ancak yüreğiyle doğruyu görür;", "asıl olan gözle görülmez.”"],
+        "de": ["Saint-Exupéry schrieb: „Man sieht nur mit dem Herzen gut;", "das Wesentliche ist für die Augen unsichtbar.“"],
+        "es": ["Saint-Exupéry escribió: «Solo se ve bien con el corazón;", "lo esencial es invisible a los ojos.»"],
+        "pt": ["Saint-Exupéry escreveu: “Só se vê bem com o coração;", "o essencial é invisível aos olhos.”"],
+        "fr": ["Saint-Exupéry a écrit : « On ne voit bien qu'avec le cœur ;", "l'essentiel est invisible pour les yeux. »"]}
+_HEM = {"en": ["Hemingway wrote: “The world breaks everyone,", "and afterward many are strong at the broken places.”"],
+        "tr": ["Hemingway şöyle yazdı: “Dünya herkesi kırar;", "sonra çoğu, kırıldığı yerden güçlenir.”"],
+        "de": ["Hemingway schrieb: „Die Welt zerbricht jeden,", "und danach sind viele an den gebrochenen Stellen stark.“"],
+        "es": ["Hemingway escribió: «El mundo nos rompe a todos,", "y después muchos son fuertes en los lugares rotos.»"],
+        "pt": ["Hemingway escreveu: “O mundo quebra a todos,", "e depois muitos ficam fortes nos lugares quebrados.”"],
+        "fr": ["Hemingway a écrit : « Le monde brise chacun,", "et ensuite beaucoup sont forts aux endroits brisés. »"]}
+
+
+def _L(**k):
+    return k
+
+
+_STORY3 = {
+ "01-ozlem": dict(
+  lines=_L(
+   tr=["Orpheus, ölen sevgilisi Eurydice'yi geri almak için yeraltına indi.", "Tek bir şart vardı: Çıkışa kadar arkasına bakmayacaktı.", "Son adımda dayanamadı, döndü… ve onu sonsuza dek kaybetti.", None, "Belki biz de geçmişe bakarken, önümüzdeki hayatı kaçırıyoruz."],
+   en=["Orpheus went down to the underworld to bring back his lost love, Eurydice.", "There was one condition: he must not look back until they were out.", "At the very last step, he turned around... and lost her forever.", None, "Maybe we, too, miss the life ahead of us while looking back."],
+   de=["Orpheus stieg in die Unterwelt hinab, um seine verstorbene Liebe Eurydike zurückzuholen.", "Es gab nur eine Bedingung: Bis zum Ausgang durfte er nicht zurückblicken.", "Beim letzten Schritt drehte er sich um ... und verlor sie für immer.", None, "Vielleicht verpassen auch wir das Leben vor uns, während wir zurückblicken."],
+   es=["Orfeo bajó al inframundo para traer de vuelta a su amada Eurídice.", "Solo había una condición: no mirar atrás hasta la salida.", "En el último paso se giró... y la perdió para siempre.", None, "Quizás también nosotros, mirando atrás, nos perdemos la vida que tenemos delante."],
+   pt=["Orfeu desceu ao submundo para trazer de volta sua amada Eurídice.", "Havia uma única condição: não olhar para trás até a saída.", "No último passo, ele se virou... e a perdeu para sempre.", None, "Talvez nós também, olhando para trás, percamos a vida que está à nossa frente."],
+   fr=["Orphée descendit aux Enfers pour ramener son amour perdu, Eurydice.", "Une seule condition : ne pas se retourner avant la sortie.", "Au tout dernier pas, il se retourna... et la perdit pour toujours.", None, "Peut-être que nous aussi, à force de regarder en arrière, manquons la vie devant nous."]),
+  hook_tr="Geçmişe bakmamak neden bu kadar zor?", hook_en="Why is it so hard not to look back?",
+  yt_title="The man who looked back #shorts", yt_tags="#mythology #love #psychology #shorts",
+  yt_desc="Orpheus and Eurydice (Greek myth, Ovid's Metamorphoses). Kierkegaard: life can only be understood backwards; but it must be lived forwards.",
+  ig_caption="Orpheus son adımda arkasına baktı ve sevdiğini sonsuza dek kaybetti. 🎶\nBelki biz de geçmişe bakarken, önümüzdeki hayatı kaçırıyoruz. 🤍",
+  ig_tags="#özlem #aşk #mitoloji #orpheus #psikoloji #geçmiş #duygular #yapayzeka #reels #love"),
+ "02-babalar": dict(
+  lines=_L(
+   tr=["Grimm Kardeşler anlatır: Yaşlı bir dedenin elleri titrer, çorbası dökülürdü.", "Oğlu onu sofradan kaldırıp köşede tahta bir kâseden yedirdi.", "Bir gün torun tahta oyuyordu: \"Siz yaşlanınca size kâse yapıyorum.\"", None, "O akşam dede sofraya döndü. Çocuklar söylediğimizi değil, yaptığımızı öğreniyor."],
+   en=["The Brothers Grimm tell of an old grandfather whose hands shook so much he spilled his soup.", "His son sent him away from the table, to eat from a wooden bowl in the corner.", "One day the grandson was carving wood: \"A bowl for you, for when you're old.\"", None, "That evening, Grandpa came back to the table. Children learn what we do, not what we say."],
+   de=["Die Brüder Grimm erzählen von einem Großvater, dessen Hände so zitterten, dass er die Suppe verschüttete.", "Sein Sohn setzte ihn vom Tisch weg, in die Ecke, mit einer Holzschüssel.", "Eines Tages schnitzte der Enkel Holz: „Eine Schüssel für euch, wenn ihr alt seid.“", None, "An dem Abend saß der Großvater wieder am Tisch. Kinder lernen, was wir tun, nicht was wir sagen."],
+   es=["Los hermanos Grimm cuentan de un abuelo cuyas manos temblaban y derramaba la sopa.", "Su hijo lo apartó de la mesa para que comiera en un rincón, de un cuenco de madera.", "Un día el nieto tallaba madera: «Un cuenco para ustedes, para cuando sean viejos.»", None, "Esa noche el abuelo volvió a la mesa. Los niños aprenden lo que hacemos, no lo que decimos."],
+   pt=["Os irmãos Grimm contam de um avô cujas mãos tremiam e derramavam a sopa.", "O filho o tirou da mesa para comer num canto, numa tigela de madeira.", "Um dia, o neto entalhava madeira: “Uma tigela para vocês, para quando ficarem velhos.”", None, "Naquela noite, o avô voltou à mesa. As crianças aprendem o que fazemos, não o que dizemos."],
+   fr=["Les frères Grimm racontent l'histoire d'un grand-père dont les mains tremblaient et renversaient la soupe.", "Son fils l'écarta de la table, pour manger dans un coin, dans une écuelle en bois.", "Un jour, le petit-fils taillait du bois : « Une écuelle pour vous, quand vous serez vieux. »", None, "Ce soir-là, le grand-père revint à table. Les enfants apprennent ce que nous faisons, pas ce que nous disons."]),
+  hook_tr="Çocuklar bizden ne öğrenir?", hook_en="What do children really learn from us?",
+  yt_title="The grandson's wooden bowl #shorts", yt_tags="#family #grimm #psychology #shorts",
+  yt_desc="The Old Man and His Grandson (Brothers Grimm, KHM 78). Tolstoy: all happy families are alike; each unhappy family is unhappy in its own way.",
+  ig_caption="Torun, tahtadan bir kâse oyuyordu: \"Siz yaşlanınca size.\" 🥣\nO akşam dede sofraya döndü.\nÇocuklar söylediğimizi değil, yaptığımızı öğreniyor. 🤍",
+  ig_tags="#aile #baba #dede #grimm #psikoloji #ebeveynlik #duygular #yapayzeka #reels #family"),
+ "03-kabile": dict(
+  lines=_L(
+   tr=["1995'te yalnız bir anne, yazdığı ilk kitabı yayınevlerine gönderdi.", "On iki yayınevi geri çevirdi.", "Sonunda küçük bir yayınevi kabul etti. Kitabın adı Harry Potter'dı.", None, "Belki bir \"hayır\", değerimizi değil, sadece o kapıyı anlatır."],
+   en=["In 1995, a single mother sent her first book to publishers.", "Twelve publishers turned it down.", "Finally, a small publisher said yes. The book was Harry Potter.", None, "Maybe a \"no\" says nothing about our worth, only about that one door."],
+   de=["1995 schickte eine alleinerziehende Mutter ihr erstes Buch an Verlage.", "Zwölf Verlage lehnten ab.", "Schließlich sagte ein kleiner Verlag Ja. Das Buch hieß Harry Potter.", None, "Vielleicht sagt ein „Nein“ nichts über unseren Wert, nur etwas über diese eine Tür."],
+   es=["En 1995, una madre soltera envió su primer libro a las editoriales.", "Doce editoriales lo rechazaron.", "Al final, una pequeña editorial dijo que sí. El libro era Harry Potter.", None, "Quizás un «no» no habla de nuestro valor, solo de esa puerta."],
+   pt=["Em 1995, uma mãe solo enviou seu primeiro livro às editoras.", "Doze editoras o recusaram.", "Por fim, uma pequena editora disse sim. O livro era Harry Potter.", None, "Talvez um “não” não fale do nosso valor, só daquela porta."],
+   fr=["En 1995, une mère célibataire envoya son premier livre aux éditeurs.", "Douze éditeurs le refusèrent.", "Finalement, un petit éditeur dit oui. Le livre s'appelait Harry Potter.", None, "Peut-être qu'un « non » ne dit rien de notre valeur, seulement de cette porte-là."]),
+  hook_tr="Bir \"hayır\" bizi ne kadar anlatır?", hook_en="How much does a \"no\" say about you?",
+  yt_title="12 publishers said no #shorts", yt_tags="#rejection #harrypotter #psychology #shorts",
+  yt_desc="J.K. Rowling's first book was rejected by twelve publishers before Bloomsbury said yes. Aristotle: man is by nature a social animal.",
+  ig_caption="On iki yayınevi \"hayır\" dedi. On üçüncüsü \"evet\". Kitabın adı Harry Potter'dı. 📚\nBelki bir \"hayır\", değerimizi değil, sadece o kapıyı anlatır. 🤍",
+  ig_tags="#reddedilmek #harrypotter #motivasyon #psikoloji #özdeğer #duygular #yapayzeka #reels #rejection #psychology"),
+ "04-gelecek": dict(
+  lines=_L(
+   tr=["Tokyo, 1924. Hachiko her akşam istasyonda sahibini beklerdi.", "Bir gün sahibi dönmedi. Hachiko yaklaşık on yıl, her akşam aynı saatte geldi.", "Kimse ona bunu öğretmemişti. Sadece özlüyordu.", _SEX["tr"], "Ekranlar bize cevap verebilir. Ama bizi bekleyen, hep bir yürek olur."],
+   en=["Tokyo, 1924. Every evening, Hachiko waited at the station for his owner.", "One day his owner never came back. For almost ten years, Hachiko came at the same hour, every evening.", "No one taught him that. He simply missed him.", _SEX["en"], "Screens can answer us. But what waits for us is always a heart."],
+   de=["Tokio, 1924. Jeden Abend wartete Hachiko am Bahnhof auf sein Herrchen.", "Eines Tages kam es nicht zurück. Fast zehn Jahre lang kam Hachiko jeden Abend zur selben Stunde.", "Niemand hatte ihm das beigebracht. Er vermisste ihn einfach.", _SEX["de"], "Bildschirme können uns antworten. Aber wer auf uns wartet, ist immer ein Herz."],
+   es=["Tokio, 1924. Cada tarde, Hachiko esperaba a su dueño en la estación.", "Un día su dueño no volvió. Durante casi diez años, Hachiko vino cada tarde a la misma hora.", "Nadie se lo enseñó. Simplemente lo extrañaba.", _SEX["es"], "Las pantallas pueden respondernos. Pero quien nos espera siempre es un corazón."],
+   pt=["Tóquio, 1924. Toda tarde, Hachiko esperava seu dono na estação.", "Um dia, o dono não voltou. Por quase dez anos, Hachiko veio toda tarde, na mesma hora.", "Ninguém lhe ensinou isso. Ele simplesmente sentia saudade.", _SEX["pt"], "As telas podem nos responder. Mas quem nos espera é sempre um coração."],
+   fr=["Tokyo, 1924. Chaque soir, Hachiko attendait son maître à la gare.", "Un jour, son maître ne revint pas. Pendant près de dix ans, Hachiko revint chaque soir à la même heure.", "Personne ne le lui avait appris. Il lui manquait, simplement.", _SEX["fr"], "Les écrans peuvent nous répondre. Mais ce qui nous attend, c'est toujours un cœur."]),
+  theme="Özlem / Tarih", topic_tr="ÖZLENMEK", topic_en="BEING MISSED",
+  hook_tr="Seni bekleyen biri var mı?", hook_en="Is someone waiting for you?",
+  cover_tr="Seni bekleyen biri var mı?", cover_en="Is someone waiting for you?",
+  quote=dict(name="Antoine de Saint-Exupéry", name_tr="Antoine de Saint-Exupéry", years="1900 – 1944", portrait="saintexupery.jpg",
+             en="One sees clearly only with the heart; what is essential is invisible to the eye.",
+             tr="İnsan ancak yüreğiyle doğruyu görür; asıl olan gözle görülmez.",
+             tts="Saint-Exupéry wrote: One sees clearly only with the heart. What is essential is invisible to the eye.",
+             tts_tr="Sent Egzüperi şöyle yazdı: İnsan ancak yüreğiyle doğruyu görür. Asıl olan gözle görülmez."),
+  yt_title="The dog who waited 10 years #shorts", yt_tags="#hachiko #love #psychology #shorts",
+  yt_desc="Hachiko waited at Shibuya Station for his owner, Professor Ueno, for almost ten years (1925–1935). Saint-Exupéry: one sees clearly only with the heart.",
+  ig_caption="Hachiko, sahibini yaklaşık on yıl boyunca her akşam aynı saatte istasyonda bekledi. 🐕\nEkranlar bize cevap verebilir. Ama bizi bekleyen, hep bir yürek olur. 🤍",
+  ig_tags="#hachiko #özlem #sadakat #sevgi #psikoloji #yalnızlık #duygular #yapayzeka #reels #love"),
+ "06-ic-cocuk": dict(
+  lines=_L(
+   tr=["Rivayete göre bir Japon şogun, sevdiği çay kâsesini kırdı.", "Ustalar çatlakları gizlemedi; altınla doldurdular.", "Kâse, kırılmadan öncekinden daha değerli oldu.", _HEM["tr"], "Belki içimizdeki çocuğun çatlakları da saklanacak değil, sarılacak yerlerdir."],
+   en=["Legend has it that a Japanese shogun broke his favorite tea bowl.", "The craftsmen didn't hide the cracks; they filled them with gold.", "The bowl became more precious than before it broke.", _HEM["en"], "Maybe the cracks of the child within us aren't meant to be hidden, but held."],
+   de=["Der Legende nach zerbrach ein japanischer Shogun seine liebste Teeschale.", "Die Handwerker versteckten die Risse nicht; sie füllten sie mit Gold.", "Die Schale wurde wertvoller als vor dem Bruch.", _HEM["de"], "Vielleicht sind die Risse des Kindes in uns nicht zum Verstecken da, sondern zum Halten."],
+   es=["Cuenta la leyenda que un shogun japonés rompió su cuenco de té favorito.", "Los artesanos no escondieron las grietas; las llenaron de oro.", "El cuenco se volvió más valioso que antes de romperse.", _HEM["es"], "Quizás las grietas del niño que llevamos dentro no son para esconder, sino para abrazar."],
+   pt=["Diz a lenda que um xogum japonês quebrou sua tigela de chá favorita.", "Os artesãos não esconderam as rachaduras; encheram-nas de ouro.", "A tigela ficou mais valiosa do que antes de quebrar.", _HEM["pt"], "Talvez as rachaduras da criança dentro de nós não sejam para esconder, mas para abraçar."],
+   fr=["La légende raconte qu'un shogun japonais brisa son bol à thé préféré.", "Les artisans ne cachèrent pas les fissures ; ils les remplirent d'or.", "Le bol devint plus précieux qu'avant d'être brisé.", _HEM["fr"], "Peut-être que les fissures de l'enfant en nous ne sont pas à cacher, mais à étreindre."]),
+  theme="İç çocuk", topic_tr="İÇ ÇOCUK", topic_en="INNER CHILD",
+  hook_tr="Kırık yerlerimiz bizi eksik mi yapar?", hook_en="Do our broken places make us less?",
+  cover_tr="Kırık yerlerimiz bizi eksik mi yapar?", cover_en="Do our broken places make us less?",
+  quote=dict(name="Ernest Hemingway", name_tr="Ernest Hemingway", years="1899 – 1961", portrait="hemingway.jpg",
+             en="The world breaks everyone, and afterward many are strong at the broken places.",
+             tr="Dünya herkesi kırar; sonra çoğu, kırıldığı yerden güçlenir.",
+             tts="Hemingway wrote: The world breaks everyone, and afterward many are strong at the broken places.",
+             tts_tr="Hemingway şöyle yazdı: Dünya herkesi kırar. Sonra çoğu, kırıldığı yerden güçlenir."),
+  yt_title="The bowl repaired with gold #shorts", yt_tags="#kintsugi #innerchild #psychology #shorts",
+  yt_desc="Kintsugi: the Japanese art of repairing broken pottery with gold (15th-century legend of shogun Ashikaga Yoshimasa). Hemingway: the world breaks everyone, and afterward many are strong at the broken places.",
+  ig_caption="Japon ustalar kırık kâseyi saklamadı; çatlaklarını altınla doldurdu. ✨\nBelki içimizdeki çocuğun çatlakları da saklanacak değil, sarılacak yerlerdir. 🤍",
+  ig_tags="#iççocuk #kintsugi #iyileşme #psikoloji #travma #şifa #duygular #yapayzeka #reels #innerchild"),
+ "07-bos-sandalye": dict(
+  lines=_L(
+   tr=["Kucağında ölmüş bebeğiyle bir anne Buda'ya geldi: \"Onu iyileştir.\"", "Buda: \"Hiç ölüm görmemiş bir evden bir avuç hardal tohumu getir.\"", "Kapı kapı dolaştı. Ölüm görmemiş tek bir ev bulamadı.", None, "Yas yalnız hissettirir. Ama belki de bizi herkese en çok bağlayan şeydir."],
+   en=["A mother came to the Buddha, holding her lifeless baby: \"Heal him.\"", "The Buddha said: \"Bring me mustard seeds from a house that has never known death.\"", "She went from door to door. Not a single house had been untouched by death.", None, "Grief makes us feel alone. But maybe it's what connects us most to everyone."],
+   de=["Eine Mutter kam mit ihrem toten Baby im Arm zu Buddha: „Heile es.“", "Buddha sagte: „Bring mir Senfkörner aus einem Haus, das nie den Tod gekannt hat.“", "Sie ging von Tür zu Tür. Kein einziges Haus war vom Tod verschont.", None, "Trauer lässt uns allein fühlen. Aber vielleicht verbindet sie uns am meisten mit allen."],
+   es=["Una madre llegó ante Buda con su bebé sin vida en brazos: «Cúralo.»", "Buda dijo: «Tráeme semillas de mostaza de una casa que nunca haya conocido la muerte.»", "Fue de puerta en puerta. No encontró ni una sola casa sin muerte.", None, "El duelo nos hace sentir solos. Pero quizás es lo que más nos une a todos."],
+   pt=["Uma mãe chegou a Buda com o bebê sem vida nos braços: “Cure-o.”", "Buda disse: “Traga-me sementes de mostarda de uma casa que nunca conheceu a morte.”", "Ela foi de porta em porta. Não achou uma única casa sem morte.", None, "O luto nos faz sentir sozinhos. Mas talvez seja o que mais nos une a todos."],
+   fr=["Une mère vint voir le Bouddha, son bébé sans vie dans les bras : « Guéris-le. »", "Le Bouddha dit : « Rapporte-moi des graines de moutarde d'une maison qui n'a jamais connu la mort. »", "Elle alla de porte en porte. Aucune maison n'avait été épargnée par la mort.", None, "Le deuil nous fait nous sentir seuls. Mais peut-être est-ce ce qui nous relie le plus à tous."]),
+  hook_tr="Yas neden bu kadar yalnız hissettirir?", hook_en="Why does grief feel so lonely?",
+  cover_tr="Yas neden bu kadar yalnız hissettirir?", cover_en="Why does grief feel so lonely?",
+  yt_title="The mother and the mustard seed #shorts", yt_tags="#grief #buddhism #psychology #shorts",
+  yt_desc="Kisa Gotami and the mustard seed (Buddhist parable). Queen Elizabeth II: grief is the price we pay for love.\n\nPortrait: Joel Rouse / Ministry of Defence, Open Government Licence v3.0.",
+  ig_caption="Buda, ölüm görmemiş bir evden hardal tohumu istedi. Anne tek bir ev bile bulamadı. 🕯️\nYas yalnız hissettirir. Ama belki de bizi herkese en çok bağlayan şeydir. 🤍\n\nPortre: Joel Rouse / Ministry of Defence (OGL v3.0)",
+  ig_tags="#yas #kayıp #özlem #buda #psikoloji #teselli #duygular #yapayzeka #reels #grief"),
+}
+for _v in VIDEOS:
+    _p = _STORY3.get(_v["slug"])
+    if not _p:
+        continue
+    _old = _v["lines"]
+    _new = {}
+    for _lang, _ls in _p["lines"].items():
+        _new[_lang] = [(_old[_lang][_i] if (_t is None) else _t) for _i, _t in enumerate(_ls)]
+    _v["lines"] = _new
+    _v.update({k: x for k, x in _p.items() if k != "lines"})
+    _v.setdefault("cover_tr", _v["hook_tr"])
+    if _v["slug"] in ("01-ozlem", "02-babalar", "03-kabile"):
+        _v["cover_tr"], _v["cover_en"] = _v["hook_tr"], _v["hook_en"]

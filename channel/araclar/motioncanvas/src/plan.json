@@ -5,46 +5,44 @@
  "timeline": [
   [
    1.5,
-   6.14
+   5.282
   ],
   [
-   6.14,
-   10.301
+   5.282,
+   8.996
   ],
   [
-   10.301,
-   14.097
+   8.996,
+   14.729
   ],
   [
-   14.097,
-   19.586
+   14.729,
+   20.877
   ],
   [
-   19.586,
+   20.877,
    25.0
   ]
  ],
  "lines": [
-  "Ezop anlatır: Ağzında bir kemikle köprüden geçen bir köpek, suya baktı.",
-  "Sudaki köpeğin kemiği, kendisininkinden çok daha büyük görünüyordu.",
-  "Onu da kapmak için ağzını açtı… ve kendi kemiği suya düştü.",
+  "Orpheus, ölen sevgilisi Eurydice'yi geri almak için yeraltına indi.",
+  "Tek bir şart vardı: Çıkışa kadar arkasına bakmayacaktı.",
+  "Son adımda dayanamadı, döndü… ve onu sonsuza dek kaybetti.",
   [
-   "Lao Tzu şöyle yazdı: “Başkalarını tanıyan akıllıdır;",
-   "kendini tanıyan bilgedir.”"
+   "Kierkegaard şöyle yazdı: “Hayat ancak geriye bakarak anlaşılır;",
+   "ama ileriye doğru yaşanmalıdır.”"
   ],
-  "Ekrandaki hayatlar da o yansıma gibi. Bazen onlara bakarken, elimizdekini düşürüyoruz."
+  "Belki biz de geçmişe bakarken, önümüzdeki hayatı kaçırıyoruz."
  ],
  "quote": {
-  "name": "Lao Tzu",
-  "name_tr": "Lao Tzu",
-  "years": "6th century BC",
-  "years_tr": "MÖ 6. yüzyıl",
-  "portrait": "laotzu.jpg",
-  "en": "Knowing others is intelligence; knowing yourself is true wisdom.",
-  "tr": "Başkalarını tanıyan akıllıdır; kendini tanıyan bilgedir.",
-  "tts": "Lao Tzu wrote: Knowing others is intelligence. Knowing yourself is true wisdom.",
-  "tts_tr": "Lao Tzu şöyle yazdı: Başkalarını tanıyan akıllıdır. Kendini tanıyan bilgedir."
+  "name": "Søren Kierkegaard",
+  "years": "1813 – 1855",
+  "portrait": "kierkegaard.jpg",
+  "en": "Life can only be understood backwards; but it must be lived forwards.",
+  "tr": "Hayat ancak geriye bakarak anlaşılır; ama ileriye doğru yaşanmalıdır.",
+  "tts": "Kierkegaard wrote: Life can only be understood backwards. But it must be lived forwards.",
+  "tts_tr": "Kirkegor şöyle yazdı: Hayat ancak geriye bakarak anlaşılır. Ama ileriye doğru yaşanmalıdır."
  },
- "topic": "KIYASLAMA",
- "hook": "Elindekini neden göremiyoruz?"
+ "topic": "ÖZLEM",
+ "hook": "Geçmişe bakmamak neden bu kadar zor?"
 }
