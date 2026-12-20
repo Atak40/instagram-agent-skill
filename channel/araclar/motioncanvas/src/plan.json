@@ -5,44 +5,45 @@
  "timeline": [
   [
    1.5,
-   5.282
+   6.081
   ],
   [
-   5.282,
-   8.996
+   6.081,
+   10.877
   ],
   [
-   8.996,
-   14.729
+   10.877,
+   14.644
   ],
   [
-   14.729,
-   20.877
+   14.644,
+   19.935
   ],
   [
-   20.877,
+   19.935,
    25.0
   ]
  ],
  "lines": [
-  "Orpheus, ölen sevgilisi Eurydice'yi geri almak için yeraltına indi.",
-  "Tek bir şart vardı: Çıkışa kadar arkasına bakmayacaktı.",
-  "Son adımda dayanamadı, döndü… ve onu sonsuza dek kaybetti.",
+  "Kucağında ölmüş bebeğiyle bir anne Buda'ya geldi: \"Onu iyileştir.\"",
+  "Buda: \"Hiç ölüm görmemiş bir evden bir avuç hardal tohumu getir.\"",
+  "Kapı kapı dolaştı. Ölüm görmemiş tek bir ev bulamadı.",
   [
-   "Kierkegaard şöyle yazdı: “Hayat ancak geriye bakarak anlaşılır;",
-   "ama ileriye doğru yaşanmalıdır.”"
+   "Kraliçe II. Elizabeth şöyle dedi:",
+   "“Yas, sevgi için ödediğimiz bedeldir.”"
   ],
-  "Belki biz de geçmişe bakarken, önümüzdeki hayatı kaçırıyoruz."
+  "Yas yalnız hissettirir. Ama belki de bizi herkese en çok bağlayan şeydir."
  ],
  "quote": {
-  "name": "Søren Kierkegaard",
-  "years": "1813 – 1855",
-  "portrait": "kierkegaard.jpg",
-  "en": "Life can only be understood backwards; but it must be lived forwards.",
-  "tr": "Hayat ancak geriye bakarak anlaşılır; ama ileriye doğru yaşanmalıdır.",
-  "tts": "Kierkegaard wrote: Life can only be understood backwards. But it must be lived forwards.",
-  "tts_tr": "Kirkegor şöyle yazdı: Hayat ancak geriye bakarak anlaşılır. Ama ileriye doğru yaşanmalıdır."
+  "name": "Queen Elizabeth II",
+  "name_tr": "Kraliçe II. Elizabeth",
+  "years": "1926 – 2022",
+  "portrait": "elizabeth.jpg",
+  "en": "Grief is the price we pay for love.",
+  "tr": "Yas, sevgi için ödediğimiz bedeldir.",
+  "tts": "Queen Elizabeth the Second said: Grief is the price we pay for love.",
+  "tts_tr": "Kraliçe İkinci Elizabeth şöyle dedi: Yas, sevgi için ödediğimiz bedeldir."
  },
- "topic": "ÖZLEM",
- "hook": "Geçmişe bakmamak neden bu kadar zor?"
+ "topic": "YAS",
+ "hook": "Yas neden bu kadar yalnız hissettirir?"
 }

@@ -1,0 +1,49 @@
+{
+ "fps": 24,
+ "duration": 25.0,
+ "intro": 1.5,
+ "timeline": [
+  [
+   1.5,
+   6.64
+  ],
+  [
+   6.64,
+   11.744
+  ],
+  [
+   11.744,
+   14.921
+  ],
+  [
+   14.921,
+   21.11
+  ],
+  [
+   21.11,
+   25.0
+  ]
+ ],
+ "lines": [
+  "Tokyo, 1924. Hachiko her akşam istasyonda sahibini beklerdi.",
+  "Bir gün sahibi dönmedi. Hachiko yaklaşık on yıl, her akşam aynı saatte geldi.",
+  "Kimse ona bunu öğretmemişti. Sadece özlüyordu.",
+  [
+   "Saint-Exupéry şöyle yazdı: “İnsan ancak yüreğiyle doğruyu görür;",
+   "asıl olan gözle görülmez.”"
+  ],
+  "Ekranlar bize cevap verebilir. Ama bizi bekleyen, hep bir yürek olur."
+ ],
+ "quote": {
+  "name": "Antoine de Saint-Exupéry",
+  "name_tr": "Antoine de Saint-Exupéry",
+  "years": "1900 – 1944",
+  "portrait": "saintexupery.jpg",
+  "en": "One sees clearly only with the heart; what is essential is invisible to the eye.",
+  "tr": "İnsan ancak yüreğiyle doğruyu görür; asıl olan gözle görülmez.",
+  "tts": "Saint-Exupéry wrote: One sees clearly only with the heart. What is essential is invisible to the eye.",
+  "tts_tr": "Sent Egzüperi şöyle yazdı: İnsan ancak yüreğiyle doğruyu görür. Asıl olan gözle görülmez."
+ },
+ "topic": "ÖZLENMEK",
+ "hook": "Seni bekleyen biri var mı?"
+}

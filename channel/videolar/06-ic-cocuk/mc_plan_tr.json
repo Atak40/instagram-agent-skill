@@ -1,0 +1,49 @@
+{
+ "fps": 24,
+ "duration": 25.0,
+ "intro": 1.5,
+ "timeline": [
+  [
+   1.5,
+   5.643
+  ],
+  [
+   5.643,
+   9.369
+  ],
+  [
+   9.369,
+   12.841
+  ],
+  [
+   12.841,
+   19.516
+  ],
+  [
+   19.516,
+   25.0
+  ]
+ ],
+ "lines": [
+  "Rivayete göre bir Japon şogun, sevdiği çay kâsesini kırdı.",
+  "Ustalar çatlakları gizlemedi; altınla doldurdular.",
+  "Kâse, kırılmadan öncekinden daha değerli oldu.",
+  [
+   "Hemingway şöyle yazdı: “Dünya herkesi kırar;",
+   "sonra çoğu, kırıldığı yerden güçlenir.”"
+  ],
+  "Belki içimizdeki çocuğun çatlakları da saklanacak değil, sarılacak yerlerdir."
+ ],
+ "quote": {
+  "name": "Ernest Hemingway",
+  "name_tr": "Ernest Hemingway",
+  "years": "1899 – 1961",
+  "portrait": "hemingway.jpg",
+  "en": "The world breaks everyone, and afterward many are strong at the broken places.",
+  "tr": "Dünya herkesi kırar; sonra çoğu, kırıldığı yerden güçlenir.",
+  "tts": "Hemingway wrote: The world breaks everyone, and afterward many are strong at the broken places.",
+  "tts_tr": "Hemingway şöyle yazdı: Dünya herkesi kırar. Sonra çoğu, kırıldığı yerden güçlenir."
+ },
+ "topic": "İÇ ÇOCUK",
+ "hook": "Kırık yerlerimiz bizi eksik mi yapar?"
+}

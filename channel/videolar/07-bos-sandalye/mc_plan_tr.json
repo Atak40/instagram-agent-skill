@@ -1,0 +1,49 @@
+{
+ "fps": 24,
+ "duration": 25.0,
+ "intro": 1.5,
+ "timeline": [
+  [
+   1.5,
+   6.081
+  ],
+  [
+   6.081,
+   10.877
+  ],
+  [
+   10.877,
+   14.644
+  ],
+  [
+   14.644,
+   19.935
+  ],
+  [
+   19.935,
+   25.0
+  ]
+ ],
+ "lines": [
+  "Kucağında ölmüş bebeğiyle bir anne Buda'ya geldi: \"Onu iyileştir.\"",
+  "Buda: \"Hiç ölüm görmemiş bir evden bir avuç hardal tohumu getir.\"",
+  "Kapı kapı dolaştı. Ölüm görmemiş tek bir ev bulamadı.",
+  [
+   "Kraliçe II. Elizabeth şöyle dedi:",
+   "“Yas, sevgi için ödediğimiz bedeldir.”"
+  ],
+  "Yas yalnız hissettirir. Ama belki de bizi herkese en çok bağlayan şeydir."
+ ],
+ "quote": {
+  "name": "Queen Elizabeth II",
+  "name_tr": "Kraliçe II. Elizabeth",
+  "years": "1926 – 2022",
+  "portrait": "elizabeth.jpg",
+  "en": "Grief is the price we pay for love.",
+  "tr": "Yas, sevgi için ödediğimiz bedeldir.",
+  "tts": "Queen Elizabeth the Second said: Grief is the price we pay for love.",
+  "tts_tr": "Kraliçe İkinci Elizabeth şöyle dedi: Yas, sevgi için ödediğimiz bedeldir."
+ },
+ "topic": "YAS",
+ "hook": "Yas neden bu kadar yalnız hissettirir?"
+}
