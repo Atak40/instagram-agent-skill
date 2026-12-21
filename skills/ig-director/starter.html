@@ -1,0 +1,117 @@
+<!doctype html>
+<!--
+  the shot:   a dead lantern drops into frame and lights; the light becomes the message.
+  subject:    a paper lantern. Light body, loose tassels.
+  motion:     lifts a little, drops, overshoots. Tassels arrive late and settle.
+  light:      hook text -> lantern -> last line, as the lantern dims.
+  camera:     wide -> close, because the lantern lit. Then holds.
+  sound:      bed; 2.25 whoosh, the drop; 2.6 thud, cord goes tight; 3.2 chime, it lights.
+  stillness:  2.9 to 3.2, before the light.
+-->
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0a0f1f; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+      #camera { position: absolute; inset: 0; transform-origin: 540px 650px; }
+      #camera svg { position: absolute; inset: 0; overflow: visible; }
+      .card {
+        position: absolute; left: 230px; top: 1055px; width: 620px;
+        text-align: center; text-wrap: balance; font-family: Georgia, serif; font-weight: 700;
+        font-size: 84px; line-height: 1.12; color: #f4ead8;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="8"
+         data-width="1080" data-height="1920">
+      <div id="camera">
+        <svg width="1080" height="1920" viewBox="0 0 1080 1920">
+          <defs>
+            <radialGradient id="halo">
+              <stop offset="0" stop-color="#ffb347" stop-opacity="0.75" />
+              <stop offset="0.4" stop-color="#ff8a2b" stop-opacity="0.22" />
+              <stop offset="1" stop-color="#ff8a2b" stop-opacity="0" />
+            </radialGradient>
+            <radialGradient id="flame">
+              <stop offset="0" stop-color="#fffbe6" />
+              <stop offset="0.6" stop-color="#ffc15a" />
+              <stop offset="1" stop-color="#e8662a" />
+            </radialGradient>
+          </defs>
+          <path d="M-300 1660 L120 1500 L420 1630 L760 1470 L1380 1670 V2500 H-300 Z" fill="#111a33" />
+          <g id="lantern">
+            <path d="M540 -600 V840" stroke="#3a4666" stroke-width="5" />
+            <circle id="glow" data-key-light cx="540" cy="1000" r="520" fill="url(#halo)" />
+            <rect x="480" y="830" width="120" height="26" rx="8" fill="#4b587c" />
+            <ellipse cx="540" cy="1000" rx="170" ry="150" fill="#2a3557" />
+            <ellipse id="lit" cx="540" cy="1000" rx="170" ry="150" fill="url(#flame)" />
+            <g fill="none" stroke="#0a0f1f" stroke-opacity="0.35" stroke-width="5">
+              <ellipse cx="540" cy="1000" rx="60" ry="150" />
+              <ellipse cx="540" cy="1000" rx="120" ry="150" />
+            </g>
+            <rect x="480" y="1144" width="120" height="26" rx="8" fill="#4b587c" />
+            <g stroke="#b8434e" stroke-width="9" stroke-linecap="round">
+              <path id="t1" d="M505 1170 V1300" />
+              <path id="t2" d="M540 1170 V1340" />
+              <path id="t3" d="M575 1170 V1300" />
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <h1 id="c1" class="clip card" data-start="0" data-duration="2.6">It was just a lantern.</h1>
+      <h1 id="c2" class="clip card" data-start="3.2" data-duration="2.1">Then someone lit it.</h1>
+      <h1 id="c3" class="clip card" data-start="5.4" data-duration="2.6">Direct the light first.</h1>
+
+      <audio id="bed" src="sounds/bed.wav" data-start="0" data-duration="8" data-track-index="10"></audio>
+      <audio id="whoosh" src="sounds/whoosh.wav" data-start="2.25" data-duration="0.6" data-track-index="11"></audio>
+      <audio id="thud" src="sounds/thud.wav" data-start="2.6" data-duration="0.5" data-track-index="12"></audio>
+      <audio id="chime" src="sounds/chime.wav" data-start="3.2" data-duration="1.8" data-track-index="13"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      gsap.set("#lantern", { y: -700, rotation: -2, svgOrigin: "540 -600" });
+      gsap.set("#glow, #lit", { opacity: 0 });
+      gsap.set("#t1", { svgOrigin: "505 1170" });
+      gsap.set("#t2", { svgOrigin: "540 1170" });
+      gsap.set("#t3", { svgOrigin: "575 1170" });
+      gsap.set("#camera", { scale: 0.86 });
+
+      // Motion: idle sway, a small lift as the warning, the drop, the overshoot.
+      tl.to("#lantern", { rotation: 1.5, duration: 2, ease: "sine.inOut" }, 0);
+      tl.to("#lantern", { y: -745, duration: 0.25, ease: "power2.out" }, 2);
+      tl.to("#lantern", { y: -305, rotation: 0, duration: 0.35, ease: "power3.in" }, 2.25);
+      tl.to("#lantern", { y: -350, duration: 0.3, ease: "back.out(2.5)" }, 2.6);
+      // Follow through: the tassels hear about it late, one after another.
+      tl.to("#t2", { rotation: 13, duration: 0.2, ease: "power2.out" }, 2.6);
+      tl.to("#t1", { rotation: 17, duration: 0.2, ease: "power2.out" }, 2.66);
+      tl.to("#t3", { rotation: 15, duration: 0.2, ease: "power2.out" }, 2.72);
+      tl.to("#t2", { rotation: 0, duration: 1.6, ease: "elastic.out(1, 0.35)" }, 2.82);
+      tl.to("#t1", { rotation: 0, duration: 1.7, ease: "elastic.out(1, 0.35)" }, 2.88);
+      tl.to("#t3", { rotation: 0, duration: 1.8, ease: "elastic.out(1, 0.35)" }, 2.94);
+
+      // Light: hook text, then the lantern, then the last line.
+      tl.to("#c1", { opacity: 0, duration: 0.3, ease: "power1.in" }, 2.25);
+      tl.to("#lit", { opacity: 1, duration: 0.18, ease: "power4.out" }, 3.2);
+      tl.to("#glow", { opacity: 1, duration: 0.7, ease: "power2.out" }, 3.24);
+      tl.fromTo("#c2", { opacity: 0 }, { opacity: 0.8, duration: 0.5, ease: "power1.out" }, 3.4);
+      tl.to("#c2", { opacity: 0, duration: 0.3, ease: "power1.in" }, 4.95);
+      tl.to("#lit", { opacity: 0.6, duration: 0.9, ease: "power2.inOut" }, 5.1);
+      tl.to("#glow", { opacity: 0.35, duration: 0.9, ease: "power2.inOut" }, 5.1);
+      tl.fromTo("#c3", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out" }, 5.45);
+
+      // Camera: moves in because the lantern lit. Then it holds.
+      tl.to("#camera", { scale: 1.12, duration: 1.8, ease: "power2.inOut" }, 3.3);
+      // One slow sway keeps the ending alive.
+      tl.to("#lantern", { rotation: -1.2, duration: 2.8, ease: "sine.inOut" }, 5.2);
+
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

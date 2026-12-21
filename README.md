@@ -1,6 +1,6 @@
 # The Instagram agent skill
 
-Thirteen Claude skills that run an Instagram account. Free, MIT, no signup, no
+Fourteen Claude skills that run an Instagram account. Free, MIT, no signup, no
 API key, nothing to connect.
 
 One of them writes your Reels off 26 hook formulas and scores the hook before
@@ -43,8 +43,8 @@ Or as a plugin:
 
 Project-local instead of global: copy the same folders into your repo's
 `.claude/skills/`. No Claude Code at all? Paste any single `SKILL.md` at the top
-of a chat and it runs as a mode. You lose the five Python tools, which is most
-of the point of `/ig-reel` and `/ig-human`, but the rest works.
+of a chat and it runs as a mode. You lose the seven Python tools, which is most
+of the point of `/ig-reel`, `/ig-director` and `/ig-human`, but the rest works.
 
 Then spend ten minutes on `templates/voice.md`. Copy it to
 `~/.claude/instagram/voice.md` and fill it in, or send Claude three of your own
@@ -52,11 +52,12 @@ reels and say "write my voice.md from these". Every skill reads that file. It
 matters more here than on other platforms, because you have to say the words
 out loud.
 
-## The thirteen
+## The fourteen
 
 | command | what it does |
 | --- | --- |
 | `/ig-reel` | One idea into a Reel. Three hooks from [26 formulas](skills/ig-reel/hooks.json), scored, then the script, the on-screen text and a timed beat sheet. |
+| `/ig-director` | An animated Reel, directed before it is drawn. Motion, light, camera and sound on a one-page sheet, then a rendered 1080x1920 MP4. |
 | `/ig-viral` | Goes and finds what is working in your niche, ranks it by multiple over each account's own median, names the formula, writes the swipe file. |
 | `/ig-caption` | The caption, linted. Shows you the 125 characters the feed actually shows before the tap. |
 | `/ig-carousel` | Swipe posts. The cover that earns the swipe, slide copy, and the 1080x1350 files. |
@@ -70,7 +71,7 @@ out loud.
 | `/ig-repurpose` | One video, podcast or newsletter into a week of reels and carousels that each stand alone. |
 | `/ig-audit` | Post-mortem on what you already posted. Ranks by outlier multiple and sends per reach, not views. |
 
-## The five tools that actually run
+## The seven tools that actually run
 
 No dependencies, no network, nothing uploaded. They run on your machine, on
 your text.
@@ -120,6 +121,22 @@ BEAT SHEET  ·  73 words  ·  ~26.6s at 165 wpm  ·  target 30.0s
   - 3.5s under target. Either add 9 words or shoot it short. Short is usually
     right.
 ```
+
+### The animated shot
+
+```bash
+python3 sfx.py sounds/ --length 8           # bed, whoosh, thud, chime
+python3 shotcheck.py index.html             # motion, light, camera, sound
+```
+
+`shotcheck.py` reads the composition and fails it for constant-speed moves,
+eases nobody chose, no key light, no camera or no sound. It checks that the
+decisions are there, not that they are good, so look at the frames too. Both
+scripts are plain Python. Rendering the MP4 is the one step in this repo with
+dependencies: Node 22+, FFmpeg and
+[Hyperframes](https://github.com/heygen-com/hyperframes).
+[`starter.html`](skills/ig-director/starter.html) is a finished 8 second shot
+to read first.
 
 ### The caption
 
@@ -317,6 +334,9 @@ skills/ig-reel/hooks.json          26 hook formulas: template, example, on-scree
                                    what it is for, how it gets ruined, and a match regex
 skills/ig-reel/hookscore.py        the five-property hook panel
 skills/ig-reel/beats.py            script to timed beat sheet
+skills/ig-director/sfx.py          synthesised sound kit, no samples
+skills/ig-director/shotcheck.py    the direction check for an animated shot
+skills/ig-director/starter.html    a finished 8 second example shot
 skills/ig-caption/caption.py       the truncation preview and the caption linter
 skills/ig-human/slop.json          the lexicon: 154 terms, 18 invisible classes, 16 tells
 skills/ig-human/humanize.py        the three cleaning passes
