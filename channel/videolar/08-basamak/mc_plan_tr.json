@@ -1,0 +1,49 @@
+{
+ "fps": 24,
+ "duration": 25.0,
+ "intro": 1.5,
+ "timeline": [
+  [
+   1.5,
+   7.263
+  ],
+  [
+   7.263,
+   10.602
+  ],
+  [
+   10.602,
+   14.883
+  ],
+  [
+   14.883,
+   20.322
+  ],
+  [
+   20.322,
+   25.0
+  ]
+ ],
+ "lines": [
+  "Çin, 1956. On dokuz yaşındaki Liu, kendinden on yaş büyük, dul bir kadına âşık oldu.",
+  "Köyde dedikodu başlayınca ikisi dağın tepesindeki bir kulübeye taşındı.",
+  "Karısı düşmesin diye Liu, dağa elleriyle 6.000 basamak oydu. Elli yıl boyunca.",
+  [
+   "Saint-Exupéry şöyle yazdı: “Sevmek, birbirine bakmak değil;",
+   "birlikte aynı yöne bakmaktır.”"
+  ],
+  "Belki aşk büyük sözlerde değil, her gün oyulan küçük bir basamakta saklı."
+ ],
+ "quote": {
+  "name": "Antoine de Saint-Exupéry",
+  "name_tr": "Antoine de Saint-Exupéry",
+  "years": "1900 – 1944",
+  "portrait": "saintexupery.jpg",
+  "en": "Love does not consist in gazing at each other, but in looking outward together in the same direction.",
+  "tr": "Sevmek, birbirine bakmak değil; birlikte aynı yöne bakmaktır.",
+  "tts": "Saint-Exupéry wrote: Love does not consist in gazing at each other, but in looking outward together in the same direction.",
+  "tts_tr": "Sent Egzüperi şöyle yazdı: Sevmek, birbirine bakmak değil. Birlikte aynı yöne bakmaktır."
+ },
+ "topic": "AŞK",
+ "hook": "Aşk 50 yıl sürer mi?"
+}

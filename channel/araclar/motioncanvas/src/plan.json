@@ -5,45 +5,45 @@
  "timeline": [
   [
    1.5,
-   6.081
+   6.871
   ],
   [
-   6.081,
-   10.877
+   6.871,
+   11.551
   ],
   [
-   10.877,
-   14.644
+   11.551,
+   16.896
   ],
   [
-   14.644,
-   19.935
+   16.896,
+   20.918
   ],
   [
-   19.935,
+   20.918,
    25.0
   ]
  ],
  "lines": [
-  "Kucağında ölmüş bebeğiyle bir anne Buda'ya geldi: \"Onu iyileştir.\"",
-  "Buda: \"Hiç ölüm görmemiş bir evden bir avuç hardal tohumu getir.\"",
-  "Kapı kapı dolaştı. Ölüm görmemiş tek bir ev bulamadı.",
+  "6 Ağustos 1945. Tsutomu Yamaguchi iş için Hiroşima'daydı. Bomba düştü.",
+  "Yaralı hâlde evine, Nagazaki'ye döndü. Üç gün sonra ikinci bomba orada patladı.",
+  "İkisinden de sağ kurtuldu. Ömrünü barışı anlatarak geçirdi; 93 yaşına kadar yaşadı.",
   [
-   "Kraliçe II. Elizabeth şöyle dedi:",
-   "“Yas, sevgi için ödediğimiz bedeldir.”"
+   "Nietzsche şöyle yazdı: “Beni öldürmeyen şey,",
+   "beni güçlendirir.”"
   ],
-  "Yas yalnız hissettirir. Ama belki de bizi herkese en çok bağlayan şeydir."
+  "Belki hepimizin içinde, iki kez yıkılıp yine ayağa kalkan biri var."
  ],
  "quote": {
-  "name": "Queen Elizabeth II",
-  "name_tr": "Kraliçe II. Elizabeth",
-  "years": "1926 – 2022",
-  "portrait": "elizabeth.jpg",
-  "en": "Grief is the price we pay for love.",
-  "tr": "Yas, sevgi için ödediğimiz bedeldir.",
-  "tts": "Queen Elizabeth the Second said: Grief is the price we pay for love.",
-  "tts_tr": "Kraliçe İkinci Elizabeth şöyle dedi: Yas, sevgi için ödediğimiz bedeldir."
+  "name": "Friedrich Nietzsche",
+  "name_tr": "Friedrich Nietzsche",
+  "years": "1844 – 1900",
+  "portrait": "nietzsche.jpg",
+  "en": "What does not kill me makes me stronger.",
+  "tr": "Beni öldürmeyen şey, beni güçlendirir.",
+  "tts": "Nietzsche wrote: What does not kill me makes me stronger.",
+  "tts_tr": "Nietzsche şöyle yazdı: Beni öldürmeyen şey, beni güçlendirir."
  },
- "topic": "YAS",
- "hook": "Yas neden bu kadar yalnız hissettirir?"
+ "topic": "DAYANIKLILIK",
+ "hook": "İki kez yıkılan biri yeniden kalkabilir mi?"
 }

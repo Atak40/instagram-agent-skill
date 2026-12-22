@@ -1,0 +1,49 @@
+{
+ "fps": 24,
+ "duration": 25.0,
+ "intro": 1.5,
+ "timeline": [
+  [
+   1.5,
+   6.871
+  ],
+  [
+   6.871,
+   11.551
+  ],
+  [
+   11.551,
+   16.896
+  ],
+  [
+   16.896,
+   20.918
+  ],
+  [
+   20.918,
+   25.0
+  ]
+ ],
+ "lines": [
+  "6 Ağustos 1945. Tsutomu Yamaguchi iş için Hiroşima'daydı. Bomba düştü.",
+  "Yaralı hâlde evine, Nagazaki'ye döndü. Üç gün sonra ikinci bomba orada patladı.",
+  "İkisinden de sağ kurtuldu. Ömrünü barışı anlatarak geçirdi; 93 yaşına kadar yaşadı.",
+  [
+   "Nietzsche şöyle yazdı: “Beni öldürmeyen şey,",
+   "beni güçlendirir.”"
+  ],
+  "Belki hepimizin içinde, iki kez yıkılıp yine ayağa kalkan biri var."
+ ],
+ "quote": {
+  "name": "Friedrich Nietzsche",
+  "name_tr": "Friedrich Nietzsche",
+  "years": "1844 – 1900",
+  "portrait": "nietzsche.jpg",
+  "en": "What does not kill me makes me stronger.",
+  "tr": "Beni öldürmeyen şey, beni güçlendirir.",
+  "tts": "Nietzsche wrote: What does not kill me makes me stronger.",
+  "tts_tr": "Nietzsche şöyle yazdı: Beni öldürmeyen şey, beni güçlendirir."
+ },
+ "topic": "DAYANIKLILIK",
+ "hook": "İki kez yıkılan biri yeniden kalkabilir mi?"
+}
