@@ -1,0 +1,49 @@
+{
+ "fps": 24,
+ "duration": 25.0,
+ "intro": 1.5,
+ "timeline": [
+  [
+   1.5,
+   6.623
+  ],
+  [
+   6.623,
+   12.424
+  ],
+  [
+   12.424,
+   17.404
+  ],
+  [
+   17.404,
+   21.663
+  ],
+  [
+   21.663,
+   25.0
+  ]
+ ],
+ "lines": [
+  "1985. İngiliz müzisyen Clive Wearing bir virüs yüzünden hafızasını kaybetti.",
+  "Hafızası birkaç saniyede siliniyordu. Günlüğüne her gün aynı şeyi yazdı: \"Şimdi uyandım.\"",
+  "Ama karısı Deborah odaya her girdiğinde, onu yıllardır görmemiş gibi sevinçle kucakladı.",
+  [
+   "Pascal şöyle yazdı: “Kalbin,",
+   "aklın bilmediği sebepleri vardır.”"
+  ],
+  "Belki akıl unutur. Ama kalp, sevdiğini hep tanır."
+ ],
+ "quote": {
+  "name": "Blaise Pascal",
+  "name_tr": "Blaise Pascal",
+  "years": "1623 – 1662",
+  "portrait": "pascal.jpg",
+  "en": "The heart has its reasons which reason knows nothing of.",
+  "tr": "Kalbin, aklın bilmediği sebepleri vardır.",
+  "tts": "Pascal wrote: The heart has its reasons which reason knows nothing of.",
+  "tts_tr": "Paskal şöyle yazdı: Kalbin, aklın bilmediği sebepleri vardır."
+ },
+ "topic": "HAFIZA",
+ "hook": "Hafıza silinir, sevgi silinir mi?"
+}

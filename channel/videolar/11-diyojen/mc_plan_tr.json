@@ -1,0 +1,50 @@
+{
+ "fps": 24,
+ "duration": 25.0,
+ "intro": 1.5,
+ "timeline": [
+  [
+   1.5,
+   5.165
+  ],
+  [
+   5.165,
+   9.457
+  ],
+  [
+   9.457,
+   14.798
+  ],
+  [
+   14.798,
+   19.976
+  ],
+  [
+   19.976,
+   25.0
+  ]
+ ],
+ "lines": [
+  "Diyojen bir küpte yaşardı. Tek eşyası tahta bir kâseydi.",
+  "Bir gün bir çocuğun avucuyla su içtiğini gördü ve kâsesini de attı.",
+  "Büyük İskender karşısına dikildi: \"Dile benden ne dilersen.\" Diyojen: \"Güneşimi kesme.\"",
+  [
+   "Büyük İskender şöyle dedi: “İskender olmasaydım,",
+   "Diyojen olmak isterdim.”"
+  ],
+  "Belki mutluluk daha çok şeye sahip olmakta değil, daha azına ihtiyaç duymakta."
+ ],
+ "quote": {
+  "name": "Alexander the Great",
+  "name_tr": "Büyük İskender",
+  "years": "356 – 323 BC",
+  "years_tr": "MÖ 356 – 323",
+  "portrait": "iskender.jpg",
+  "en": "If I were not Alexander, I would want to be Diogenes.",
+  "tr": "İskender olmasaydım, Diyojen olmak isterdim.",
+  "tts": "Alexander the Great said: If I were not Alexander, I would want to be Diogenes.",
+  "tts_tr": "Büyük İskender şöyle dedi: İskender olmasaydım, Diyojen olmak isterdim."
+ },
+ "topic": "MUTLULUK",
+ "hook": "Mutlu olmak için neye ihtiyacın var?"
+}

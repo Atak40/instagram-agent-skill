@@ -5,45 +5,46 @@
  "timeline": [
   [
    1.5,
-   6.871
+   5.165
   ],
   [
-   6.871,
-   11.551
+   5.165,
+   9.457
   ],
   [
-   11.551,
-   16.896
+   9.457,
+   14.798
   ],
   [
-   16.896,
-   20.918
+   14.798,
+   19.976
   ],
   [
-   20.918,
+   19.976,
    25.0
   ]
  ],
  "lines": [
-  "6 Ağustos 1945. Tsutomu Yamaguchi iş için Hiroşima'daydı. Bomba düştü.",
-  "Yaralı hâlde evine, Nagazaki'ye döndü. Üç gün sonra ikinci bomba orada patladı.",
-  "İkisinden de sağ kurtuldu. Ömrünü barışı anlatarak geçirdi; 93 yaşına kadar yaşadı.",
+  "Diyojen bir küpte yaşardı. Tek eşyası tahta bir kâseydi.",
+  "Bir gün bir çocuğun avucuyla su içtiğini gördü ve kâsesini de attı.",
+  "Büyük İskender karşısına dikildi: \"Dile benden ne dilersen.\" Diyojen: \"Güneşimi kesme.\"",
   [
-   "Nietzsche şöyle yazdı: “Beni öldürmeyen şey,",
-   "beni güçlendirir.”"
+   "Büyük İskender şöyle dedi: “İskender olmasaydım,",
+   "Diyojen olmak isterdim.”"
   ],
-  "Belki hepimizin içinde, iki kez yıkılıp yine ayağa kalkan biri var."
+  "Belki mutluluk daha çok şeye sahip olmakta değil, daha azına ihtiyaç duymakta."
  ],
  "quote": {
-  "name": "Friedrich Nietzsche",
-  "name_tr": "Friedrich Nietzsche",
-  "years": "1844 – 1900",
-  "portrait": "nietzsche.jpg",
-  "en": "What does not kill me makes me stronger.",
-  "tr": "Beni öldürmeyen şey, beni güçlendirir.",
-  "tts": "Nietzsche wrote: What does not kill me makes me stronger.",
-  "tts_tr": "Nietzsche şöyle yazdı: Beni öldürmeyen şey, beni güçlendirir."
+  "name": "Alexander the Great",
+  "name_tr": "Büyük İskender",
+  "years": "356 – 323 BC",
+  "years_tr": "MÖ 356 – 323",
+  "portrait": "iskender.jpg",
+  "en": "If I were not Alexander, I would want to be Diogenes.",
+  "tr": "İskender olmasaydım, Diyojen olmak isterdim.",
+  "tts": "Alexander the Great said: If I were not Alexander, I would want to be Diogenes.",
+  "tts_tr": "Büyük İskender şöyle dedi: İskender olmasaydım, Diyojen olmak isterdim."
  },
- "topic": "DAYANIKLILIK",
- "hook": "İki kez yıkılan biri yeniden kalkabilir mi?"
+ "topic": "MUTLULUK",
+ "hook": "Mutlu olmak için neye ihtiyacın var?"
 }
